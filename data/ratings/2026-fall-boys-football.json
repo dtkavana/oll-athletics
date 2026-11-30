@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T15:43:10.470Z",
+  "generatedAt": "2026-11-30T23:30:40.722Z",
   "season": "2026 Fall Boys Football",
   "model": {
     "rosterSize": 16,
@@ -19,7 +19,7 @@
     "tournamentGames": 0,
     "skippedGames": 0,
     "standingsMismatches": 1,
-    "scheduleErrors": 0
+    "scheduleErrors": 1
   },
   "bands": [
     {
@@ -1481,6 +1481,8 @@
       }
     ],
     "skippedGames": [],
-    "scheduleErrors": []
+    "scheduleErrors": [
+      "Johnson Co. Catholic-Navy / 4th: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500"
+    ]
   }
 }

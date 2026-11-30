@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-11-28T10:14:51.402Z",
+  "scrapedAt": "2026-11-30T23:23:28.084Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1098,6 +1098,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Simon-Blue",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Pius X-Gold",
           "wins": 1,
           "losses": 0,
@@ -1140,13 +1147,6 @@
         },
         {
           "division": "1A",
-          "team": "St. Simon-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Louis de Mont.-Red",
           "wins": 0,
           "losses": 1,
@@ -1156,7 +1156,7 @@
           "division": "1A",
           "team": "St. Jude-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1169,6 +1169,13 @@
         {
           "division": "1N",
           "team": "St. Luke-Blue",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Christ the King-Black",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -1212,14 +1219,7 @@
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1294,14 +1294,14 @@
         },
         {
           "division": "2N",
-          "team": "Christ the King-Gold",
+          "team": "St. Susanna-Royal",
           "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Susanna-Royal",
+          "team": "Christ the King-Gold",
           "wins": 1,
           "losses": 0,
           "draws": 0
