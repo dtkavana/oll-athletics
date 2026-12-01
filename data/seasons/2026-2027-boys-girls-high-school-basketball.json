@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-11-10T22:20:41.605Z",
+  "scrapedAt": "2026-12-01T19:05:50.194Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -330,6 +330,48 @@
       "rows": [
         {
           "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "CYO-BYE",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Luke-Gold",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Pius X-Gold",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Matthew-Red",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Mount Carmel-Yellow",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Simon-Blue",
           "wins": 0,
           "losses": 0,
@@ -352,62 +394,6 @@
         {
           "division": "1",
           "team": "St. Maria Gor.-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Luke-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Pius X-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Matthew-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Mount Carmel-Yellow",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Immac. Heart-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "CYO-BYE",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "St. Jude-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Nativity-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -450,6 +436,20 @@
         {
           "division": "2",
           "team": "OL Lourdes-Blue",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "Nativity-Black",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "St. Jude-Gold",
           "wins": 0,
           "losses": 0,
           "draws": 0
