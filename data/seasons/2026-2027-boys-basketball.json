@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-02T07:56:04.869Z",
+  "scrapedAt": "2026-12-02T14:25:59.903Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -882,6 +882,20 @@
       "rows": [
         {
           "division": "1A",
+          "team": "Immac. Heart-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Barnabas-Maroon",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Simon-Royal",
           "wins": 1,
           "losses": 0,
@@ -898,21 +912,21 @@
           "division": "1A",
           "team": "St. Luke-Royal",
           "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "Immac. Heart-Blue",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Barnabas-Maroon",
-          "wins": 1,
-          "losses": 0,
+          "team": "St. Louis de Mont.-Red",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -946,20 +960,6 @@
         {
           "division": "1A",
           "team": "St. Jude-Red",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Louis de Mont.-Red",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -1294,6 +1294,13 @@
         },
         {
           "division": "2N",
+          "team": "OL Of Grace-Navy",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "St. Susanna-Royal",
           "wins": 1,
           "losses": 0,
@@ -1324,7 +1331,7 @@
           "division": "2N",
           "team": "St. Monica-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1353,13 +1360,6 @@
           "team": "OL Lourdes-Gold",
           "wins": 0,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Of Grace-Navy",
-          "wins": 0,
-          "losses": 1,
           "draws": 0
         }
       ]

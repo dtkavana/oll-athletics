@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-01T19:05:50.194Z",
+  "scrapedAt": "2026-12-02T14:25:59.903Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -51,16 +51,16 @@
       "startTime": "18:00",
       "endTime": "19:00",
       "venue": "Central Catholic Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Fr. So. Boys Mixed",
       "division": "2",
       "team1": {
         "name": "Good Shepherd-Blue",
-        "score": null
+        "score": 33
       },
       "team2": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 38
       },
       "id": "cf76ef1a153c",
       "season": "2026-2027 Boys & Girls High School Basketball",
@@ -337,7 +337,28 @@
         },
         {
           "division": "1",
-          "team": "CYO-BYE",
+          "team": "St. Maria Gor.-Red",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Christ the King-Black",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Holy Spirit Geist-Blue",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Simon-Blue",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -372,49 +393,21 @@
         },
         {
           "division": "1",
-          "team": "St. Simon-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Holy Spirit Geist-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Maria Gor.-Red",
+          "team": "CYO-BYE",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Ss. Fran. & Clare-Navy",
-          "wins": 0,
+          "team": "OL Lourdes-Blue",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Good Shepherd-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Holy Spirit Geist-Navy",
+          "team": "Nativity-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -435,16 +428,23 @@
         },
         {
           "division": "2",
-          "team": "OL Lourdes-Blue",
+          "team": "Holy Spirit Geist-Navy",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Nativity-Black",
+          "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "Good Shepherd-Blue",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -532,28 +532,14 @@
         },
         {
           "division": "2",
-          "team": "St. Malachy-Green",
-          "wins": 0,
+          "team": "St. Susanna-Gold",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Good Shepherd-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Nativity-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "St. Barnabas-Yellow",
+          "team": "St. Joseph-Blue",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -574,14 +560,28 @@
         },
         {
           "division": "2",
-          "team": "St. Susanna-Gold",
+          "team": "Good Shepherd-White",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "Nativity-Red",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "St. Joseph-Blue",
+          "team": "St. Barnabas-Yellow",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "St. Malachy-Green",
           "wins": 0,
           "losses": 0,
           "draws": 0
