@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-01T19:05:50.194Z",
+  "scrapedAt": "2026-12-02T07:56:04.869Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1608,6 +1608,13 @@
         },
         {
           "division": "2A",
+          "team": "Christ the King-Black",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "St. Matthew-Red",
           "wins": 0,
           "losses": 1,
@@ -1616,13 +1623,6 @@
         {
           "division": "2A",
           "team": "CYO-BYE",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "Christ the King-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -1638,7 +1638,7 @@
           "division": "2A",
           "team": "OL Of Grace-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1852,8 +1852,8 @@
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
-          "wins": 1,
+          "team": "St. Joan of Arc-Gold",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1866,8 +1866,8 @@
         },
         {
           "division": "2N",
-          "team": "St. Joan of Arc-Gold",
-          "wins": 0,
+          "team": "OL Lourdes-Blue",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -1903,7 +1903,7 @@
           "division": "2N",
           "team": "St. Mark-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1917,7 +1917,7 @@
           "division": "2N",
           "team": "St. Philip-Green",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         }
       ]
@@ -1998,6 +1998,20 @@
         },
         {
           "division": "1N",
+          "team": "St. Malachy-White",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Ss. Fran. & Clare-Gray",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "St. Luke-Blue",
           "wins": 1,
           "losses": 0,
@@ -2006,13 +2020,6 @@
         {
           "division": "1N",
           "team": "Christ the King-Black",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Ss. Fran. & Clare-Gray",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -2056,14 +2063,7 @@
           "division": "1N",
           "team": "St. Roch-Gold",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Malachy-White",
-          "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2173,14 +2173,14 @@
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Gold",
+          "team": "Holy Spirit Geist-Blue",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Holy Spirit Geist-Blue",
+          "team": "OL Lourdes-Gold",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -2257,13 +2257,20 @@
         {
           "division": "1N",
           "team": "St. Maria Gor.-Red",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Christ the King-Black",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Malachy-Green",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -2279,19 +2286,12 @@
           "division": "1N",
           "team": "St. Luke-Yellow",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Jude-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Malachy-Green",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -2307,7 +2307,7 @@
           "division": "1N",
           "team": "Immac. Heart-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2389,8 +2389,8 @@
         },
         {
           "division": "2N",
-          "team": "Lumen Christi-White",
-          "wins": 0,
+          "team": "Card. Ritter Jr. H-Gray",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -2412,7 +2412,7 @@
           "division": "2N",
           "team": "OL Lourdes-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2431,7 +2431,7 @@
         },
         {
           "division": "2N",
-          "team": "Card. Ritter Jr. H-Gray",
+          "team": "Lumen Christi-White",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -9479,16 +9479,16 @@
       "startTime": "15:00",
       "endTime": "16:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": "2N",
       "team1": {
         "name": "Card. Ritter Jr. H-Gray",
-        "score": null
+        "score": 36
       },
       "team2": {
         "name": "OL Lourdes-Gold",
-        "score": null
+        "score": 23
       },
       "id": "38c0addddf2c",
       "season": "2026-2027 Boys Basketball",
