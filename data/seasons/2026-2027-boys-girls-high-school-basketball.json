@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-03T00:19:38.118Z",
+  "scrapedAt": "2026-12-03T18:47:58.303Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -39,7 +39,7 @@
         "81ad14a35524",
         "51bd23e4f59b",
         "aa0cc410de99",
-        "f69dc37885ec",
+        "3693c8e02468",
         "f44cd115396a",
         "77d6fcb041df"
       ]
@@ -216,14 +216,14 @@
       "league": "Jr. Sr. Boys Mixed",
       "division": "2",
       "team1": {
-        "name": "St. Barnabas-Yellow",
+        "name": "St. Joseph-Blue",
         "score": null
       },
       "team2": {
         "name": "OL Lourdes-Gold",
         "score": null
       },
-      "id": "f69dc37885ec",
+      "id": "3693c8e02468",
       "season": "2026-2027 Boys & Girls High School Basketball",
       "teamIds": [
         "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"

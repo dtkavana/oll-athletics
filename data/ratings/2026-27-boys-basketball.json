@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:47:12.553Z",
+  "generatedAt": "2026-12-03T19:02:18.476Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 96,
-    "leagueGames": 96,
+    "games": 98,
+    "leagueGames": 98,
     "tournamentGames": 0,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 38,
+      "games": 40,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1491,22 +1491,22 @@
           "rank": 31
         },
         {
-          "id": "56-b-boys--st-luke-blue",
+          "id": "56-b-boys--ss-fran-clare-gray",
           "band": "56",
-          "school": "St. Luke",
-          "name": "St. Luke-Blue",
+          "school": "Ss. Fran. & Clare",
+          "name": "Ss. Fran. & Clare-Gray",
           "league": "56 B Boys",
           "tier": "B",
           "division": "1N",
-          "pool": 32,
+          "pool": 24,
           "baseline": 1500,
-          "rating": 1542.1,
-          "delta": 42.1,
-          "wins": 1,
+          "rating": 1543,
+          "delta": 43,
+          "wins": 2,
           "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1517.3,
+          "leagueRecord": "2-0",
+          "record": "2-0",
+          "sos": 1390.6,
           "rank": 32
         },
         {
@@ -1677,26 +1677,26 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1542.1,
+          "sos": 1516.4,
           "rank": 41
         },
         {
-          "id": "56-b-boys--ss-fran-clare-gray",
+          "id": "56-b-boys--st-luke-blue",
           "band": "56",
-          "school": "Ss. Fran. & Clare",
-          "name": "Ss. Fran. & Clare-Gray",
+          "school": "St. Luke",
+          "name": "St. Luke-Blue",
           "league": "56 B Boys",
           "tier": "B",
           "division": "1N",
-          "pool": 24,
+          "pool": 32,
           "baseline": 1500,
-          "rating": 1517.3,
-          "delta": 17.3,
+          "rating": 1516.4,
+          "delta": 16.4,
           "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1264.8,
+          "losses": 1,
+          "leagueRecord": "1-1",
+          "record": "1-1",
+          "sos": 1530.2,
           "rank": 42
         },
         {
@@ -2209,7 +2209,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1502.9,
+          "sos": 1515.7,
           "rank": 69
         },
         {
@@ -2266,7 +2266,7 @@
           "losses": 0,
           "leagueRecord": "1-0",
           "record": "1-0",
-          "sos": 1193.6,
+          "sos": 1219.7,
           "rank": 72
         },
         {
@@ -2308,22 +2308,22 @@
           "rank": 74
         },
         {
-          "id": "56-c-boys--ss-fran-clare-white",
+          "id": "56-c-boys--nativity-white",
           "band": "56",
-          "school": "Ss. Fran. & Clare",
-          "name": "Ss. Fran. & Clare-White",
+          "school": "Nativity",
+          "name": "Nativity-White",
           "league": "56 C Boys",
           "tier": "C",
           "division": "2",
           "pool": 24,
           "baseline": 1223.6,
-          "rating": 1223.6,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
+          "rating": 1219.7,
+          "delta": -3.9,
+          "wins": 1,
+          "losses": 1,
+          "leagueRecord": "1-1",
+          "record": "1-1",
+          "sos": 1225.6,
           "rank": 75
         },
         {
@@ -2384,22 +2384,22 @@
           "rank": 78
         },
         {
-          "id": "56-c-boys--nativity-white",
+          "id": "56-c-boys--ss-fran-clare-white",
           "band": "56",
-          "school": "Nativity",
-          "name": "Nativity-White",
+          "school": "Ss. Fran. & Clare",
+          "name": "Ss. Fran. & Clare-White",
           "league": "56 C Boys",
           "tier": "C",
           "division": "2",
           "pool": 24,
           "baseline": 1223.6,
-          "rating": 1193.6,
-          "delta": -30,
+          "rating": 1197.5,
+          "delta": -26.1,
           "wins": 0,
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1253.6,
+          "sos": 1219.7,
           "rank": 79
         },
         {

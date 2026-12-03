@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-03T12:34:43.267Z",
+  "scrapedAt": "2026-12-03T18:47:58.303Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -882,6 +882,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "Ss. Fran. & Clare-Navy",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Immac. Heart-Blue",
           "wins": 2,
           "losses": 0,
@@ -903,13 +910,6 @@
         },
         {
           "division": "1A",
-          "team": "Ss. Fran. & Clare-Navy",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Luke-Royal",
           "wins": 1,
           "losses": 1,
@@ -919,7 +919,7 @@
           "division": "1A",
           "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1168,15 +1168,8 @@
         },
         {
           "division": "1N",
-          "team": "St. Malachy-White",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Ss. Fran. & Clare-Gray",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1184,7 +1177,7 @@
           "division": "1N",
           "team": "St. Luke-Blue",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1192,6 +1185,13 @@
           "team": "Christ the King-Black",
           "wins": 1,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Malachy-White",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1224,16 +1224,16 @@
         },
         {
           "division": "1N",
-          "team": "St. Jude-Gold",
+          "team": "St. Roch-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Roch-Gold",
+          "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 2,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1294,13 +1294,6 @@
         },
         {
           "division": "2N",
-          "team": "OL Of Grace-Navy",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Susanna-Royal",
           "wins": 1,
           "losses": 0,
@@ -1311,6 +1304,13 @@
           "team": "Christ the King-Gold",
           "wins": 1,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Of Grace-Navy",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
