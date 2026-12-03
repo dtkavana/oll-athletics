@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-02T14:25:59.903Z",
+  "scrapedAt": "2026-12-03T00:19:38.118Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -330,6 +330,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "Immac. Heart-White",
           "wins": 1,
           "losses": 0,
@@ -337,16 +344,9 @@
         },
         {
           "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
           "team": "Christ the King-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -435,6 +435,13 @@
         },
         {
           "division": "2",
+          "team": "St. Jude-Gold",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
           "losses": 0,
@@ -446,13 +453,6 @@
           "wins": 0,
           "losses": 1,
           "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "St. Jude-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
         }
       ]
     },
@@ -460,6 +460,41 @@
       "season": "2026-2027 Boys & Girls High School Basketball",
       "league": "Jr. Sr. Boys Mixed",
       "rows": [
+        {
+          "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Pius X-Purple",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Maria Gor.-Red",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Luke-Yellow",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Mount Carmel-White",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
         {
           "division": "1",
           "team": "Christ the King-Black",
@@ -484,41 +519,6 @@
         {
           "division": "1",
           "team": "St. Louis de Mont.-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Pius X-Purple",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Immac. Heart-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Luke-Yellow",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Mount Carmel-White",
           "wins": 0,
           "losses": 0,
           "draws": 0
