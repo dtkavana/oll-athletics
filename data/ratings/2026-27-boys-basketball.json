@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:35:37.119Z",
+  "generatedAt": "2026-12-03T12:47:12.553Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 94,
-    "leagueGames": 94,
+    "games": 96,
+    "leagueGames": 96,
     "tournamentGames": 0,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 37,
+      "games": 38,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -940,25 +940,6 @@
           "rank": 2
         },
         {
-          "id": "56-a-boys--st-pius-x-purple",
-          "band": "56",
-          "school": "St. Pius X",
-          "name": "St. Pius X-Purple",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "1A",
-          "pool": 48,
-          "baseline": 1885.1,
-          "rating": 1885.1,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
-          "rank": 3
-        },
-        {
           "id": "56-a-boys--st-barnabas-maroon",
           "band": "56",
           "school": "St. Barnabas",
@@ -975,6 +956,25 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1758,
+          "rank": 3
+        },
+        {
+          "id": "56-a-boys--ss-fran-clare-navy",
+          "band": "56",
+          "school": "Ss. Fran. & Clare",
+          "name": "Ss. Fran. & Clare-Navy",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "1A",
+          "pool": 24,
+          "baseline": 1776.4,
+          "rating": 1855.8,
+          "delta": 79.4,
+          "wins": 2,
+          "losses": 0,
+          "leagueRecord": "2-0",
+          "record": "2-0",
+          "sos": 1791.1,
           "rank": 4
         },
         {
@@ -1016,6 +1016,25 @@
           "rank": 6
         },
         {
+          "id": "56-a-boys--st-pius-x-purple",
+          "band": "56",
+          "school": "St. Pius X",
+          "name": "St. Pius X-Purple",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "1A",
+          "pool": 48,
+          "baseline": 1885.1,
+          "rating": 1841.7,
+          "delta": -43.4,
+          "wins": 0,
+          "losses": 1,
+          "leagueRecord": "0-1",
+          "record": "0-1",
+          "sos": 1855.8,
+          "rank": 7
+        },
+        {
           "id": "56-a-boys--st-luke-royal",
           "band": "56",
           "school": "St. Luke",
@@ -1032,7 +1051,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1889.7,
-          "rank": 7
+          "rank": 8
         },
         {
           "id": "56-a-boys--christ-the-king-black",
@@ -1051,25 +1070,6 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1490.4,
-          "rank": 8
-        },
-        {
-          "id": "56-a-boys--ss-fran-clare-navy",
-          "band": "56",
-          "school": "Ss. Fran. & Clare",
-          "name": "Ss. Fran. & Clare-Navy",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "1A",
-          "pool": 24,
-          "baseline": 1776.4,
-          "rating": 1812.4,
-          "delta": 36,
-          "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1740.4,
           "rank": 9
         },
         {
@@ -1164,7 +1164,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1812.4,
+          "sos": 1855.8,
           "rank": 14
         },
         {
@@ -2527,7 +2527,7 @@
         "Cadet C Boys"
       ],
       "teams": 81,
-      "games": 36,
+      "games": 37,
       "rankings": [
         {
           "id": "cadet-a-boys--mount-carmel-blue",
@@ -2811,7 +2811,7 @@
           "losses": 0,
           "leagueRecord": "1-0",
           "record": "1-0",
-          "sos": 1482.7,
+          "sos": 1519.3,
           "rank": 15
         },
         {
@@ -2830,7 +2830,7 @@
           "losses": 0,
           "leagueRecord": "1-0",
           "record": "1-0",
-          "sos": 1488.4,
+          "sos": 1451.8,
           "rank": 16
         },
         {
@@ -3233,6 +3233,25 @@
           "rank": 37
         },
         {
+          "id": "cadet-a-boys--st-joan-of-arc-black",
+          "band": "Cadet",
+          "school": "St. Joan of Arc",
+          "name": "St. Joan of Arc-Black",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1519.3,
+          "delta": 19.3,
+          "wins": 1,
+          "losses": 1,
+          "leagueRecord": "1-1",
+          "record": "1-1",
+          "sos": 1584.4,
+          "rank": 38
+        },
+        {
           "id": "cadet-a-boys--holy-spirit-indy-green",
           "band": "Cadet",
           "school": "Holy Spirit, Indy",
@@ -3249,7 +3268,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 38
+          "rank": 39
         },
         {
           "id": "cadet-b-boys--lumen-christi-white",
@@ -3268,7 +3287,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 39
+          "rank": 40
         },
         {
           "id": "cadet-b-boys--st-luke-blue",
@@ -3287,25 +3306,6 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 40
-        },
-        {
-          "id": "cadet-a-boys--st-michael-grnfld-blue",
-          "band": "Cadet",
-          "school": "St. Michael, Grnfld.",
-          "name": "St. Michael, Grnfld.-Blue",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1488.4,
-          "delta": -11.6,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1711.2,
           "rank": 41
         },
         {
@@ -3328,25 +3328,6 @@
           "rank": 42
         },
         {
-          "id": "cadet-a-boys--st-joan-of-arc-black",
-          "band": "Cadet",
-          "school": "St. Joan of Arc",
-          "name": "St. Joan of Arc-Black",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1482.7,
-          "delta": -17.3,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1716.9,
-          "rank": 43
-        },
-        {
           "id": "cadet-b-boys--st-barnabas-maroon",
           "band": "Cadet",
           "school": "St. Barnabas",
@@ -3363,7 +3344,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1637.1,
-          "rank": 44
+          "rank": 43
         },
         {
           "id": "cadet-b-boys--st-louis-de-mont-black",
@@ -3382,7 +3363,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1637.1,
-          "rank": 45
+          "rank": 44
         },
         {
           "id": "cadet-b-boys--st-luke-gold",
@@ -3401,7 +3382,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1623.2,
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "cadet-b-boys--immac-heart-blue",
@@ -3420,7 +3401,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1524,
-          "rank": 47
+          "rank": 46
         },
         {
           "id": "cadet-b-boys--st-pius-x-gold",
@@ -3439,7 +3420,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1598.3,
-          "rank": 48
+          "rank": 47
         },
         {
           "id": "cadet-b-boys--immac-heart-white",
@@ -3458,7 +3439,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1530,
-          "rank": 49
+          "rank": 48
         },
         {
           "id": "cadet-c-boys--st-rose-blue",
@@ -3477,6 +3458,25 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1337.9,
+          "rank": 49
+        },
+        {
+          "id": "cadet-a-boys--st-michael-grnfld-blue",
+          "band": "Cadet",
+          "school": "St. Michael, Grnfld.",
+          "name": "St. Michael, Grnfld.-Blue",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1451.8,
+          "delta": -48.2,
+          "wins": 0,
+          "losses": 2,
+          "leagueRecord": "0-2",
+          "record": "0-2",
+          "sos": 1615.2,
           "rank": 50
         },
         {

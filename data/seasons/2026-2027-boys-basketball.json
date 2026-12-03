@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-02T14:25:59.903Z",
+  "scrapedAt": "2026-12-03T12:34:43.267Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -820,6 +820,13 @@
         },
         {
           "division": "2N",
+          "team": "St. Joan of Arc-Black",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "St. Thomas Aquin.-Blue",
           "wins": 1,
           "losses": 0,
@@ -848,6 +855,13 @@
         },
         {
           "division": "2N",
+          "team": "Holy Spirit, Indy-Green",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "OL Greenwood-Gold",
           "wins": 0,
           "losses": 1,
@@ -857,21 +871,7 @@
           "division": "2N",
           "team": "St. Michael, Grnfld.-Blue",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Joan of Arc-Black",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Holy Spirit, Indy-Green",
-          "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         }
       ]
