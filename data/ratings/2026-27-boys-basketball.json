@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:02:18.476Z",
+  "generatedAt": "2026-12-05T10:47:15.360Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 98,
-    "leagueGames": 98,
+    "games": 99,
+    "leagueGames": 99,
     "tournamentGames": 0,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 40,
+      "games": 41,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1297,7 +1297,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1587.8,
+          "sos": 1614.9,
           "rank": 21
         },
         {
@@ -1320,6 +1320,25 @@
           "rank": 22
         },
         {
+          "id": "56-a-boys--st-joan-of-arc-gold",
+          "band": "56",
+          "school": "St. Joan of Arc",
+          "name": "St. Joan of Arc-Gold",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1614.9,
+          "delta": 114.9,
+          "wins": 3,
+          "losses": 0,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1528.2,
+          "rank": 23
+        },
+        {
           "id": "56-b-boys--st-simon-blue",
           "band": "56",
           "school": "St. Simon",
@@ -1336,7 +1355,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1471.1,
-          "rank": 23
+          "rank": 24
         },
         {
           "id": "56-b-boys--st-barnabas-maroon",
@@ -1355,7 +1374,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1475.9,
-          "rank": 24
+          "rank": 25
         },
         {
           "id": "56-b-boys--mount-carmel-white",
@@ -1374,7 +1393,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1488.4,
-          "rank": 25
+          "rank": 26
         },
         {
           "id": "56-b-boys--st-barnabas-gold",
@@ -1393,25 +1412,6 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1480.7,
-          "rank": 26
-        },
-        {
-          "id": "56-a-boys--st-joan-of-arc-gold",
-          "band": "56",
-          "school": "St. Joan of Arc",
-          "name": "St. Joan of Arc-Gold",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1587.8,
-          "delta": 87.8,
-          "wins": 2,
-          "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1555.9,
           "rank": 27
         },
         {
@@ -1719,25 +1719,6 @@
           "rank": 43
         },
         {
-          "id": "56-a-boys--holy-spirit-indy-yellow",
-          "band": "56",
-          "school": "Holy Spirit, Indy",
-          "name": "Holy Spirit, Indy-Yellow",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1500,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
-          "rank": 44
-        },
-        {
           "id": "56-a-boys--ol-greenwood-gold",
           "band": "56",
           "school": "OL Greenwood",
@@ -1754,7 +1735,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 45
+          "rank": 44
         },
         {
           "id": "56-b-boys--st-luke-gold",
@@ -1773,7 +1754,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "56-b-boys--st-pius-x-white",
@@ -1792,7 +1773,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 47
+          "rank": 46
         },
         {
           "id": "56-a-boys--st-christopher-blue",
@@ -1811,7 +1792,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1834.6,
-          "rank": 48
+          "rank": 47
         },
         {
           "id": "56-b-boys--st-malachy-white",
@@ -1830,7 +1811,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1427,
-          "rank": 49
+          "rank": 48
         },
         {
           "id": "56-a-boys--st-anthony-red",
@@ -1849,7 +1830,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1716.9,
-          "rank": 50
+          "rank": 49
         },
         {
           "id": "56-b-boys--st-matthew-black",
@@ -1868,7 +1849,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1588.7,
-          "rank": 51
+          "rank": 50
         },
         {
           "id": "56-b-boys--st-louis-de-mont-red",
@@ -1887,7 +1868,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1579.3,
-          "rank": 52
+          "rank": 51
         },
         {
           "id": "56-b-boys--st-pius-x-cream",
@@ -1906,7 +1887,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1524,
-          "rank": 53
+          "rank": 52
         },
         {
           "id": "56-b-boys--st-pius-x-purple",
@@ -1925,6 +1906,25 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1593.5,
+          "rank": 53
+        },
+        {
+          "id": "56-a-boys--holy-spirit-indy-yellow",
+          "band": "56",
+          "school": "Holy Spirit, Indy",
+          "name": "Holy Spirit, Indy-Yellow",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1472.9,
+          "delta": -27.1,
+          "wins": 0,
+          "losses": 1,
+          "leagueRecord": "0-1",
+          "record": "0-1",
+          "sos": 1614.9,
           "rank": 54
         },
         {
@@ -1981,7 +1981,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1587.8,
+          "sos": 1614.9,
           "rank": 57
         },
         {
