@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-04T23:52:35.701Z",
+  "scrapedAt": "2026-12-05T23:10:03.017Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -463,7 +463,7 @@
         {
           "division": "1",
           "team": "St. Maria Gor.-Red",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -506,7 +506,7 @@
           "division": "1",
           "team": "Holy Spirit Geist-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {

@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-05T18:46:58.032Z",
+  "scrapedAt": "2026-12-05T23:10:03.017Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -666,9 +666,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "CYO-BYE",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -687,9 +687,9 @@
         },
         {
           "division": "1A",
-          "team": "CYO-BYE",
+          "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -703,6 +703,13 @@
           "division": "1A",
           "team": "St. Louis de Mont.-Red",
           "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Holy Name-Blue",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -723,13 +730,6 @@
         {
           "division": "1N",
           "team": "Holy Spirit Geist-Blue",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Holy Name-Blue",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -764,8 +764,8 @@
         },
         {
           "division": "2A",
-          "team": "St. Jude-Red",
-          "wins": 1,
+          "team": "Christ the King-Black",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -773,27 +773,13 @@
           "division": "2A",
           "team": "St. Maria Gor.-Navy",
           "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "Christ the King-Black",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Matthew-Red",
-          "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "CYO-BYE",
-          "wins": 0,
+          "team": "St. Jude-Red",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -819,22 +805,29 @@
           "draws": 0
         },
         {
-          "division": "2N",
-          "team": "St. Joan of Arc-Black",
-          "wins": 1,
+          "division": "2A",
+          "team": "St. Matthew-Red",
+          "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
-          "division": "2N",
-          "team": "St. Thomas Aquin.-Blue",
-          "wins": 1,
+          "division": "2A",
+          "team": "CYO-BYE",
+          "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Little Flower-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Thomas Aquin.-Blue",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -848,16 +841,16 @@
         },
         {
           "division": "2N",
-          "team": "CYO-BYE-1",
-          "wins": 0,
-          "losses": 0,
+          "team": "St. Joan of Arc-Black",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Holy Spirit, Indy-Green",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -872,6 +865,13 @@
           "team": "St. Michael, Grnfld.-Blue",
           "wins": 0,
           "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "CYO-BYE-1",
+          "wins": 0,
+          "losses": 0,
           "draws": 0
         }
       ]
@@ -966,15 +966,8 @@
         },
         {
           "division": "1N",
-          "team": "OL Of Grace-Gold",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Nativity-Black",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -983,6 +976,13 @@
           "team": "St. Malachy-Green",
           "wins": 1,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "OL Of Grace-Gold",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
