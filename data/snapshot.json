@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T19:01:28.769Z",
+  "scrapedAt": "2026-12-04T23:52:35.701Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2584,6 +2584,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "Immac. Heart-White",
           "wins": 1,
           "losses": 0,
@@ -2593,14 +2600,7 @@
           "division": "1",
           "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2696,14 +2696,14 @@
         },
         {
           "division": "2",
-          "team": "St. Barnabas-Yellow",
+          "team": "St. Malachy-Green",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "St. Malachy-Green",
+          "team": "St. Barnabas-Yellow",
           "wins": 0,
           "losses": 0,
           "draws": 0
