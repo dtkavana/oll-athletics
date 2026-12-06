@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:23:31.038Z",
+  "generatedAt": "2026-12-06T10:29:31.130Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 112,
-    "leagueGames": 112,
+    "games": 113,
+    "leagueGames": 113,
     "tournamentGames": 0,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 47,
+      "games": 48,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1453,6 +1453,25 @@
           "rank": 29
         },
         {
+          "id": "56-b-boys--st-malachy-green",
+          "band": "56",
+          "school": "St. Malachy",
+          "name": "St. Malachy-Green",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "2A",
+          "pool": 32,
+          "baseline": 1500,
+          "rating": 1557.4,
+          "delta": 57.4,
+          "wins": 2,
+          "losses": 0,
+          "leagueRecord": "2-0",
+          "record": "2-0",
+          "sos": 1406.2,
+          "rank": 30
+        },
+        {
           "id": "56-a-boys--little-flower-blue",
           "band": "56",
           "school": "Little Flower",
@@ -1469,7 +1488,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1625.8,
-          "rank": 30
+          "rank": 31
         },
         {
           "id": "56-b-boys--christ-the-king-black",
@@ -1488,25 +1507,6 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1462.9,
-          "rank": 31
-        },
-        {
-          "id": "56-b-boys--st-malachy-green",
-          "band": "56",
-          "school": "St. Malachy",
-          "name": "St. Malachy-Green",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "2A",
-          "pool": 32,
-          "baseline": 1500,
-          "rating": 1543.1,
-          "delta": 43.1,
-          "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1526.3,
           "rank": 32
         },
         {
@@ -1639,7 +1639,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1543.1,
+          "sos": 1557.4,
           "rank": 39
         },
         {
@@ -2099,25 +2099,6 @@
           "rank": 63
         },
         {
-          "id": "56-b-boys--st-charles-white",
-          "band": "56",
-          "school": "St. Charles",
-          "name": "St. Charles-White",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "2A",
-          "pool": 16,
-          "baseline": 1300.4,
-          "rating": 1300.4,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
-          "rank": 64
-        },
-        {
           "id": "56-b-boys--st-thomas-aquin-blue",
           "band": "56",
           "school": "St. Thomas Aquin.",
@@ -2134,6 +2115,25 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
+          "rank": 64
+        },
+        {
+          "id": "56-b-boys--st-charles-white",
+          "band": "56",
+          "school": "St. Charles",
+          "name": "St. Charles-White",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "2A",
+          "pool": 16,
+          "baseline": 1300.4,
+          "rating": 1286.1,
+          "delta": -14.3,
+          "wins": 0,
+          "losses": 1,
+          "leagueRecord": "0-1",
+          "record": "0-1",
+          "sos": 1557.4,
           "rank": 65
         },
         {

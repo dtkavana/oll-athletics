@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-05T23:10:03.017Z",
+  "scrapedAt": "2026-12-06T10:15:37.788Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1239,7 +1239,7 @@
         {
           "division": "2A",
           "team": "St. Malachy-Green",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1268,7 +1268,7 @@
           "division": "2A",
           "team": "St. Charles-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
