@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-06T10:15:37.788Z",
+  "scrapedAt": "2026-12-06T18:44:29.699Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1812,7 +1812,7 @@
         {
           "division": "1N",
           "team": "St. Malachy-Green",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1827,7 +1827,7 @@
           "division": "1N",
           "team": "Christ the King-Black",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2084,7 +2084,7 @@
         {
           "division": "2A",
           "team": "St. Barnabas-Gold",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -2127,7 +2127,7 @@
           "division": "2A",
           "team": "St. Simon-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2271,16 +2271,16 @@
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 1,
+          "team": "St. Malachy-Green",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "Christ the King-Black",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
