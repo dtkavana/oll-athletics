@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T17:41:47.458Z",
+  "generatedAt": "2026-12-06T23:21:37.667Z",
   "season": "2026 Fall Girls Volleyball",
   "model": {
     "rosterSize": 8,
@@ -20,7 +20,7 @@
     "tournamentGames": 208,
     "skippedGames": 0,
     "standingsMismatches": 0,
-    "scheduleErrors": 0
+    "scheduleErrors": 1
   },
   "bands": [
     {
@@ -4263,6 +4263,8 @@
   "checks": {
     "standingsMismatches": [],
     "skippedGames": [],
-    "scheduleErrors": []
+    "scheduleErrors": [
+      "Christ the King-Black / 56 A Girls: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500"
+    ]
   }
 }
