@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-11-24T03:17:35.999Z",
+  "scrapedAt": "2026-12-07T11:25:30.388Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -143,16 +143,16 @@
       "startTime": "15:00",
       "endTime": "16:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": "2N",
       "team1": {
         "name": "Card. Ritter Jr. H-Gray",
-        "score": null
+        "score": 36
       },
       "team2": {
         "name": "OL Lourdes-Gold",
-        "score": null
+        "score": 23
       },
       "id": "38c0addddf2c",
       "season": "2026-2027 Boys Basketball",
@@ -235,16 +235,16 @@
       "startTime": "10:00",
       "endTime": "11:00",
       "venue": "St. Susanna Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "56 A Boys",
       "division": "2N",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 27
       },
       "team2": {
         "name": "St. Susanna-Gold",
-        "score": null
+        "score": 24
       },
       "id": "8d57c45f5994",
       "season": "2026-2027 Boys Basketball",
@@ -258,16 +258,16 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "venue": "Roncalli HS Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": "1N",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 52
       },
       "team2": {
         "name": "St. Roch-Blue",
-        "score": null
+        "score": 14
       },
       "id": "865323174c8d",
       "season": "2026-2027 Boys Basketball",
@@ -666,9 +666,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "CYO-BYE",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -687,9 +687,9 @@
         },
         {
           "division": "1A",
-          "team": "CYO-BYE",
+          "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -708,22 +708,29 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Black",
-          "wins": 1,
+          "team": "Holy Name-Blue",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "OL Lourdes-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Holy Spirit Geist-Blue",
           "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Roch-Blue",
-          "wins": 0,
+          "team": "Nativity-Black",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -736,36 +743,29 @@
         },
         {
           "division": "1N",
-          "team": "Holy Spirit Geist-Blue",
+          "team": "St. Roch-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Susanna-Gold",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Holy Name-Blue",
-          "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Jude-Red",
-          "wins": 1,
+          "team": "Christ the King-Black",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -773,6 +773,34 @@
           "division": "2A",
           "team": "St. Maria Gor.-Navy",
           "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Jude-Red",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Luke-Royal",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "OL Of Grace-Gold",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Malachy-Green",
+          "wins": 0,
           "losses": 0,
           "draws": 0
         },
@@ -791,30 +819,9 @@
           "draws": 0
         },
         {
-          "division": "2A",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Luke-Royal",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "OL Of Grace-Gold",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Malachy-Green",
-          "wins": 0,
+          "division": "2N",
+          "team": "Little Flower-Blue",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -827,49 +834,42 @@
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Monica-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "CYO-BYE-1",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Michael, Grnfld.-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "St. Joan of Arc-Black",
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Holy Spirit, Indy-Green",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Greenwood-Gold",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Michael, Grnfld.-Blue",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "CYO-BYE-1",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -882,15 +882,22 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Luke-Royal",
-          "wins": 1,
+          "team": "St. Simon-Royal",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "Ss. Fran. & Clare-Navy",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "Immac. Heart-Blue",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -898,19 +905,47 @@
           "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Charles-Red",
-          "wins": 0,
-          "losses": 0,
+          "team": "St. Luke-Royal",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "St. Pius X-Purple",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Louis de Mont.-Red",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Maria Gor.-Navy",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Matthew-Red",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Charles-Red",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -924,57 +959,22 @@
         },
         {
           "division": "1A",
-          "team": "St. Maria Gor.-Navy",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Matthew-Red",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Jude-Red",
           "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Simon-Royal",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Louis de Mont.-Red",
-          "wins": 0,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "Ss. Fran. & Clare-Navy",
-          "wins": 0,
-          "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Nativity-Black",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Malachy-Green",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -982,14 +982,21 @@
           "division": "1N",
           "team": "OL Of Grace-Gold",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Christ the King-Black",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Thomas Aquin.-Blue",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1008,13 +1015,6 @@
         },
         {
           "division": "1N",
-          "team": "St. Thomas Aquin.-Blue",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Holy Name-Blue",
           "wins": 0,
           "losses": 1,
@@ -1022,15 +1022,22 @@
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
-          "wins": 1,
+          "team": "St. Joan of Arc-Gold",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Joan of Arc-Gold",
-          "wins": 0,
+          "team": "OL Lourdes-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Little Flower-Blue",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -1038,7 +1045,7 @@
           "division": "2N",
           "team": "Holy Spirit, Indy-Yellow",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1052,7 +1059,7 @@
           "division": "2N",
           "team": "St. Susanna-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1066,12 +1073,12 @@
           "division": "2N",
           "team": "St. Mark-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
+          "team": "CYO-BYE",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -1080,14 +1087,7 @@
           "division": "2N",
           "team": "St. Philip-Green",
           "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "CYO-BYE",
-          "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         }
       ]
@@ -1098,7 +1098,28 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Simon-Blue",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Pius X-Gold",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "Immac. Heart-Blue",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -1114,7 +1135,7 @@
           "division": "1A",
           "team": "Mount Carmel-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1126,37 +1147,16 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "St. Louis de Mont.-Red",
           "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "Immac. Heart-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Simon-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Louis de Mont.-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Jude-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1168,85 +1168,85 @@
         },
         {
           "division": "1N",
-          "team": "St. Luke-Blue",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Ss. Fran. & Clare-Gray",
-          "wins": 1,
+          "team": "Mount Carmel-White",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Nativity-Red",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Immac. Heart-Gray",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Mount Carmel-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Pius X-Cream",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Jude-Gold",
-          "wins": 0,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "Christ the King-Black",
-          "wins": 0,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Roch-Gold",
-          "wins": 0,
+          "team": "Ss. Fran. & Clare-Gray",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Luke-Blue",
+          "wins": 1,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Malachy-White",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Roch-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Jude-Gold",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Pius X-Cream",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Immac. Heart-Gray",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Malachy-Green",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Barnabas-Gold",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1266,16 +1266,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Charles-White",
+          "team": "St. Simon-White",
           "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "Immac. Heart-White",
-          "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1287,65 +1280,58 @@
         },
         {
           "division": "2A",
-          "team": "St. Simon-White",
+          "team": "St. Charles-White",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "Immac. Heart-White",
           "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Christ the King-Gold",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Susanna-Royal",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Holy Spirit Geist-Blue",
-          "wins": 0,
+          "team": "Christ the King-Gold",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "OL Of Grace-Navy",
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Holy Name-Gold",
-          "wins": 0,
-          "losses": 0,
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "St. Mark-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "St. Monica-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1361,6 +1347,20 @@
           "wins": 0,
           "losses": 0,
           "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Holy Spirit Geist-Blue",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Lourdes-Gold",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
         }
       ]
     },
@@ -1370,35 +1370,42 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Simon-White",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Louis de Mont.-Red",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "Mount Carmel-Blue",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "Mount Carmel-Gold",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "St. Pius X-Purple",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Simon-White",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Louis de Mont.-Red",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Luke-Gold",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -1414,34 +1421,34 @@
           "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Luke-Gold",
-          "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Maria Gor.-Red",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 1,
+          "team": "St. Malachy-Green",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "OL Of Grace-Navy",
-          "wins": 0,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Christ the King-Black",
+          "wins": 1,
           "losses": 1,
           "draws": 0
         },
@@ -1449,21 +1456,14 @@
           "division": "1N",
           "team": "St. Luke-Yellow",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Malachy-Green",
-          "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1477,6 +1477,13 @@
           "division": "1N",
           "team": "Immac. Heart-White",
           "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Simon-Royal",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1491,19 +1498,12 @@
           "division": "2A",
           "team": "St. Louis de Mont.-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Luke-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Simon-Royal",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -1526,7 +1526,7 @@
           "division": "2A",
           "team": "St. Charles-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1559,8 +1559,8 @@
         },
         {
           "division": "2N",
-          "team": "Lumen Christi-White",
-          "wins": 0,
+          "team": "Card. Ritter Jr. H-Gray",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -1582,7 +1582,7 @@
           "division": "2N",
           "team": "OL Lourdes-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1601,7 +1601,7 @@
         },
         {
           "division": "2N",
-          "team": "Card. Ritter Jr. H-Gray",
+          "team": "Lumen Christi-White",
           "wins": 0,
           "losses": 0,
           "draws": 0
