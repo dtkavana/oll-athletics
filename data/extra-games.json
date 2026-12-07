@@ -1,0 +1,549 @@
+{
+  "note": "Hand-entered games. The daily CYO scrape does not own this file. Scores stay null until reported.",
+  "games": [
+    {
+      "date": "2026-12-10",
+      "startTime": "17:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "OL Lourdes-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "Little Flower-Blue",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool A"
+      },
+      "teamIds": [
+        "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue"
+      ],
+      "homeSide": 1,
+      "id": "25bfc1c6d5ef"
+    },
+    {
+      "date": "2026-12-10",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Little Flower-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Thomas Aquin.-Blue",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool A"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "cd5514b303bb"
+    },
+    {
+      "date": "2026-12-10",
+      "startTime": "20:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Thomas Aquin.-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "OL Lourdes-Blue",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool A"
+      },
+      "teamIds": [
+        "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue"
+      ],
+      "homeSide": 2,
+      "id": "5866c4ae7c81"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Christ the King-Black",
+        "score": null
+      },
+      "team2": {
+        "name": "Holy Name-Blue",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "b33cb1308494"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "13:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Holy Name-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Barnabas-Maroon",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "899fb4c30811"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "15:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Christ the King-Black",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Barnabas-Maroon",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "4457c7665390"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Luke-Royal",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Simon-Royal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "e7d12f217dd6"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "17:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Roch-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Luke-Royal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "c1f22bb1b8cb"
+    },
+    {
+      "date": "2026-12-12",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Simon-Royal",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Roch-Blue",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "219bc417d6cb"
+    },
+    {
+      "date": "2026-12-14",
+      "startTime": "17:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Louis de Mont.-Red",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Matthew-Red",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "659b929f515f"
+    },
+    {
+      "date": "2026-12-14",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Matthew-Red",
+        "score": null
+      },
+      "team2": {
+        "name": "OL Of Grace-Gold",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "41ca30c44feb"
+    },
+    {
+      "date": "2026-12-14",
+      "startTime": "20:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "OL Of Grace-Gold",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Louis de Mont.-Red",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "e2217d889f58"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "16:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Pius X-Purple",
+        "score": null
+      },
+      "team2": {
+        "name": "Pool A runner-up",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Play-in"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "bfeb4ae0ed15"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "17:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Pool A winner",
+        "score": null
+      },
+      "team2": {
+        "name": "Pool B runner-up",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Quarterfinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "53f884ea9a6b"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "18:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Pool C winner",
+        "score": null
+      },
+      "team2": {
+        "name": "Pool D runner-up",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Quarterfinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "2256f767735f"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "19:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Pool B winner",
+        "score": null
+      },
+      "team2": {
+        "name": "Play-in winner",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Quarterfinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "f2545215b897"
+    },
+    {
+      "date": "2026-12-15",
+      "startTime": "20:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Pool D winner",
+        "score": null
+      },
+      "team2": {
+        "name": "Pool C runner-up",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Quarterfinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "c4dd9eadb1b0"
+    },
+    {
+      "date": "2026-12-16",
+      "startTime": "18:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Winner of 5:30 quarterfinal",
+        "score": null
+      },
+      "team2": {
+        "name": "Winner of 6:30 quarterfinal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Semifinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "e2bdef387c20"
+    },
+    {
+      "date": "2026-12-16",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Winner of 7:30 quarterfinal",
+        "score": null
+      },
+      "team2": {
+        "name": "Winner of 8:30 quarterfinal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Semifinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "39bac82ee990"
+    },
+    {
+      "date": "2026-12-16",
+      "startTime": "20:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "Winner of 6:00 semifinal",
+        "score": null
+      },
+      "team2": {
+        "name": "Winner of 7:00 semifinal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Final"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "ece60e1b7c86"
+    }
+  ]
+}

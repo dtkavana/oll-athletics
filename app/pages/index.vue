@@ -7,7 +7,7 @@ import type { SliderAnnouncement } from '~/components/NextUpSlider.vue'
 useHead({ title: 'Home' })
 
 const upcoming = computed(() =>
-  data.games.filter(g => g.date >= TODAY && g.status !== 'Played'))
+  data.games.filter(g => g.date >= TODAY && g.status !== 'Played' && g.teamIds.length))
 
 /** The next few fixtures rotate through the banner. */
 const featured = computed(() => upcoming.value.slice(0, 5))

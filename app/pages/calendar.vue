@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {
   data, TODAY, formatDate, formatTime,
-  sides, resultClass, sportOf, sportVar, sportsForCalendar, videosOn, matchup, displayTeam, teamLabel,
+  sides, resultClass, sportOf, sportVar, sportsForCalendar, videosOn, matchup, displayTeam, teamLabel, isOurs,
   sportEvents, parishEvents, isCrossCountryEvent, type CalendarEvent, type ParishEvent
 } from '~/composables/useSnapshot'
 
@@ -112,6 +112,15 @@ function dayDots (day: { games: typeof data.games; events: CalendarEvent[]; pari
   }
   if (day.parish.length) marks.push('var(--gold-deep)')
   return marks.slice(0, 4)
+}
+
+function chipLabel (g: (typeof data.games)[number]) {
+  const neutral = !isOurs(g.team1.name) && !isOurs(g.team2.name)
+  if (neutral || sides(g).derby) {
+    const m = matchup(g)
+    return `${displayTeam(m.first.name, g.season, g.league)} v ${displayTeam(m.second.name, g.season, g.league)}`
+  }
+  return `${matchup(g).at ? '@ ' : ''}${displayTeam(sides(g).opponent.name, g.season, g.league)}`
 }
 
 function eventChipClass (e: CalendarEvent) {
@@ -247,11 +256,7 @@ function toggleAll () {
               v-if="resultClass(g)" class="chip__r" :class="`chip__r--${resultClass(g)}`"
             >{{ resultClass(g)!.toUpperCase() }}</span>
             <span v-else class="chip__t">{{ formatTime(g.startTime).replace(':00', '').toLowerCase() }}</span>
-            <span class="chip__label">
-              <template v-if="matchup(g).at">@ </template>{{ sides(g).derby
-                ? `${displayTeam(g.team1.name, g.season, g.league)} v ${displayTeam(g.team2.name, g.season, g.league)}`
-                : displayTeam(sides(g).opponent.name, g.season, g.league) }}
-            </span>
+            <span class="chip__label">{{ chipLabel(g) }}</span>
           </span>
 
           <span

@@ -90,10 +90,10 @@ function ourTeamId (g: Game) {
               <dd>{{ g.venue ?? '—' }}</dd>
             </div>
             <div><dt>Season</dt><dd>{{ g.season }}</dd></div>
-            <div v-if="g.tournament"><dt>Bracket</dt><dd>{{ g.tournament.name }}</dd></div>
+            <div v-if="g.tournament"><dt>Bracket</dt><dd>{{ g.tournament.name }}<template v-if="g.tournament.notes"> · {{ g.tournament.notes }}</template></dd></div>
           </dl>
 
-          <NuxtLink class="btn btn--sm" :to="`/teams/${ourTeamId(g)}`" @click="emit('close')">
+          <NuxtLink v-if="ourTeamId(g)" class="btn btn--sm" :to="`/teams/${ourTeamId(g)}`" @click="emit('close')">
             Team page &rarr;
           </NuxtLink>
         </article>

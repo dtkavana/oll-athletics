@@ -18,6 +18,7 @@
  * Last year's finished 5/6 board stays in ratings-basketball-2025.mjs. That
  * file has one squad per school, so this pool does not apply to it.
  */
+import { readFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { writeRatings } from './lib/write-ratings.mjs'
@@ -554,6 +555,17 @@ function buildFile ({ teams, logGames, skipped, standings, errors }) {
   }
 }
 
+/** Scored games kept in data/extra-games.json, outside the CYO scrape. */
+async function localTournamentGames () {
+  try {
+    const file = JSON.parse(await readFile(resolve(ROOT, 'data/extra-games.json'), 'utf8'))
+    return (file.games ?? []).filter(g =>
+      g.team1?.score != null && g.team2?.score != null && g.league)
+  } catch {
+    return []
+  }
+}
+
 async function main () {
   assertModel()
   const started = Date.now()
@@ -567,7 +579,7 @@ async function main () {
   log(`tournaments`)
   const tourney = await fetchRatingTournaments(client, { season: SEASON, teams, log })
   const byId = new Map(games.map(g => [g.id, g]))
-  for (const g of tourney.games) {
+  for (const g of [...tourney.games, ...await localTournamentGames()]) {
     if (!byId.has(g.id)) {
       byId.set(g.id, g)
       games.push(g)

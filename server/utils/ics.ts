@@ -1,4 +1,5 @@
 import snapshot from '~~/data/snapshot.json'
+import extraGamesFile from '~~/data/extra-games.json'
 
 const TZID = 'America/Indiana/Indianapolis'
 
@@ -12,9 +13,24 @@ interface Game {
 }
 interface Team { id: string; name: string; season: string; league: string; division: string }
 
-export const snap = snapshot as unknown as {
-  scrapedAt: string; teams: Team[]; games: Game[]
+function withExtraGames (source: { teams: Team[]; games: Game[] }) {
+  const extra = ((extraGamesFile as { games?: Game[] }).games ?? [])
+    .filter(g => !source.games.some(existing => existing.id === g.id))
+  if (!extra.length) return source
+  return {
+    ...source,
+    games: [...source.games, ...extra].sort((a, b) =>
+      (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? ''))),
+    teams: source.teams.map(t => {
+      const ids = extra.filter(g => g.teamIds.includes(t.id)).map(g => g.id)
+      return ids.length ? { ...t, gameIds: [...t.gameIds, ...ids] } : t
+    })
+  }
 }
+
+export const snap = withExtraGames(snapshot as unknown as {
+  scrapedAt: string; teams: Team[]; games: Game[]
+})
 
 /**
  * Mirror of displayTeam() on the site: drop CYO's colour suffix from our own

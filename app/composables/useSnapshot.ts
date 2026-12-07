@@ -13,6 +13,9 @@ import overrides from '~~/data/overrides.json'
 // Hand-entered parish dates (evaluations, meetings). Kept out of the CYO PDF
 // extract so a calendar refresh does not wipe them.
 import parishCalendar from '~~/data/parish-events.json'
+// Hand-entered games, including tournaments CYO has not published. Kept out of
+// the season archive so the daily scrape cannot drop them.
+import extraGamesFile from '~~/data/extra-games.json'
 
 export interface Side { name: string; score: number | null }
 export interface TournamentRef { name: string; round: number | null; host: string | null; notes: string | null }
@@ -68,7 +71,25 @@ function applyCoachOverrides (teams: Team[]) {
   })
 }
 
-const rawSnapshot = snapshot as unknown as Snapshot
+function applyExtraGames (source: Snapshot): Snapshot {
+  const extra = (extraGamesFile as { games?: Game[] }).games ?? []
+  const seen = new Set(source.games.map(g => g.id))
+  const add = extra.filter(g => !seen.has(g.id))
+  if (!add.length) return source
+  const games = [...source.games, ...add].sort((a, b) =>
+    (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? '')))
+  const when = new Map(games.map(g => [g.id, g.date + (g.startTime ?? '')]))
+  const teams = source.teams.map(t => {
+    const ids = add.filter(g => g.teamIds.includes(t.id)).map(g => g.id)
+    if (!ids.length) return t
+    const gameIds = [...t.gameIds, ...ids.filter(id => !t.gameIds.includes(id))]
+      .sort((a, b) => (when.get(a) ?? '').localeCompare(when.get(b) ?? ''))
+    return { ...t, gameIds }
+  })
+  return { ...source, games, teams }
+}
+
+const rawSnapshot = applyExtraGames(snapshot as unknown as Snapshot)
 export const data: Snapshot = {
   ...rawSnapshot,
   teams: applyCoachOverrides(rawSnapshot.teams)
@@ -542,6 +563,18 @@ export const byLeague = <T extends { league: string }>(a: T, b: T) =>
 export function matchup (game: Game) {
   const { ours, opponent, derby } = sides(game)
   const homeTeam = game.homeSide === 1 ? game.team1 : game.homeSide === 2 ? game.team2 : null
+
+  // A game between two other teams is written in the recorded order.
+  if (!isOurs(game.team1.name) && !isOurs(game.team2.name)) {
+    return {
+      first: game.team1,
+      second: game.team2,
+      sep: 'vs' as const,
+      at: false,
+      home: false,
+      neutral: true
+    }
+  }
 
   // Two of our own teams meeting: lead with whoever is hosting.
   if (derby) {

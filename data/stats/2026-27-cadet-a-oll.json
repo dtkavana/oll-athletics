@@ -88,6 +88,26 @@
       "opp": null
     },
     {
+      "id": "25bfc1c6d5ef",
+      "date": "2026-12-10",
+      "startTime": "17:30",
+      "venue": "OL Lourdes Gym",
+      "opponent": "Little Flower",
+      "site": "home",
+      "oll": null,
+      "opp": null
+    },
+    {
+      "id": "5866c4ae7c81",
+      "date": "2026-12-10",
+      "startTime": "20:30",
+      "venue": "OL Lourdes Gym",
+      "opponent": "St. Thomas Aquinas",
+      "site": "home",
+      "oll": null,
+      "opp": null
+    },
+    {
       "id": "d4207e87df26",
       "date": "2026-12-20",
       "startTime": "13:00",
