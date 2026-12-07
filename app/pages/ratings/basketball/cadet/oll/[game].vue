@@ -23,12 +23,16 @@ useHead({
 const when = formatDate(game.date, { year: 'numeric' })
 const sep = game.site === 'away' ? '@' : 'vs'
 const shots = game.shots ?? []
-const order = ['2', '3', '13', '24', '45']
+const preferred = ['2', '3', '13', '24', '45']
 const filters = computed(() => {
   const have = new Set(shots.map(s => s.num))
-  return order.flatMap(num => {
+  const ranked = [
+    ...preferred.filter(num => have.has(num)),
+    ...players.map(p => p.num).filter(num => have.has(num) && !preferred.includes(num))
+  ]
+  return ranked.flatMap(num => {
     const player = players.find(p => p.num === num)
-    return player && have.has(num) ? [{ num, name: player.name }] : []
+    return player ? [{ num, name: player.name }] : []
   })
 })
 const who = ref('all')

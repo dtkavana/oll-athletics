@@ -4,9 +4,15 @@ import { shotPct, formatPm, toSec, formatMin, type PlayerLine, type SeasonLine }
 const props = defineProps<{
   mode: 'game' | 'season'
   players: PlayerLine[] | SeasonLine[]
+  teamGames?: number
 }>()
 
 const rows = computed(() => props.players as SeasonLine[])
+const season = computed(() => props.mode === 'season')
+const teamGames = computed(() => {
+  if (props.teamGames) return props.teamGames
+  return Math.max(1, ...rows.value.map(row => row.gp || 1))
+})
 
 const totals = computed(() => {
   const sec = props.players.reduce((sum, p) => sum + toSec(p.min), 0)
@@ -32,8 +38,32 @@ const totals = computed(() => {
 })
 
 function gsText (row: SeasonLine) {
-  if (props.mode === 'season') return String(row.starts)
+  if (season.value) return String(row.starts)
   return row.gs ? 'Y' : 'N'
+}
+
+function avg (value: number, games: number) {
+  return (Math.round((value / Math.max(games, 1) + Number.EPSILON) * 10) / 10).toFixed(1)
+}
+
+function count (value: number, games: number) {
+  return season.value ? avg(value, games) : String(value)
+}
+
+function pair (made: number, attempted: number, games: number) {
+  return season.value ? `${avg(made, games)}-${avg(attempted, games)}` : `${made}-${attempted}`
+}
+
+function minutes (value: string, games: number) {
+  if (!season.value) return value
+  return formatMin(Math.round(toSec(value) / Math.max(games, 1)))
+}
+
+function plusMinus (value: number, games: number) {
+  if (!season.value) return formatPm(value)
+  const rounded = Number(avg(value, games))
+  if (rounded > 0) return `+${avg(value, games)}`
+  return avg(value, games)
 }
 </script>
 
@@ -71,45 +101,45 @@ function gsText (row: SeasonLine) {
           <td class="name">{{ row.name }}</td>
           <td v-if="mode === 'season'" class="num">{{ row.gp }}</td>
           <td class="num">{{ gsText(row) }}</td>
-          <td class="num">{{ row.min }}</td>
-          <td class="num">{{ row.pts }}</td>
-          <td class="num">{{ row.reb }}</td>
-          <td class="num">{{ row.ast }}</td>
-          <td class="num">{{ row.pf }}</td>
-          <td class="num">{{ row.fgm }}-{{ row.fga }}</td>
+          <td class="num">{{ minutes(row.min, row.gp) }}</td>
+          <td class="num">{{ count(row.pts, row.gp) }}</td>
+          <td class="num">{{ count(row.reb, row.gp) }}</td>
+          <td class="num">{{ count(row.ast, row.gp) }}</td>
+          <td class="num">{{ count(row.pf, row.gp) }}</td>
+          <td class="num">{{ pair(row.fgm, row.fga, row.gp) }}</td>
           <td class="num">{{ shotPct(row.fgm, row.fga) }}</td>
-          <td class="num">{{ row.tpm }}-{{ row.tpa }}</td>
+          <td class="num">{{ pair(row.tpm, row.tpa, row.gp) }}</td>
           <td class="num">{{ shotPct(row.tpm, row.tpa) }}</td>
-          <td class="num">{{ row.ftm }}-{{ row.fta }}</td>
+          <td class="num">{{ pair(row.ftm, row.fta, row.gp) }}</td>
           <td class="num">{{ shotPct(row.ftm, row.fta) }}</td>
-          <td class="num">{{ row.oreb }}</td>
-          <td class="num">{{ row.dreb }}</td>
-          <td class="num">{{ row.stl }}</td>
-          <td class="num">{{ row.blk }}</td>
-          <td class="num">{{ row.to }}</td>
-          <td class="num">{{ formatPm(row.pm) }}</td>
+          <td class="num">{{ count(row.oreb, row.gp) }}</td>
+          <td class="num">{{ count(row.dreb, row.gp) }}</td>
+          <td class="num">{{ count(row.stl, row.gp) }}</td>
+          <td class="num">{{ count(row.blk, row.gp) }}</td>
+          <td class="num">{{ count(row.to, row.gp) }}</td>
+          <td class="num">{{ plusMinus(row.pm, row.gp) }}</td>
         </tr>
         <tr class="totals">
           <td class="num" />
-          <td class="name">Totals</td>
-          <td v-if="mode === 'season'" class="num" />
+          <td class="name">{{ season ? 'Per game' : 'Totals' }}</td>
+          <td v-if="mode === 'season'" class="num">{{ teamGames }}</td>
           <td class="num" />
-          <td class="num">{{ totals.min }}</td>
-          <td class="num">{{ totals.pts }}</td>
-          <td class="num">{{ totals.reb }}</td>
-          <td class="num">{{ totals.ast }}</td>
-          <td class="num">{{ totals.pf }}</td>
-          <td class="num">{{ totals.fgm }}-{{ totals.fga }}</td>
+          <td class="num">{{ minutes(totals.min, teamGames) }}</td>
+          <td class="num">{{ count(totals.pts, teamGames) }}</td>
+          <td class="num">{{ count(totals.reb, teamGames) }}</td>
+          <td class="num">{{ count(totals.ast, teamGames) }}</td>
+          <td class="num">{{ count(totals.pf, teamGames) }}</td>
+          <td class="num">{{ pair(totals.fgm, totals.fga, teamGames) }}</td>
           <td class="num">{{ shotPct(totals.fgm, totals.fga) }}</td>
-          <td class="num">{{ totals.tpm }}-{{ totals.tpa }}</td>
+          <td class="num">{{ pair(totals.tpm, totals.tpa, teamGames) }}</td>
           <td class="num">{{ shotPct(totals.tpm, totals.tpa) }}</td>
-          <td class="num">{{ totals.ftm }}-{{ totals.fta }}</td>
+          <td class="num">{{ pair(totals.ftm, totals.fta, teamGames) }}</td>
           <td class="num">{{ shotPct(totals.ftm, totals.fta) }}</td>
-          <td class="num">{{ totals.oreb }}</td>
-          <td class="num">{{ totals.dreb }}</td>
-          <td class="num">{{ totals.stl }}</td>
-          <td class="num">{{ totals.blk }}</td>
-          <td class="num">{{ totals.to }}</td>
+          <td class="num">{{ count(totals.oreb, teamGames) }}</td>
+          <td class="num">{{ count(totals.dreb, teamGames) }}</td>
+          <td class="num">{{ count(totals.stl, teamGames) }}</td>
+          <td class="num">{{ count(totals.blk, teamGames) }}</td>
+          <td class="num">{{ count(totals.to, teamGames) }}</td>
           <td class="num" />
         </tr>
       </tbody>

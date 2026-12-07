@@ -126,7 +126,7 @@ function chip (game: StatsGame) {
       <div class="section__head"><h2>Overall</h2></div>
       <template v-if="overall.length">
         <h3 class="table-title">Traditional</h3>
-        <BoxScore mode="season" :players="overall" />
+        <BoxScore mode="season" :players="overall" :team-games="played.length" />
         <h3 class="table-title table-title--next">Advanced</h3>
         <AdvancedBoxScore mode="season" :players="overall" :team-games="played.length" />
       </template>
