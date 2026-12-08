@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T05:40:17.434Z",
+  "scrapedAt": "2026-12-08T13:06:26.086Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1943,6 +1943,13 @@
         },
         {
           "division": "1A",
+          "team": "Immac. Heart-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 2,
           "losses": 0,
@@ -1953,13 +1960,6 @@
           "team": "St. Pius X-Purple",
           "wins": 1,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "Immac. Heart-Blue",
-          "wins": 1,
-          "losses": 0,
           "draws": 0
         },
         {
@@ -1987,7 +1987,7 @@
           "division": "1A",
           "team": "St. Luke-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2118,16 +2118,16 @@
         },
         {
           "division": "2A",
-          "team": "Immac. Heart-White",
+          "team": "St. Pius X-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Pius X-White",
+          "team": "Immac. Heart-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
