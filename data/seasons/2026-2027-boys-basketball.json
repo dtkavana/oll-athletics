@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-07T23:48:42.494Z",
+  "scrapedAt": "2026-12-08T05:40:17.434Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -889,6 +889,13 @@
         },
         {
           "division": "1A",
+          "team": "St. Louis de Mont.-Red",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 2,
           "losses": 0,
@@ -903,13 +910,6 @@
         },
         {
           "division": "1A",
-          "team": "Mount Carmel-Gold",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 1,
           "losses": 1,
@@ -917,7 +917,7 @@
         },
         {
           "division": "1A",
-          "team": "St. Louis de Mont.-Red",
+          "team": "Mount Carmel-Gold",
           "wins": 1,
           "losses": 1,
           "draws": 0
@@ -931,9 +931,23 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "St. Jude-Red",
           "wins": 0,
           "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Charles-Red",
+          "wins": 0,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -948,20 +962,6 @@
           "team": "St. Matthew-Red",
           "wins": 0,
           "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Charles-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Jude-Red",
-          "wins": 0,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -994,13 +994,6 @@
         },
         {
           "division": "1N",
-          "team": "St. Thomas Aquin.-Blue",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Christopher-Blue",
           "wins": 0,
           "losses": 1,
@@ -1021,16 +1014,16 @@
           "draws": 0
         },
         {
-          "division": "2N",
-          "team": "St. Joan of Arc-Gold",
-          "wins": 3,
-          "losses": 0,
+          "division": "1N",
+          "team": "St. Thomas Aquin.-Blue",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 2,
+          "team": "St. Joan of Arc-Gold",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -1043,6 +1036,34 @@
         },
         {
           "division": "2N",
+          "team": "Little Flower-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Greenwood-Gold",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Susanna-Gold",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Anthony-Red",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Holy Spirit, Indy-Yellow",
           "wins": 0,
           "losses": 1,
@@ -1050,21 +1071,7 @@
         },
         {
           "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Susanna-Gold",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Anthony-Red",
+          "team": "St. Philip-Green",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -1073,7 +1080,7 @@
           "division": "2N",
           "team": "St. Mark-Black",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1081,13 +1088,6 @@
           "team": "CYO-BYE",
           "wins": 0,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Philip-Green",
-          "wins": 0,
-          "losses": 1,
           "draws": 0
         }
       ]
@@ -1370,6 +1370,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Mount Carmel-Blue",
           "wins": 2,
           "losses": 0,
@@ -1380,13 +1387,6 @@
           "team": "Mount Carmel-Gold",
           "wins": 2,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 1,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -1421,7 +1421,7 @@
           "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
