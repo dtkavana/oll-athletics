@@ -112,6 +112,7 @@
         { "num": "35", "x": 973, "y": 298, "made": false },
         { "num": "13", "x": 831, "y": 190, "made": true },
         { "num": "13", "x": 798, "y": 194, "made": true },
+        { "num": "13", "x": 798, "y": 222, "made": true },
         { "num": "45", "x": 597, "y": 198, "made": false },
         { "num": "45", "x": 1211, "y": 213, "made": true },
         { "num": "45", "x": 504, "y": 219, "made": false },

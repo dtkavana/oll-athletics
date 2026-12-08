@@ -27,6 +27,7 @@ const record = computed(() => {
   return { w, l, t, pf, pa }
 })
 const overall = computed(() => seasonLines(games))
+const shots = computed(() => games.flatMap(game => game.shots ?? []))
 
 function when (game: StatsGame) {
   return formatDate(game.date, { year: 'numeric' })
@@ -131,6 +132,11 @@ function chip (game: StatsGame) {
         <AdvancedBoxScore mode="season" :players="overall" :team-games="played.length" />
       </template>
       <p v-else class="card empty">No box scores yet.</p>
+    </section>
+
+    <section v-if="shots.length" class="section">
+      <div class="section__head"><h2>Shot chart</h2></div>
+      <ShotChart :shots="shots" :players="overall" />
     </section>
   </div>
 </template>

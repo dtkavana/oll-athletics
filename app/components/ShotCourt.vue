@@ -1,7 +1,43 @@
 <script setup lang="ts">
 import type { ShotMark } from '~/composables/useBoxScore'
 
-defineProps<{ shots: ShotMark[] }>()
+const props = defineProps<{ shots: ShotMark[] }>()
+
+// A mark this close sits inside the other circle. Nudge it just clear.
+const OVERLAP = 8
+const SEPARATION = 26
+
+const spread = computed(() => {
+  const placed: { ox: number, oy: number, x: number, y: number }[] = []
+  return props.shots.map((shot) => {
+    const crowded = placed.filter(mark => Math.hypot(shot.x - mark.ox, shot.y - mark.oy) < OVERLAP)
+    let x = shot.x
+    let y = shot.y
+    if (crowded.length) {
+      const closest = crowded.reduce((best, mark) =>
+        Math.hypot(shot.x - mark.ox, shot.y - mark.oy) < Math.hypot(shot.x - best.ox, shot.y - best.oy) ? mark : best)
+      const dist = Math.hypot(shot.x - closest.ox, shot.y - closest.oy)
+      let angle = dist < 0.5
+        ? crowded.length * 1.2 + 0.4
+        : Math.atan2(shot.y - closest.oy, shot.x - closest.ox)
+      for (let attempt = 0; attempt < 6; attempt++) {
+        const push = SEPARATION - dist
+        const nextX = shot.x + Math.cos(angle) * push
+        const nextY = shot.y + Math.sin(angle) * push
+        const blocked = placed.some(mark => Math.hypot(nextX - mark.x, nextY - mark.y) < OVERLAP)
+        x = nextX
+        y = nextY
+        if (!blocked) break
+        angle += Math.PI / 3
+      }
+    }
+    placed.push({ ox: shot.x, oy: shot.y, x, y })
+    return { ...shot, x, y }
+  })
+})
+
+const misses = computed(() => spread.value.filter(shot => !shot.made))
+const makes = computed(() => spread.value.filter(shot => shot.made))
 </script>
 
 <template>
@@ -19,13 +55,13 @@ defineProps<{ shots: ShotMark[] }>()
     <line x1="737.5" y1="134" x2="737.5" y2="151" class="board" />
     <circle cx="737.5" cy="176.5" r="25" fill="none" class="rim" />
     <circle
-      v-for="(shot, i) in shots.filter(s => !s.made)"
+      v-for="(shot, i) in misses"
       :key="`m${i}`"
       :cx="shot.x" :cy="shot.y" r="13"
       class="miss"
     />
     <circle
-      v-for="(shot, i) in shots.filter(s => s.made)"
+      v-for="(shot, i) in makes"
       :key="`k${i}`"
       :cx="shot.x" :cy="shot.y" r="12"
       class="make"
