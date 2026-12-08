@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-08T13:06:26.086Z",
+  "scrapedAt": "2026-12-08T15:56:02.541Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1168,7 +1168,14 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Red",
+          "team": "Christ the King-Black",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Ss. Fran. & Clare-Gray",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1182,14 +1189,7 @@
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Ss. Fran. & Clare-Gray",
+          "team": "Nativity-Red",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1224,14 +1224,14 @@
         },
         {
           "division": "1N",
-          "team": "St. Pius X-Cream",
+          "team": "Immac. Heart-Gray",
           "wins": 0,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Immac. Heart-Gray",
+          "team": "St. Pius X-Cream",
           "wins": 0,
           "losses": 2,
           "draws": 0
@@ -1252,6 +1252,13 @@
         },
         {
           "division": "2A",
+          "team": "Immac. Heart-White",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "St. Maria Gor.-Red",
           "wins": 1,
           "losses": 0,
@@ -1261,21 +1268,7 @@
           "division": "2A",
           "team": "St. Matthew-Black",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Simon-White",
-          "wins": 0,
           "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Charles-White",
-          "wins": 0,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -1287,9 +1280,16 @@
         },
         {
           "division": "2A",
-          "team": "Immac. Heart-White",
+          "team": "St. Charles-White",
           "wins": 0,
           "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Simon-White",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
