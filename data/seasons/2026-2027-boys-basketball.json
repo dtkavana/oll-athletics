@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-08T15:56:02.541Z",
+  "scrapedAt": "2026-12-08T21:57:40.699Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1426,14 +1426,14 @@
         },
         {
           "division": "1N",
-          "team": "St. Maria Gor.-Red",
+          "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "St. Maria Gor.-Red",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1496,30 +1496,23 @@
         },
         {
           "division": "2A",
-          "team": "St. Louis de Mont.-Black",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "St. Luke-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Matthew-Black",
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Pius X-Gold",
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "Mount Carmel-White",
+          "wins": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1531,14 +1524,28 @@
         },
         {
           "division": "2A",
-          "team": "Mount Carmel-White",
+          "team": "St. Matthew-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Louis de Mont.-Black",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "St. Thomas Aquin.-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Holy Name-Gold",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1559,13 +1566,6 @@
         },
         {
           "division": "2N",
-          "team": "Holy Name-Gold",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "Lumen Christi-White",
           "wins": 0,
           "losses": 0,
@@ -1582,7 +1582,7 @@
           "division": "2N",
           "team": "St. Susanna-Royal",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
