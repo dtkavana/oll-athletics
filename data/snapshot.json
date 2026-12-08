@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T22:06:16.823Z",
+  "scrapedAt": "2026-12-07T23:48:42.494Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1867,15 +1867,15 @@
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
+          "team": "Little Flower-Blue",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 1,
+          "team": "OL Lourdes-Blue",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1911,7 +1911,7 @@
           "division": "2N",
           "team": "St. Mark-Black",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1936,15 +1936,15 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Barnabas-Maroon",
+          "team": "St. Pius X-Gold",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "Immac. Heart-Blue",
-          "wins": 1,
+          "team": "St. Barnabas-Maroon",
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -1957,7 +1957,7 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Gold",
+          "team": "Immac. Heart-Blue",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -1973,7 +1973,7 @@
           "division": "1A",
           "team": "St. Louis de Mont.-Red",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2006,14 +2006,14 @@
         },
         {
           "division": "1N",
-          "team": "Mount Carmel-White",
+          "team": "Nativity-Red",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Nativity-Red",
+          "team": "Mount Carmel-White",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2076,14 +2076,14 @@
         },
         {
           "division": "2A",
-          "team": "St. Malachy-Green",
+          "team": "St. Barnabas-Gold",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Barnabas-Gold",
+          "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2111,9 +2111,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Pius X-White",
+          "team": "St. Charles-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2125,9 +2125,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Charles-White",
+          "team": "St. Pius X-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
