@@ -15,7 +15,7 @@ interface Team { id: string; name: string; season: string; league: string; divis
 
 function withExtraGames (source: { teams: Team[]; games: Game[] }) {
   const extra = ((extraGamesFile as { games?: Game[] }).games ?? [])
-    .filter(g => !source.games.some(existing => existing.id === g.id))
+    .filter(g => !g.tournament && !source.games.some(existing => existing.id === g.id))
   if (!extra.length) return source
   return {
     ...source,

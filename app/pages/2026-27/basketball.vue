@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import ratings from '~~/data/ratings/2026-27-boys-basketball.json'
 import { isOurs } from '~/composables/useSnapshot'
+import { tournamentList } from '~/composables/useTournaments'
+
+const tournaments = tournamentList()
 
 useHead({
   title: 'Basketball ratings',
@@ -100,6 +103,15 @@ function ratingText (n: number) {
       {{ file.model.sos }}
       Lourdes and East Side are highlighted. Updated {{ updated }}.
     </p>
+    <p v-if="tournaments.length" class="muted small tourneys">
+      Tournaments:
+      <NuxtLink
+        v-for="tournament in tournaments"
+        :key="tournament.slug"
+        class="tourney-link"
+        :to="`/tournaments/${tournament.slug}`"
+      >{{ tournament.name }}</NuxtLink>
+    </p>
 
     <div class="grades" role="tablist" aria-label="Grade">
       <button
@@ -163,7 +175,19 @@ function ratingText (n: number) {
 </template>
 
 <style scoped>
-.lead { margin: 0 0 18px; max-width: 70ch; }
+.lead { margin: 0 0 8px; max-width: 70ch; }
+.tourneys { margin: 0 0 18px; }
+.tourney-link {
+  margin-left: 8px;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.tourney-link:hover { color: var(--navy); }
+@media (prefers-color-scheme: dark) {
+  .tourney-link, .tourney-link:hover { color: var(--gold); }
+}
 th, td { white-space: nowrap; }
 .grades { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .grades button {

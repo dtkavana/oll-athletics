@@ -4,8 +4,11 @@ import {
   sides, resultClass, sportOf, sportVar, sportsForCalendar, videosOn, matchup, displayTeam, teamLabel, isOurs,
   sportEvents, parishEvents, isCrossCountryEvent, type CalendarEvent, type ParishEvent
 } from '~/composables/useSnapshot'
+import { tournamentList } from '~/composables/useTournaments'
 
 useHead({ title: 'Calendar' })
+
+const tournaments = tournamentList()
 
 const SPORTS = sportsForCalendar()
 
@@ -174,7 +177,18 @@ function toggleAll () {
       </div>
     </div>
 
-    <p class="muted small intro">Click any day to see full game details.</p>
+    <p class="muted small intro">
+      Click any day to see full game details.
+      <template v-if="tournaments.length">
+        Holiday tournaments:
+        <NuxtLink
+          v-for="tournament in tournaments"
+          :key="tournament.slug"
+          class="tourney-link"
+          :to="`/tournaments/${tournament.slug}`"
+        >{{ tournament.name }}</NuxtLink>
+      </template>
+    </p>
 
     <!-- Key + filters are the same control: the swatch shows the colour, the
          button shows/hides that sport. -->
@@ -294,6 +308,15 @@ function toggleAll () {
 
 <style scoped>
 .intro { margin-top: 4px; }
+.tourney-link {
+  margin-left: 8px;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.tourney-link:hover { color: var(--gold-deep, var(--navy)); }
+@media (prefers-color-scheme: dark) { .tourney-link { color: var(--gold); } }
 .calhead { align-items: center; }
 .calhead__nav { display: flex; align-items: center; gap: 6px; }
 .calhead__dir {

@@ -74,7 +74,9 @@ function applyCoachOverrides (teams: Team[]) {
 function applyExtraGames (source: Snapshot): Snapshot {
   const extra = (extraGamesFile as { games?: Game[] }).games ?? []
   const seen = new Set(source.games.map(g => g.id))
-  const add = extra.filter(g => !seen.has(g.id))
+  // Tournament games have their own pages. They stay in extra-games.json for
+  // the ratings script and stay off the calendar, team pages, and coming-up list.
+  const add = extra.filter(g => !seen.has(g.id) && !g.tournament)
   if (!add.length) return source
   const games = [...source.games, ...add].sort((a, b) =>
     (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? '')))

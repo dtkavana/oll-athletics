@@ -19,7 +19,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool A"
@@ -48,7 +48,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool A"
@@ -75,7 +75,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool A"
@@ -104,7 +104,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool B"
@@ -131,7 +131,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool B"
@@ -158,7 +158,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool B"
@@ -185,7 +185,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool C"
@@ -212,7 +212,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool C"
@@ -239,7 +239,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool C"
@@ -266,7 +266,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool D"
@@ -293,7 +293,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool D"
@@ -320,7 +320,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Pool D"
@@ -347,7 +347,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Play-in"
@@ -374,7 +374,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Quarterfinal"
@@ -401,7 +401,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Quarterfinal"
@@ -428,7 +428,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Quarterfinal"
@@ -455,7 +455,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Quarterfinal"
@@ -482,7 +482,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Semifinal"
@@ -509,7 +509,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Semifinal"
@@ -536,7 +536,7 @@
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
-        "name": "OLL Holiday Basketball",
+        "name": "OLL Cadet A Holiday Basketball",
         "round": null,
         "host": "OL Lourdes",
         "notes": "Final"
@@ -544,6 +544,411 @@
       "teamIds": [],
       "homeSide": null,
       "id": "ece60e1b7c86"
+    },
+    {
+      "date": "2026-12-20",
+      "startTime": "14:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "OL Of Grace-Navy",
+        "score": null
+      },
+      "team2": {
+        "name": "Christ the King-Black",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "0a1340bbf486"
+    },
+    {
+      "date": "2026-12-20",
+      "startTime": "15:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Jude-Red",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Luke-Yellow",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool A"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "3cd48425566d"
+    },
+    {
+      "date": "2026-12-20",
+      "startTime": "16:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Pius X-Purple",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Jude-Gold",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "bf3048501b03"
+    },
+    {
+      "date": "2026-12-20",
+      "startTime": "17:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Louis de Mont.-Red",
+        "score": null
+      },
+      "team2": {
+        "name": "Little Flower-Yellow",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "2a659d49719b"
+    },
+    {
+      "date": "2026-12-21",
+      "startTime": "17:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "Little Flower-Yellow",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Malachy-Green",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "138057f880c8"
+    },
+    {
+      "date": "2026-12-21",
+      "startTime": "18:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Jude-Gold",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Roch-Gold",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "7e7aff05634a"
+    },
+    {
+      "date": "2026-12-21",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Luke-Yellow",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Barnabas-Maroon",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool A"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "7d9382b5144f"
+    },
+    {
+      "date": "2026-12-21",
+      "startTime": "20:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "Christ the King-Black",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Simon-White",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "d2eaa0a2e0f1"
+    },
+    {
+      "date": "2026-12-22",
+      "startTime": "17:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Malachy-Green",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Louis de Mont.-Red",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool D"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "94be320b1915"
+    },
+    {
+      "date": "2026-12-22",
+      "startTime": "18:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Simon-White",
+        "score": null
+      },
+      "team2": {
+        "name": "OL Of Grace-Navy",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool C"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "c32826d0b94e"
+    },
+    {
+      "date": "2026-12-22",
+      "startTime": "19:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Roch-Gold",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Pius X-Purple",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool B"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "58ef3a6359f1"
+    },
+    {
+      "date": "2026-12-22",
+      "startTime": "20:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Barnabas-Maroon",
+        "score": null
+      },
+      "team2": {
+        "name": "St. Jude-Red",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Pool A"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "8cc6e3b0481b"
+    },
+    {
+      "date": "2026-12-29",
+      "startTime": "17:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "Seed #1",
+        "score": null
+      },
+      "team2": {
+        "name": "Seed #4",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Semifinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "69ec69791fbe"
+    },
+    {
+      "date": "2026-12-29",
+      "startTime": "18:00",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "Seed #2",
+        "score": null
+      },
+      "team2": {
+        "name": "Seed #3",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Semifinal"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "c000fc8ba2af"
+    },
+    {
+      "date": "2026-12-29",
+      "startTime": "19:30",
+      "endTime": null,
+      "venue": "St. Malachy Gym",
+      "status": "Paired",
+      "league": "Cadet B Boys",
+      "division": null,
+      "team1": {
+        "name": "Winner of 5:00 semifinal",
+        "score": null
+      },
+      "team2": {
+        "name": "Winner of 6:00 semifinal",
+        "score": null
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "St. Malachy Cadet B Holiday Tournament",
+        "round": null,
+        "host": "St. Malachy",
+        "notes": "Final"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "eae7c62d756e"
     }
   ]
 }
