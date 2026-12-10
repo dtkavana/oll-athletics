@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-10T06:48:36.509Z",
+  "scrapedAt": "2026-12-10T16:46:17.848Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2399,6 +2399,13 @@
         },
         {
           "division": "2N",
+          "team": "Nativity-Red",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Little Flower-Yellow",
           "wins": 1,
           "losses": 1,
@@ -2407,15 +2414,22 @@
         {
           "division": "2N",
           "team": "Lumen Christi-White",
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Roch-Gold",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Ss. Fran. & Clare-Gray",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2428,20 +2442,6 @@
         {
           "division": "2N",
           "team": "OL Lourdes-Gold",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Roch-Gold",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Nativity-Red",
           "wins": 0,
           "losses": 1,
           "draws": 0
