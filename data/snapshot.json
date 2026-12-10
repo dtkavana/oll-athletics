@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-09T14:42:00.595Z",
+  "scrapedAt": "2026-12-10T00:53:06.587Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2461,6 +2461,13 @@
         },
         {
           "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Pius X-Gold",
           "wins": 1,
           "losses": 1,
@@ -2468,7 +2475,7 @@
         },
         {
           "division": "1",
-          "team": "Immac. Heart-White",
+          "team": "Mount Carmel-Yellow",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -2477,7 +2484,7 @@
           "division": "1",
           "team": "St. Luke-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2490,13 +2497,6 @@
         {
           "division": "1",
           "team": "St. Matthew-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Mount Carmel-Yellow",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -2566,14 +2566,14 @@
         },
         {
           "division": "2",
-          "team": "Nativity-Black",
+          "team": "St. Jude-Gold",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "St. Jude-Gold",
+          "team": "Nativity-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
