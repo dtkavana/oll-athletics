@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-08T21:57:40.699Z",
+  "scrapedAt": "2026-12-10T06:48:36.509Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -281,16 +281,16 @@
       "startTime": "18:30",
       "endTime": "19:30",
       "venue": "Holy Name Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": "1N",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 39
       },
       "team2": {
         "name": "Holy Name-Blue",
-        "score": null
+        "score": 35
       },
       "id": "9f7911e5bd83",
       "season": "2026-2027 Boys Basketball",
@@ -708,16 +708,16 @@
         },
         {
           "division": "1N",
-          "team": "Holy Name-Blue",
-          "wins": 2,
+          "team": "OL Lourdes-Blue",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "OL Lourdes-Blue",
+          "team": "Holy Name-Blue",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -820,6 +820,13 @@
         },
         {
           "division": "2N",
+          "team": "St. Joan of Arc-Black",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Little Flower-Blue",
           "wins": 2,
           "losses": 0,
@@ -836,19 +843,12 @@
           "division": "2N",
           "team": "St. Monica-Red",
           "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 1,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Joan of Arc-Black",
+          "team": "OL Greenwood-Gold",
           "wins": 1,
           "losses": 1,
           "draws": 0
@@ -1098,6 +1098,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Pius X-Gold",
           "wins": 2,
           "losses": 0,
@@ -1115,13 +1122,6 @@
           "team": "St. Barnabas-Maroon",
           "wins": 2,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 1,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -1149,7 +1149,7 @@
           "division": "1A",
           "team": "St. Luke-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1224,16 +1224,23 @@
         },
         {
           "division": "1N",
-          "team": "Immac. Heart-Gray",
+          "team": "St. Pius X-Cream",
           "wins": 0,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Pius X-Cream",
+          "team": "Immac. Heart-Gray",
           "wins": 0,
           "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Malachy-Green",
+          "wins": 2,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -1245,8 +1252,8 @@
         },
         {
           "division": "2A",
-          "team": "St. Malachy-Green",
-          "wins": 2,
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -1259,16 +1266,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Maria Gor.-Red",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Matthew-Black",
+          "team": "St. Charles-White",
           "wins": 0,
-          "losses": 2,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1280,14 +1280,14 @@
         },
         {
           "division": "2A",
-          "team": "St. Charles-White",
+          "team": "St. Simon-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Simon-White",
+          "team": "St. Matthew-Black",
           "wins": 0,
           "losses": 2,
           "draws": 0
