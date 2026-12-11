@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T13:06:26.086Z",
+  "scrapedAt": "2026-12-11T08:30:14.809Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -29,12 +29,94 @@
     "2026-2027 Boys Basketball"
   ],
   "retiredSeasons": [
+    "2026 Fall Boys Football",
     "2026 Fall Girls Kickball",
+    "2026 Fall Girls Volleyball",
     "2026 Spring Boys Volleyball",
     "2026 Spring CO-ED Soccer",
     "2026 Spring Girls Kickball"
   ],
   "videos": [
+    {
+      "id": "sLu2i5BGMqk",
+      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "published": "2026-12-11T01:50:10+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=sLu2i5BGMqk",
+      "thumb": "https://i.ytimg.com/vi/sLu2i5BGMqk/mqdefault.jpg"
+    },
+    {
+      "id": "4yeKU09kM1I",
+      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "published": "2026-12-11T00:46:30+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=4yeKU09kM1I",
+      "thumb": "https://i.ytimg.com/vi/4yeKU09kM1I/mqdefault.jpg"
+    },
+    {
+      "id": "YfSmbN-oXfs",
+      "title": "Cadet A Holiday Tournament,  St. Thomas Aquinas and Little Flower, 12/10/2026",
+      "published": "2026-12-10T23:57:07+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=YfSmbN-oXfs",
+      "thumb": "https://i.ytimg.com/vi/YfSmbN-oXfs/mqdefault.jpg"
+    },
+    {
+      "id": "uX9jId-dFt0",
+      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "published": "2026-12-10T23:55:38+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=uX9jId-dFt0",
+      "thumb": "https://i.ytimg.com/vi/uX9jId-dFt0/mqdefault.jpg"
+    },
+    {
+      "id": "b28olnTcUks",
+      "title": "Cadet A Holiday Tournament,  St. Thomas Aquinas and Little Flower, 12/10/2026",
+      "published": "2026-12-10T23:40:49+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=b28olnTcUks",
+      "thumb": "https://i.ytimg.com/vi/b28olnTcUks/mqdefault.jpg"
+    },
+    {
+      "id": "c4SiIq_455Q",
+      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
+      "published": "2026-12-10T22:36:27+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=c4SiIq_455Q",
+      "thumb": "https://i.ytimg.com/vi/c4SiIq_455Q/mqdefault.jpg"
+    },
+    {
+      "id": "E3LzvVwAHQ0",
+      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
+      "published": "2026-12-10T22:35:38+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=E3LzvVwAHQ0",
+      "thumb": "https://i.ytimg.com/vi/E3LzvVwAHQ0/mqdefault.jpg"
+    },
+    {
+      "id": "ScyxKajUPC0",
+      "title": "pickleball test stream",
+      "published": "2026-12-10T21:23:58+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=ScyxKajUPC0",
+      "thumb": "https://i.ytimg.com/vi/ScyxKajUPC0/mqdefault.jpg"
+    },
+    {
+      "id": "6g8oN9ZGOF8",
+      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
+      "published": "2026-12-10T21:22:33+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=6g8oN9ZGOF8",
+      "thumb": "https://i.ytimg.com/vi/6g8oN9ZGOF8/mqdefault.jpg"
+    },
+    {
+      "id": "jNwwqAZrUDE",
+      "title": "pickleball test stream",
+      "published": "2026-12-10T20:09:07+00:00",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=jNwwqAZrUDE",
+      "thumb": "https://i.ytimg.com/vi/jNwwqAZrUDE/mqdefault.jpg"
+    },
     {
       "id": "ul8f9kDPdO8",
       "title": "pickleball test stream",
@@ -1546,16 +1628,16 @@
         },
         {
           "division": "1N",
-          "team": "Holy Name-Blue",
-          "wins": 2,
+          "team": "OL Lourdes-Blue",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "OL Lourdes-Blue",
+          "team": "Holy Name-Blue",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1658,6 +1740,13 @@
         },
         {
           "division": "2N",
+          "team": "St. Joan of Arc-Black",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Little Flower-Blue",
           "wins": 2,
           "losses": 0,
@@ -1674,19 +1763,12 @@
           "division": "2N",
           "team": "St. Monica-Red",
           "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 1,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Joan of Arc-Black",
+          "team": "OL Greenwood-Gold",
           "wins": 1,
           "losses": 1,
           "draws": 0
@@ -1936,6 +2018,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Pius X-Gold",
           "wins": 2,
           "losses": 0,
@@ -1953,13 +2042,6 @@
           "team": "St. Barnabas-Maroon",
           "wins": 2,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 1,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -1987,7 +2069,7 @@
           "division": "1A",
           "team": "St. Luke-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2006,7 +2088,14 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Red",
+          "team": "Christ the King-Black",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Ss. Fran. & Clare-Gray",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2020,14 +2109,7 @@
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Ss. Fran. & Clare-Gray",
+          "team": "Nativity-Red",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2076,14 +2158,14 @@
         },
         {
           "division": "2A",
-          "team": "St. Barnabas-Gold",
+          "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Malachy-Green",
+          "team": "St. Barnabas-Gold",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2097,16 +2179,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Matthew-Black",
-          "wins": 0,
+          "team": "Immac. Heart-White",
+          "wins": 1,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Simon-White",
-          "wins": 0,
-          "losses": 2,
           "draws": 0
         },
         {
@@ -2125,9 +2200,16 @@
         },
         {
           "division": "2A",
-          "team": "Immac. Heart-White",
+          "team": "St. Simon-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Matthew-Black",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2264,14 +2346,14 @@
         },
         {
           "division": "1N",
-          "team": "St. Maria Gor.-Red",
+          "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "St. Maria Gor.-Red",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2334,30 +2416,23 @@
         },
         {
           "division": "2A",
-          "team": "St. Louis de Mont.-Black",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "St. Luke-Blue",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Matthew-Black",
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Pius X-Gold",
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "Mount Carmel-White",
+          "wins": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2369,14 +2444,28 @@
         },
         {
           "division": "2A",
-          "team": "Mount Carmel-White",
+          "team": "St. Matthew-Black",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Louis de Mont.-Black",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "St. Thomas Aquin.-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Holy Name-Gold",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2390,6 +2479,13 @@
         },
         {
           "division": "2N",
+          "team": "Nativity-Red",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Little Flower-Yellow",
           "wins": 1,
           "losses": 1,
@@ -2397,37 +2493,9 @@
         },
         {
           "division": "2N",
-          "team": "Holy Name-Gold",
+          "team": "Lumen Christi-White",
           "wins": 1,
           "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Lumen Christi-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Ss. Fran. & Clare-Gray",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "St. Susanna-Royal",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Lourdes-Gold",
-          "wins": 0,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -2439,7 +2507,21 @@
         },
         {
           "division": "2N",
-          "team": "Nativity-Red",
+          "team": "Ss. Fran. & Clare-Gray",
+          "wins": 0,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Susanna-Royal",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Lourdes-Gold",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -2459,6 +2541,13 @@
         },
         {
           "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Pius X-Gold",
           "wins": 1,
           "losses": 1,
@@ -2466,7 +2555,7 @@
         },
         {
           "division": "1",
-          "team": "Immac. Heart-White",
+          "team": "Mount Carmel-Yellow",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -2475,7 +2564,7 @@
           "division": "1",
           "team": "St. Luke-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2488,13 +2577,6 @@
         {
           "division": "1",
           "team": "St. Matthew-Red",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Mount Carmel-Yellow",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -2564,14 +2646,14 @@
         },
         {
           "division": "2",
-          "team": "Nativity-Black",
+          "team": "St. Jude-Gold",
           "wins": 0,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "St. Jude-Gold",
+          "team": "Nativity-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -9717,16 +9799,16 @@
       "startTime": "18:30",
       "endTime": "19:30",
       "venue": "Holy Name Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": "1N",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 39
       },
       "team2": {
         "name": "Holy Name-Blue",
-        "score": null
+        "score": 35
       },
       "id": "9f7911e5bd83",
       "season": "2026-2027 Boys Basketball",
