@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-10T16:46:17.848Z",
+  "scrapedAt": "2026-12-11T18:09:14.250Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -966,14 +966,14 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Black",
-          "wins": 2,
+          "team": "St. Malachy-Green",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "Nativity-Black",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -996,7 +996,7 @@
           "division": "1N",
           "team": "St. Christopher-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
