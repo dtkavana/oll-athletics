@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T08:30:14.809Z",
+  "scrapedAt": "2026-12-11T18:09:14.250Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,20 +38,44 @@
   ],
   "videos": [
     {
+      "id": "4yeKU09kM1I",
+      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "published": "2026-12-11T14:00:41+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=4yeKU09kM1I",
+      "thumb": "https://i.ytimg.com/vi/4yeKU09kM1I/mqdefault.jpg"
+    },
+    {
+      "id": "uX9jId-dFt0",
+      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "published": "2026-12-11T13:07:07+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=uX9jId-dFt0",
+      "thumb": "https://i.ytimg.com/vi/uX9jId-dFt0/mqdefault.jpg"
+    },
+    {
+      "id": "c4SiIq_455Q",
+      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
+      "published": "2026-12-11T12:16:07+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=c4SiIq_455Q",
+      "thumb": "https://i.ytimg.com/vi/c4SiIq_455Q/mqdefault.jpg"
+    },
+    {
+      "id": "6g8oN9ZGOF8",
+      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
+      "published": "2026-12-11T10:36:49+00:00",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=6g8oN9ZGOF8",
+      "thumb": "https://i.ytimg.com/vi/6g8oN9ZGOF8/mqdefault.jpg"
+    },
+    {
       "id": "sLu2i5BGMqk",
       "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
       "published": "2026-12-11T01:50:10+00:00",
       "date": "2026-12-11",
       "url": "https://www.youtube.com/watch?v=sLu2i5BGMqk",
       "thumb": "https://i.ytimg.com/vi/sLu2i5BGMqk/mqdefault.jpg"
-    },
-    {
-      "id": "4yeKU09kM1I",
-      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
-      "published": "2026-12-11T00:46:30+00:00",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=4yeKU09kM1I",
-      "thumb": "https://i.ytimg.com/vi/4yeKU09kM1I/mqdefault.jpg"
     },
     {
       "id": "YfSmbN-oXfs",
@@ -62,28 +86,12 @@
       "thumb": "https://i.ytimg.com/vi/YfSmbN-oXfs/mqdefault.jpg"
     },
     {
-      "id": "uX9jId-dFt0",
-      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
-      "published": "2026-12-10T23:55:38+00:00",
-      "date": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=uX9jId-dFt0",
-      "thumb": "https://i.ytimg.com/vi/uX9jId-dFt0/mqdefault.jpg"
-    },
-    {
       "id": "b28olnTcUks",
       "title": "Cadet A Holiday Tournament,  St. Thomas Aquinas and Little Flower, 12/10/2026",
       "published": "2026-12-10T23:40:49+00:00",
       "date": "2026-12-10",
       "url": "https://www.youtube.com/watch?v=b28olnTcUks",
       "thumb": "https://i.ytimg.com/vi/b28olnTcUks/mqdefault.jpg"
-    },
-    {
-      "id": "c4SiIq_455Q",
-      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
-      "published": "2026-12-10T22:36:27+00:00",
-      "date": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=c4SiIq_455Q",
-      "thumb": "https://i.ytimg.com/vi/c4SiIq_455Q/mqdefault.jpg"
     },
     {
       "id": "E3LzvVwAHQ0",
@@ -100,14 +108,6 @@
       "date": "2026-12-10",
       "url": "https://www.youtube.com/watch?v=ScyxKajUPC0",
       "thumb": "https://i.ytimg.com/vi/ScyxKajUPC0/mqdefault.jpg"
-    },
-    {
-      "id": "6g8oN9ZGOF8",
-      "title": "Cadet A Holiday Tournament, St. Pius vs. St. Joan of Arc, 12/10/2026",
-      "published": "2026-12-10T21:22:33+00:00",
-      "date": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=6g8oN9ZGOF8",
-      "thumb": "https://i.ytimg.com/vi/6g8oN9ZGOF8/mqdefault.jpg"
     },
     {
       "id": "jNwwqAZrUDE",
@@ -1886,14 +1886,14 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Black",
-          "wins": 2,
+          "team": "St. Malachy-Green",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "Nativity-Black",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1916,7 +1916,7 @@
           "division": "1N",
           "team": "St. Christopher-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
