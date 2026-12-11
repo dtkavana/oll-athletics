@@ -1,0 +1,21 @@
+{
+  "note": "Scores CYO has not posted. Ratings use one only while that game is still unscored. Standings get the win and loss only while each team is still on the record CYO published before the game. A posted CYO score, or a standings row that has already moved, replaces this.",
+  "games": [
+    {
+      "id": "415196440154",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "venue": "Nativity Gym",
+      "league": "Cadet A Boys",
+      "division": "1N",
+      "team1": "Holy Spirit Geist-Blue",
+      "score1": 32,
+      "team2": "Nativity-Black",
+      "score2": 48,
+      "standingsBaseline": {
+        "Holy Spirit Geist-Blue": { "wins": 1, "losses": 0, "draws": 0 },
+        "Nativity-Black": { "wins": 1, "losses": 0, "draws": 0 }
+      }
+    }
+  ]
+}

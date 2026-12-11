@@ -148,8 +148,8 @@
       "venue": "OL Lourdes Gym",
       "opponent": "Little Flower",
       "site": "home",
-      "oll": null,
-      "opp": null
+      "oll": 55,
+      "opp": 24
     },
     {
       "id": "5866c4ae7c81",
@@ -158,8 +158,8 @@
       "venue": "OL Lourdes Gym",
       "opponent": "St. Thomas Aquinas",
       "site": "home",
-      "oll": null,
-      "opp": null
+      "oll": 20,
+      "opp": 58
     },
     {
       "id": "d4207e87df26",

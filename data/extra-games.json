@@ -3,19 +3,46 @@
   "games": [
     {
       "date": "2026-12-10",
+      "startTime": "16:30",
+      "endTime": null,
+      "venue": "OL Lourdes Gym",
+      "status": "Played",
+      "league": "Cadet A Boys",
+      "division": null,
+      "team1": {
+        "name": "St. Pius X-Purple",
+        "score": 49
+      },
+      "team2": {
+        "name": "St. Joan of Arc-Black",
+        "score": 20
+      },
+      "season": "2026-2027 Boys Basketball",
+      "tournament": {
+        "name": "OLL Cadet A Holiday Basketball",
+        "round": null,
+        "host": "OL Lourdes",
+        "notes": "Added game"
+      },
+      "teamIds": [],
+      "homeSide": null,
+      "id": "7c15a0c5da00"
+    },
+    {
+      "date": "2026-12-10",
       "startTime": "17:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 55
       },
       "team2": {
         "name": "Little Flower-Blue",
-        "score": null
+        "score": 24
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -35,16 +62,16 @@
       "startTime": "19:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "Little Flower-Blue",
-        "score": null
+        "score": 13
       },
       "team2": {
         "name": "St. Thomas Aquin.-Blue",
-        "score": null
+        "score": 52
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -62,16 +89,16 @@
       "startTime": "20:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Thomas Aquin.-Blue",
-        "score": null
+        "score": 58
       },
       "team2": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 20
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {

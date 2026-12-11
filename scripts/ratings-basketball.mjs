@@ -388,6 +388,28 @@ function assignBaselines (teams) {
   }
 }
 
+/** Replace a pool starting rating. The team is marked so the page can star it. */
+async function applyManualBaselines (teams) {
+  let file
+  try {
+    file = JSON.parse(await readFile(resolve(ROOT, 'data/rating-baselines.json'), 'utf8'))
+  } catch {
+    return
+  }
+  const byId = new Map([...teams.values()].map(t => [t.id, t]))
+  for (const [id, baseline] of Object.entries(file.baselines ?? {})) {
+    const team = byId.get(id)
+    if (!team) {
+      log(`! manual baseline not matched: ${id}`)
+      continue
+    }
+    team.baseline = baseline
+    team.rating = baseline
+    team.manual = true
+    log(`manual baseline ${team.name} ${team.league} ${baseline}`)
+  }
+}
+
 function applyResults (teams, games) {
   const played = games
     .filter(g => g.team1.score != null && g.team2.score != null)
@@ -473,6 +495,7 @@ function publishTeam (team) {
     division: team.division,
     pool: team.pool,
     baseline: round1(team.baseline),
+    manual: team.manual || undefined,
     rating: round1(team.rating),
     delta: round1(team.rating - team.baseline),
     wins: team.wins + team.tourneyWins,
@@ -555,6 +578,71 @@ function buildFile ({ teams, logGames, skipped, standings, errors }) {
   }
 }
 
+/**
+ * Fill a CYO game that is still unscored. Once CYO posts both scores, the
+ * reported line is left unused.
+ */
+async function applyReportedScores (games) {
+  let file
+  try {
+    file = JSON.parse(await readFile(resolve(ROOT, 'data/score-overrides.json'), 'utf8'))
+  } catch {
+    return
+  }
+  const byId = new Map(games.map(g => [g.id, g]))
+  for (const row of file.games ?? []) {
+    const id = row.id || gameId({
+      date: row.date,
+      startTime: row.startTime,
+      venue: row.venue,
+      league: row.league,
+      division: row.division,
+      team1: { name: row.team1 },
+      team2: { name: row.team2 }
+    })
+    const game = byId.get(id)
+    if (!game) {
+      log(`! reported score not matched: ${row.team1} vs ${row.team2} ${row.date}`)
+      continue
+    }
+    if (game.team1.score != null && game.team2.score != null) {
+      log(`reported score skipped, CYO has ${game.team1.score}-${game.team2.score}: ${game.team1.name} vs ${game.team2.name}`)
+      continue
+    }
+    game.team1.score = row.score1
+    game.team2.score = row.score2
+    game.status = 'Played'
+    log(`reported score ${row.score1}-${row.score2}: ${game.team1.name} vs ${game.team2.name} ${game.date}`)
+  }
+}
+
+/** Same reported result, applied to CYO standings while each row is still the pre-game record. */
+async function applyReportedStandings (standings) {
+  let file
+  try {
+    file = JSON.parse(await readFile(resolve(ROOT, 'data/score-overrides.json'), 'utf8'))
+  } catch {
+    return standings
+  }
+  const next = standings.map(row => ({ ...row }))
+  for (const game of file.games ?? []) {
+    for (const row of next) {
+      if (row.league !== game.league || game.score1 == null || game.score2 == null) continue
+      const base = game.standingsBaseline?.[row.team]
+      if (!base) continue
+      if (row.wins !== base.wins || row.losses !== base.losses || row.draws !== (base.draws ?? 0)) continue
+      const mine = row.team === game.team1 ? game.score1 : row.team === game.team2 ? game.score2 : null
+      const theirs = row.team === game.team1 ? game.score2 : game.score1
+      if (mine == null || theirs == null) continue
+      if (mine > theirs) row.wins++
+      else if (mine < theirs) row.losses++
+      else row.draws++
+      log(`reported standings ${row.team} ${row.wins}-${row.losses}`)
+    }
+  }
+  return next
+}
+
 /** Scored games kept in data/extra-games.json, outside the CYO scrape. */
 async function localTournamentGames () {
   try {
@@ -586,9 +674,12 @@ async function main () {
     }
   }
 
+  await applyReportedScores(games)
+  const reportedStandings = await applyReportedStandings(standings)
   assignBaselines(teams)
+  await applyManualBaselines(teams)
   const { logGames, skipped } = applyResults(teams, games)
-  const file = buildFile({ teams, logGames, skipped, standings, errors })
+  const file = buildFile({ teams, logGames, skipped, standings: reportedStandings, errors })
 
   const ranked = file.bands.filter(b => b.teams)
   if (!ranked.length || ranked.every(b => b.teams < 8)) {

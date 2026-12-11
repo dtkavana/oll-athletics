@@ -1,0 +1,10 @@
+{
+  "note": "Hand-set starting ratings for Cadet A. Applied after the pool baseline and before results. The ratings page marks these teams with a star.",
+  "baselines": {
+    "cadet-a-boys--st-thomas-aquin-blue": 1776,
+    "cadet-a-boys--little-flower-blue": 1602,
+    "cadet-a-boys--st-susanna-gold": 1602,
+    "cadet-a-boys--st-roch-blue": 1602,
+    "cadet-a-boys--st-joan-of-arc-black": 1602
+  }
+}

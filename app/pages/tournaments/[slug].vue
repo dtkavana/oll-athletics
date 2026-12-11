@@ -29,6 +29,13 @@ function notesOf (games: Game[]) {
 
 const poolNotes = notesOf(page.games).filter(note => note.startsWith('Pool ')).sort()
 const bracketNotes = notesOf(page.games).filter(note => !note.startsWith('Pool '))
+const firstPool = page.games.find(game => game.tournament?.notes?.startsWith('Pool '))
+const earlyNotes = bracketNotes.filter(note => {
+  const game = gamesFor(note)[0]
+  if (!game || !firstPool) return false
+  return (game.date + (game.startTime ?? '')) <= (firstPool.date + (firstPool.startTime ?? ''))
+})
+const laterNotes = bracketNotes.filter(note => !earlyNotes.includes(note))
 
 function gamesFor (note: string) {
   return page.games.filter(game => game.tournament?.notes === note)
@@ -92,6 +99,30 @@ function nameOf (name: string) {
       Home team is listed first. A dash is a game waiting on a score, and a reported score counts in the ratings.
     </p>
 
+    <section v-for="note in earlyNotes" :key="note" class="section">
+      <div class="section__head"><h2>{{ note }}</h2></div>
+      <div class="card">
+        <template v-for="day in byDate(gamesFor(note))" :key="day.date">
+          <p class="daybar">{{ formatDate(day.date) }}</p>
+          <ul class="list">
+            <li v-for="game in day.games" :key="game.id" class="game">
+              <span class="game__time">{{ formatTime(game.startTime) }}</span>
+              <span class="game__sides">
+                <span class="side">
+                  <span class="side__name" :class="{ ours: isOurs(game.team1.name), winner: leading(game, 1) }">{{ nameOf(game.team1.name) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.team1.score) }}</span>
+                </span>
+                <span class="side">
+                  <span class="side__name" :class="{ ours: isOurs(game.team2.name), winner: leading(game, 2) }">{{ nameOf(game.team2.name) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.team2.score) }}</span>
+                </span>
+              </span>
+            </li>
+          </ul>
+        </template>
+      </div>
+    </section>
+
     <section v-for="note in poolNotes" :key="note" class="section">
       <div class="section__head"><h2>{{ note }}</h2></div>
       <p class="muted small teams">{{ teamsFor(note).map(nameOf).join(' · ') }}</p>
@@ -117,7 +148,7 @@ function nameOf (name: string) {
       </div>
     </section>
 
-    <section v-for="note in bracketNotes" :key="note" class="section">
+    <section v-for="note in laterNotes" :key="note" class="section">
       <div class="section__head"><h2>{{ note }}</h2></div>
       <div class="card">
         <template v-for="day in byDate(gamesFor(note))" :key="day.date">

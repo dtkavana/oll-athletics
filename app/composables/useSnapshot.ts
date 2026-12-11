@@ -16,6 +16,7 @@ import parishCalendar from '~~/data/parish-events.json'
 // Hand-entered games, including tournaments CYO has not published. Kept out of
 // the season archive so the daily scrape cannot drop them.
 import extraGamesFile from '~~/data/extra-games.json'
+import scoreOverridesFile from '~~/data/score-overrides.json'
 
 export interface Side { name: string; score: number | null }
 export interface TournamentRef { name: string; round: number | null; host: string | null; notes: string | null }
@@ -91,7 +92,60 @@ function applyExtraGames (source: Snapshot): Snapshot {
   return { ...source, games, teams }
 }
 
-const rawSnapshot = applyExtraGames(snapshot as unknown as Snapshot)
+interface ReportedScore {
+  league?: string
+  team1?: string
+  score1?: number
+  team2?: string
+  score2?: number
+  standingsBaseline?: Record<string, { wins: number, losses: number, draws: number }>
+}
+
+/** Count a score CYO has not posted yet, and stop once that team's row moves. */
+function applyReportedStandings (source: Snapshot): Snapshot {
+  const reported = (scoreOverridesFile as { games?: ReportedScore[] }).games ?? []
+  if (!reported.length) return source
+  let changed = false
+  const standings = source.standings.map(table => {
+    const touched = new Set<string>()
+    const rows = table.rows.map(row => {
+      for (const game of reported) {
+        if (game.league !== table.league || game.score1 == null || game.score2 == null) continue
+        const base = game.standingsBaseline?.[row.team]
+        if (!base) continue
+        if (row.wins !== base.wins || row.losses !== base.losses || row.draws !== base.draws) continue
+        const mine = row.team === game.team1 ? game.score1 : row.team === game.team2 ? game.score2 : null
+        const theirs = row.team === game.team1 ? game.score2 : game.score1
+        if (mine == null || theirs == null) continue
+        changed = true
+        touched.add(row.division ?? '')
+        return {
+          ...row,
+          wins: row.wins + (mine > theirs ? 1 : 0),
+          losses: row.losses + (mine < theirs ? 1 : 0),
+          draws: row.draws + (mine === theirs ? 1 : 0)
+        }
+      }
+      return row
+    })
+    if (!touched.size) return table
+    const indexed = rows.map((row, index) => ({ row, index }))
+    const resorted = indexed.map(item => item.row)
+    for (const division of touched) {
+      const members = indexed.filter(item => (item.row.division ?? '') === division)
+      const ordered = [...members].sort((a, b) =>
+        b.row.wins - a.row.wins || a.row.losses - b.row.losses || a.row.draws - b.row.draws || a.index - b.index)
+      let n = 0
+      for (const item of indexed) {
+        if ((item.row.division ?? '') === division) resorted[item.index] = ordered[n++]!.row
+      }
+    }
+    return { ...table, rows: resorted }
+  })
+  return changed ? { ...source, standings } : source
+}
+
+const rawSnapshot = applyReportedStandings(applyExtraGames(snapshot as unknown as Snapshot))
 export const data: Snapshot = {
   ...rawSnapshot,
   teams: applyCoachOverrides(rawSnapshot.teams)

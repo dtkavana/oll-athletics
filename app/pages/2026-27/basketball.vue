@@ -20,6 +20,8 @@ interface RatedTeam {
   division: string | null
   pool: number
   baseline: number
+  /** Starting rating was set by hand instead of the pool formula. */
+  manual?: boolean
   rating: number
   delta: number
   record: string
@@ -101,7 +103,8 @@ function ratingText (n: number) {
     <p class="muted small lead">
       {{ file.season }}. {{ file.model.scale }} {{ file.model.slices }} {{ file.model.update }}
       {{ file.model.sos }}
-      Lourdes and East Side are highlighted. Updated {{ updated }}.
+      Lourdes and East Side are highlighted. A star is a starting rating set by hand.
+      Updated {{ updated }}.
     </p>
     <p v-if="tournaments.length" class="muted small tourneys">
       Tournaments:
@@ -159,6 +162,7 @@ function ratingText (n: number) {
                 {{ team.name }} <span class="stats-mark">Stats</span>
               </NuxtLink>
               <template v-else>{{ team.name }}</template>
+              <abbr v-if="team.manual" class="manual" title="Altered. Starting rating set by hand">★</abbr>
             </td>
             <td>{{ leagueShort(team.league) }}</td>
             <td class="col-div">{{ team.division }}</td>
@@ -223,6 +227,14 @@ th, td { white-space: nowrap; }
   letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--navy);
+}
+.manual {
+  margin-left: 4px;
+  border: 0;
+  text-decoration: none;
+  color: var(--gold);
+  font-size: .95rem;
+  cursor: help;
 }
 @media (prefers-color-scheme: dark) {
   .team-link { text-decoration-color: var(--gold); }
