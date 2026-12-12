@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-11T18:09:14.250Z",
+  "scrapedAt": "2026-12-12T03:19:01.445Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1427,7 +1427,7 @@
         {
           "division": "1N",
           "team": "St. Malachy-Green",
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -1463,7 +1463,7 @@
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {

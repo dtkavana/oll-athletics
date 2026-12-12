@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T21:57:32.469Z",
+  "scrapedAt": "2026-12-12T03:19:01.445Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2347,7 +2347,7 @@
         {
           "division": "1N",
           "team": "St. Malachy-Green",
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -2383,7 +2383,7 @@
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
