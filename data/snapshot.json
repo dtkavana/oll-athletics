@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T08:43:37.288Z",
+  "scrapedAt": "2026-12-12T16:48:56.359Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "id": "sLu2i5BGMqk",
-      "title": "Cadet A Holiday Tournament,  OLL vs. St. Thomas Aquinas, 12/10/2026",
+      "title": "Cadet A Holiday Tournament,  Christ the King vs. Holy Name",
       "published": "2026-12-11T01:50:10+00:00",
       "date": "2026-12-11",
       "url": "https://www.youtube.com/watch?v=sLu2i5BGMqk",
@@ -1635,16 +1635,16 @@
         },
         {
           "division": "1N",
-          "team": "Holy Name-Blue",
-          "wins": 2,
-          "losses": 1,
+          "team": "Nativity-Black",
+          "wins": 3,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Nativity-Black",
-          "wins": 1,
-          "losses": 0,
+          "team": "Holy Name-Blue",
+          "wins": 2,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1658,7 +1658,7 @@
           "division": "1N",
           "team": "Holy Spirit Geist-Blue",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1679,7 +1679,7 @@
           "division": "1N",
           "team": "St. Roch-Blue",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1740,16 +1740,23 @@
         },
         {
           "division": "2N",
-          "team": "St. Joan of Arc-Black",
-          "wins": 2,
-          "losses": 1,
+          "team": "Little Flower-Blue",
+          "wins": 3,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
+          "team": "St. Joan of Arc-Black",
           "wins": 2,
-          "losses": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Greenwood-Gold",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1768,9 +1775,9 @@
         },
         {
           "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 1,
-          "losses": 1,
+          "team": "CYO-BYE-1",
+          "wins": 0,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -1785,13 +1792,6 @@
           "team": "St. Michael, Grnfld.-Blue",
           "wins": 0,
           "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "CYO-BYE-1",
-          "wins": 0,
-          "losses": 0,
           "draws": 0
         }
       ]
@@ -1900,6 +1900,20 @@
         },
         {
           "division": "1N",
+          "team": "St. Roch-Blue",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Christopher-Blue",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "OL Of Grace-Gold",
           "wins": 1,
           "losses": 1,
@@ -1914,23 +1928,9 @@
         },
         {
           "division": "1N",
-          "team": "St. Christopher-Blue",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Roch-Blue",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Holy Name-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2458,14 +2458,14 @@
         },
         {
           "division": "2N",
-          "team": "St. Thomas Aquin.-Blue",
-          "wins": 2,
+          "team": "Holy Name-Gold",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "Holy Name-Gold",
+          "team": "St. Thomas Aquin.-Blue",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2488,7 +2488,7 @@
           "division": "2N",
           "team": "Little Flower-Yellow",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {

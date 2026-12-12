@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:48:36.532Z",
+  "generatedAt": "2026-12-12T16:55:06.345Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 188,
-    "leagueGames": 184,
+    "games": 197,
+    "leagueGames": 193,
     "tournamentGames": 4,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -31,7 +31,7 @@
         "4th Boys"
       ],
       "teams": 45,
-      "games": 40,
+      "games": 43,
       "rankings": [
         {
           "id": "4th-boys--st-joan-of-arc-red",
@@ -49,8 +49,27 @@
           "losses": 0,
           "leagueRecord": "4-0",
           "record": "4-0",
-          "sos": 1466.5,
+          "sos": 1485.6,
           "rank": 1
+        },
+        {
+          "id": "4th-boys--immac-heart-gray",
+          "band": "4th",
+          "school": "Immac. Heart",
+          "name": "Immac. Heart-Gray",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "3A",
+          "pool": 24,
+          "baseline": 1500,
+          "rating": 1599.2,
+          "delta": 99.2,
+          "wins": 3,
+          "losses": 0,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1483.3,
+          "rank": 2
         },
         {
           "id": "4th-boys--immac-heart-blue",
@@ -69,7 +88,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1479.8,
-          "rank": 2
+          "rank": 3
         },
         {
           "id": "4th-boys--st-jude-red",
@@ -88,7 +107,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1466.4,
-          "rank": 3
+          "rank": 4
         },
         {
           "id": "4th-boys--st-luke-gold",
@@ -107,7 +126,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1478.1,
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "4th-boys--st-charles-red",
@@ -126,25 +145,6 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1455.4,
-          "rank": 5
-        },
-        {
-          "id": "4th-boys--immac-heart-gray",
-          "band": "4th",
-          "school": "Immac. Heart",
-          "name": "Immac. Heart-Gray",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "3A",
-          "pool": 24,
-          "baseline": 1500,
-          "rating": 1570.8,
-          "delta": 70.8,
-          "wins": 2,
-          "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1490.9,
           "rank": 6
         },
         {
@@ -243,6 +243,25 @@
           "rank": 11
         },
         {
+          "id": "4th-boys--st-louis-de-mont-white",
+          "band": "4th",
+          "school": "St. Louis de Mont.",
+          "name": "St. Louis de Mont.-White",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "3A",
+          "pool": 24,
+          "baseline": 1500,
+          "rating": 1527.4,
+          "delta": 27.4,
+          "wins": 2,
+          "losses": 1,
+          "leagueRecord": "2-1",
+          "record": "2-1",
+          "sos": 1456,
+          "rank": 12
+        },
+        {
           "id": "4th-boys--st-christopher-red",
           "band": "4th",
           "school": "St. Christopher",
@@ -259,7 +278,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1451.1,
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "4th-boys--st-pius-x-black",
@@ -277,26 +296,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1465.7,
-          "rank": 13
-        },
-        {
-          "id": "4th-boys--st-louis-de-mont-white",
-          "band": "4th",
-          "school": "St. Louis de Mont.",
-          "name": "St. Louis de Mont.-White",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "3A",
-          "pool": 24,
-          "baseline": 1500,
-          "rating": 1503.3,
-          "delta": 3.3,
-          "wins": 1,
-          "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1493,
+          "sos": 1439.4,
           "rank": 14
         },
         {
@@ -334,7 +334,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1463.6,
+          "sos": 1451.5,
           "rank": 16
         },
         {
@@ -395,25 +395,6 @@
           "rank": 19
         },
         {
-          "id": "4th-boys--mount-carmel-white",
-          "band": "4th",
-          "school": "Mount Carmel",
-          "name": "Mount Carmel-White",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "3A",
-          "pool": 24,
-          "baseline": 1500,
-          "rating": 1496.7,
-          "delta": -3.3,
-          "wins": 1,
-          "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1507.3,
-          "rank": 20
-        },
-        {
           "id": "4th-boys--st-pius-x-gold",
           "band": "4th",
           "school": "St. Pius X",
@@ -430,7 +411,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1530.3,
-          "rank": 21
+          "rank": 20
         },
         {
           "id": "4th-boys--st-louis-de-mont-black",
@@ -449,7 +430,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1514.8,
-          "rank": 22
+          "rank": 21
         },
         {
           "id": "4th-boys--ss-fran-clare-navy",
@@ -468,7 +449,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1488.5,
-          "rank": 23
+          "rank": 22
         },
         {
           "id": "4th-boys--st-matthew-red",
@@ -486,8 +467,8 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1536.1,
-          "rank": 24
+          "sos": 1550.3,
+          "rank": 23
         },
         {
           "id": "4th-boys--st-simon-black",
@@ -505,8 +486,8 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1537,
-          "rank": 25
+          "sos": 1563.3,
+          "rank": 24
         },
         {
           "id": "4th-boys--nativity-black",
@@ -525,6 +506,25 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1517.4,
+          "rank": 25
+        },
+        {
+          "id": "4th-boys--holy-spirit-indy-green",
+          "band": "4th",
+          "school": "Holy Spirit, Indy",
+          "name": "Holy Spirit, Indy-Green",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "3N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1486.1,
+          "delta": -13.9,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1551.8,
           "rank": 26
         },
         {
@@ -585,25 +585,6 @@
           "rank": 29
         },
         {
-          "id": "4th-boys--central-cath-blue",
-          "band": "4th",
-          "school": "Central Cath.",
-          "name": "Central Cath.-Blue",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "3N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1470,
-          "delta": -30,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1467.8,
-          "rank": 30
-        },
-        {
           "id": "4th-boys--mount-carmel-blue",
           "band": "4th",
           "school": "Mount Carmel",
@@ -620,7 +601,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1494.6,
-          "rank": 31
+          "rank": 30
         },
         {
           "id": "4th-boys--ss-fran-clare-gray",
@@ -639,6 +620,25 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1562.9,
+          "rank": 31
+        },
+        {
+          "id": "4th-boys--mount-carmel-white",
+          "band": "4th",
+          "school": "Mount Carmel",
+          "name": "Mount Carmel-White",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "3A",
+          "pool": 24,
+          "baseline": 1500,
+          "rating": 1468.3,
+          "delta": -31.7,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1546,
           "rank": 32
         },
         {
@@ -657,7 +657,7 @@
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1528.1,
+          "sos": 1515.4,
           "rank": 33
         },
         {
@@ -813,25 +813,6 @@
           "rank": 41
         },
         {
-          "id": "4th-boys--holy-spirit-indy-green",
-          "band": "4th",
-          "school": "Holy Spirit, Indy",
-          "name": "Holy Spirit, Indy-Green",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "3N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1447.8,
-          "delta": -52.2,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1611.9,
-          "rank": 42
-        },
-        {
           "id": "4th-boys--st-roch-blue",
           "band": "4th",
           "school": "St. Roch",
@@ -848,7 +829,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1495,
-          "rank": 43
+          "rank": 42
         },
         {
           "id": "4th-boys--holy-name-blue",
@@ -867,6 +848,25 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1580.6,
+          "rank": 43
+        },
+        {
+          "id": "4th-boys--central-cath-blue",
+          "band": "4th",
+          "school": "Central Cath.",
+          "name": "Central Cath.-Blue",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "3N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1431.7,
+          "delta": -68.3,
+          "wins": 0,
+          "losses": 2,
+          "leagueRecord": "0-2",
+          "record": "0-2",
+          "sos": 1477,
           "rank": 44
         },
         {
@@ -879,13 +879,13 @@
           "division": "3A",
           "pool": 24,
           "baseline": 1500,
-          "rating": 1434.6,
-          "delta": -65.4,
+          "rating": 1410.5,
+          "delta": -89.5,
           "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1506.4,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1513.4,
           "rank": 45
         }
       ]
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 71,
+      "games": 74,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -949,13 +949,13 @@
           "division": "1N",
           "pool": 32,
           "baseline": 1825,
-          "rating": 1878.8,
-          "delta": 53.8,
+          "rating": 1880.3,
+          "delta": 55.3,
           "wins": 3,
           "losses": 0,
           "leagueRecord": "3-0",
           "record": "3-0",
-          "sos": 1656.9,
+          "sos": 1657.3,
           "rank": 3
         },
         {
@@ -1069,7 +1069,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1696.1,
+          "sos": 1694.7,
           "rank": 9
         },
         {
@@ -1088,7 +1088,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1681,
+          "sos": 1698.9,
           "rank": 10
         },
         {
@@ -1225,25 +1225,6 @@
           "rank": 17
         },
         {
-          "id": "56-a-boys--holy-name-blue",
-          "band": "56",
-          "school": "Holy Name",
-          "name": "Holy Name-Blue",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "1N",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1676.1,
-          "delta": -23.5,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1878.8,
-          "rank": 18
-        },
-        {
           "id": "56-a-boys--st-roch-blue",
           "band": "56",
           "school": "St. Roch",
@@ -1253,14 +1234,14 @@
           "division": "1N",
           "pool": 16,
           "baseline": 1699.6,
-          "rating": 1676.1,
-          "delta": -23.5,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1819.5,
-          "rank": 19
+          "rating": 1673.5,
+          "delta": -26.1,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1660,
+          "rank": 18
         },
         {
           "id": "56-a-boys--st-thomas-aquin-blue",
@@ -1279,7 +1260,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1716,
-          "rank": 20
+          "rank": 19
         },
         {
           "id": "56-a-boys--st-susanna-gold",
@@ -1298,6 +1279,25 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1600.2,
+          "rank": 20
+        },
+        {
+          "id": "56-a-boys--holy-name-blue",
+          "band": "56",
+          "school": "Holy Name",
+          "name": "Holy Name-Blue",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "1N",
+          "pool": 16,
+          "baseline": 1699.6,
+          "rating": 1643,
+          "delta": -56.6,
+          "wins": 0,
+          "losses": 2,
+          "leagueRecord": "0-2",
+          "record": "0-2",
+          "sos": 1776.9,
           "rank": 21
         },
         {
@@ -1681,6 +1681,25 @@
           "rank": 41
         },
         {
+          "id": "56-a-boys--st-christopher-blue",
+          "band": "56",
+          "school": "St. Christopher",
+          "name": "St. Christopher-Blue",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "1N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1517.5,
+          "delta": 17.5,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1788.4,
+          "rank": 42
+        },
+        {
           "id": "56-b-boys--st-luke-blue",
           "band": "56",
           "school": "St. Luke",
@@ -1697,7 +1716,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1520.6,
-          "rank": 42
+          "rank": 43
         },
         {
           "id": "56-b-boys--holy-spirit-geist-blue",
@@ -1716,7 +1735,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 43
+          "rank": 44
         },
         {
           "id": "56-b-boys--st-pius-x-white",
@@ -1735,7 +1754,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 44
+          "rank": 45
         },
         {
           "id": "56-b-boys--immac-heart-gray",
@@ -1754,7 +1773,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1562.4,
-          "rank": 45
+          "rank": 46
         },
         {
           "id": "56-b-boys--st-simon-white",
@@ -1773,7 +1792,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1587.8,
-          "rank": 46
+          "rank": 47
         },
         {
           "id": "56-b-boys--st-malachy-white",
@@ -1792,25 +1811,6 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1436.6,
-          "rank": 47
-        },
-        {
-          "id": "56-a-boys--st-christopher-blue",
-          "band": "56",
-          "school": "St. Christopher",
-          "name": "St. Christopher-Blue",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "1N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1483.2,
-          "delta": -16.8,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1845.2,
           "rank": 48
         },
         {
@@ -2076,7 +2076,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1172,
+          "sos": 1193.6,
           "rank": 62
         },
         {
@@ -2137,25 +2137,6 @@
           "rank": 65
         },
         {
-          "id": "56-c-boys--st-barnabas-maroon",
-          "band": "56",
-          "school": "St. Barnabas",
-          "name": "St. Barnabas-Maroon",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "1",
-          "pool": 40,
-          "baseline": 1251.2,
-          "rating": 1290.3,
-          "delta": 39.1,
-          "wins": 2,
-          "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1111.3,
-          "rank": 66
-        },
-        {
           "id": "56-b-boys--st-charles-white",
           "band": "56",
           "school": "St. Charles",
@@ -2172,7 +2153,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1557.4,
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "56-c-boys--st-barnabas-gold",
@@ -2191,7 +2172,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1217.1,
-          "rank": 68
+          "rank": 67
         },
         {
           "id": "56-c-boys--st-louis-de-mont-red",
@@ -2210,7 +2191,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1139.4,
-          "rank": 69
+          "rank": 68
         },
         {
           "id": "56-b-boys--st-roch-gold",
@@ -2229,6 +2210,25 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1515.7,
+          "rank": 69
+        },
+        {
+          "id": "56-c-boys--mount-carmel-blue",
+          "band": "56",
+          "school": "Mount Carmel",
+          "name": "Mount Carmel-Blue",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "1",
+          "pool": 48,
+          "baseline": 1218.3,
+          "rating": 1264.5,
+          "delta": 46.1,
+          "wins": 2,
+          "losses": 1,
+          "leagueRecord": "2-1",
+          "record": "2-1",
+          "sos": 1242.6,
           "rank": 70
         },
         {
@@ -2289,22 +2289,22 @@
           "rank": 73
         },
         {
-          "id": "56-c-boys--mount-carmel-blue",
+          "id": "56-c-boys--st-barnabas-maroon",
           "band": "56",
-          "school": "Mount Carmel",
-          "name": "Mount Carmel-Blue",
+          "school": "St. Barnabas",
+          "name": "St. Barnabas-Maroon",
           "league": "56 C Boys",
           "tier": "C",
           "division": "1",
-          "pool": 48,
-          "baseline": 1218.3,
-          "rating": 1221.4,
-          "delta": 3.1,
-          "wins": 1,
+          "pool": 40,
+          "baseline": 1251.2,
+          "rating": 1247.2,
+          "delta": -3.9,
+          "wins": 2,
           "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1240.2,
+          "leagueRecord": "2-1",
+          "record": "2-1",
+          "sos": 1162.3,
           "rank": 74
         },
         {
@@ -2456,7 +2456,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1247.7,
+          "sos": 1269.2,
           "rank": 82
         },
         {
@@ -2475,7 +2475,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1301.6,
+          "sos": 1280,
           "rank": 83
         },
         {
@@ -2513,7 +2513,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1290.3,
+          "sos": 1247.2,
           "rank": 85
         }
       ]
@@ -2527,7 +2527,7 @@
         "Cadet C Boys"
       ],
       "teams": 81,
-      "games": 77,
+      "games": 80,
       "rankings": [
         {
           "id": "cadet-a-boys--mount-carmel-blue",
@@ -2660,7 +2660,7 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "1-1",
-          "sos": 1766.8,
+          "sos": 1754.3,
           "rank": 7
         },
         {
@@ -2759,6 +2759,25 @@
           "rank": 12
         },
         {
+          "id": "cadet-a-boys--nativity-black",
+          "band": "Cadet",
+          "school": "Nativity",
+          "name": "Nativity-Black",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "1N",
+          "pool": 16,
+          "baseline": 1699.6,
+          "rating": 1761.2,
+          "delta": 61.6,
+          "wins": 3,
+          "losses": 0,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1533.6,
+          "rank": 13
+        },
+        {
           "id": "cadet-a-boys--ol-lourdes-blue",
           "band": "Cadet",
           "school": "OL Lourdes",
@@ -2774,26 +2793,7 @@
           "losses": 1,
           "leagueRecord": "3-0",
           "record": "4-1",
-          "sos": 1687.1,
-          "rank": 13
-        },
-        {
-          "id": "cadet-a-boys--nativity-black",
-          "band": "Cadet",
-          "school": "Nativity",
-          "name": "Nativity-Black",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "1N",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1743.4,
-          "delta": 43.8,
-          "wins": 2,
-          "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1534.2,
+          "sos": 1688.5,
           "rank": 14
         },
         {
@@ -3006,6 +3006,26 @@
           "rank": 25
         },
         {
+          "id": "cadet-a-boys--little-flower-blue",
+          "band": "Cadet",
+          "school": "Little Flower",
+          "name": "Little Flower-Blue",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 16,
+          "baseline": 1602,
+          "manual": true,
+          "rating": 1620.8,
+          "delta": 18.8,
+          "wins": 3,
+          "losses": 2,
+          "leagueRecord": "3-0",
+          "record": "3-2",
+          "sos": 1621.7,
+          "rank": 26
+        },
+        {
           "id": "cadet-b-boys--st-simon-white",
           "band": "Cadet",
           "school": "St. Simon",
@@ -3022,47 +3042,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1541.7,
-          "rank": 26
-        },
-        {
-          "id": "cadet-a-boys--st-joan-of-arc-black",
-          "band": "Cadet",
-          "school": "St. Joan of Arc",
-          "name": "St. Joan of Arc-Black",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1602,
-          "manual": true,
-          "rating": 1608.7,
-          "delta": 6.7,
-          "wins": 2,
-          "losses": 2,
-          "leagueRecord": "2-1",
-          "record": "2-2",
-          "sos": 1661.9,
           "rank": 27
-        },
-        {
-          "id": "cadet-a-boys--little-flower-blue",
-          "band": "Cadet",
-          "school": "Little Flower",
-          "name": "Little Flower-Blue",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 16,
-          "baseline": 1602,
-          "manual": true,
-          "rating": 1595.9,
-          "delta": -6.1,
-          "wins": 2,
-          "losses": 2,
-          "leagueRecord": "2-0",
-          "record": "2-2",
-          "sos": 1631.2,
-          "rank": 28
         },
         {
           "id": "cadet-b-boys--st-malachy-green",
@@ -3081,6 +3061,26 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1487.6,
+          "rank": 28
+        },
+        {
+          "id": "cadet-a-boys--st-joan-of-arc-black",
+          "band": "Cadet",
+          "school": "St. Joan of Arc",
+          "name": "St. Joan of Arc-Black",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1602,
+          "manual": true,
+          "rating": 1583.8,
+          "delta": -18.2,
+          "wins": 2,
+          "losses": 3,
+          "leagueRecord": "2-2",
+          "record": "2-3",
+          "sos": 1653.7,
           "rank": 29
         },
         {
@@ -3100,28 +3100,8 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1737.4,
+          "sos": 1746.3,
           "rank": 30
-        },
-        {
-          "id": "cadet-a-boys--st-roch-blue",
-          "band": "Cadet",
-          "school": "St. Roch",
-          "name": "St. Roch-Blue",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "1N",
-          "pool": 16,
-          "baseline": 1602,
-          "manual": true,
-          "rating": 1550,
-          "delta": -52,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1636,
-          "rank": 31
         },
         {
           "id": "cadet-b-boys--st-luke-blue",
@@ -3140,7 +3120,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1530.8,
-          "rank": 32
+          "rank": 31
         },
         {
           "id": "cadet-b-boys--st-maria-gor-red",
@@ -3159,7 +3139,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1391.3,
-          "rank": 33
+          "rank": 32
         },
         {
           "id": "cadet-b-boys--st-pius-x-purple",
@@ -3178,6 +3158,26 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1523.3,
+          "rank": 33
+        },
+        {
+          "id": "cadet-a-boys--st-roch-blue",
+          "band": "Cadet",
+          "school": "St. Roch",
+          "name": "St. Roch-Blue",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "1N",
+          "pool": 16,
+          "baseline": 1602,
+          "manual": true,
+          "rating": 1532.2,
+          "delta": -69.8,
+          "wins": 0,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1677.7,
           "rank": 34
         },
         {
@@ -3215,7 +3215,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1646.1,
+          "sos": 1633.6,
           "rank": 36
         },
         {
@@ -3386,7 +3386,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1639.7,
+          "sos": 1652.1,
           "rank": 45
         },
         {
@@ -3523,6 +3523,25 @@
           "rank": 52
         },
         {
+          "id": "cadet-b-boys--holy-name-gold",
+          "band": "Cadet",
+          "school": "Holy Name",
+          "name": "Holy Name-Gold",
+          "league": "Cadet B Boys",
+          "tier": "B",
+          "division": "2N",
+          "pool": 16,
+          "baseline": 1300.4,
+          "rating": 1377.1,
+          "delta": 76.7,
+          "wins": 3,
+          "losses": 0,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1249.8,
+          "rank": 53
+        },
+        {
           "id": "cadet-b-boys--st-thomas-aquin-blue",
           "band": "Cadet",
           "school": "St. Thomas Aquin.",
@@ -3538,8 +3557,8 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1293.9,
-          "rank": 53
+          "sos": 1284.3,
+          "rank": 54
         },
         {
           "id": "cadet-b-boys--card-ritter-jr-h-gray",
@@ -3558,25 +3577,6 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1238.8,
-          "rank": 54
-        },
-        {
-          "id": "cadet-b-boys--holy-name-gold",
-          "band": "Cadet",
-          "school": "Holy Name",
-          "name": "Holy Name-Gold",
-          "league": "Cadet B Boys",
-          "tier": "B",
-          "division": "2N",
-          "pool": 16,
-          "baseline": 1300.4,
-          "rating": 1357.8,
-          "delta": 57.4,
-          "wins": 2,
-          "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1240.1,
           "rank": 55
         },
         {
@@ -3770,25 +3770,6 @@
           "rank": 65
         },
         {
-          "id": "cadet-b-boys--little-flower-yellow",
-          "band": "Cadet",
-          "school": "Little Flower",
-          "name": "Little Flower-Yellow",
-          "league": "Cadet B Boys",
-          "tier": "B",
-          "division": "2N",
-          "pool": 16,
-          "baseline": 1300.4,
-          "rating": 1288.4,
-          "delta": -12,
-          "wins": 1,
-          "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1318.4,
-          "rank": 66
-        },
-        {
           "id": "cadet-b-boys--st-matthew-black",
           "band": "Cadet",
           "school": "St. Matthew",
@@ -3805,7 +3786,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1530.8,
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "cadet-b-boys--st-roch-gold",
@@ -3823,8 +3804,8 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1288.4,
-          "rank": 68
+          "sos": 1269.1,
+          "rank": 67
         },
         {
           "id": "cadet-b-boys--st-susanna-royal",
@@ -3842,8 +3823,8 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1357.8,
-          "rank": 69
+          "sos": 1377.1,
+          "rank": 68
         },
         {
           "id": "cadet-b-boys--ol-lourdes-gold",
@@ -3862,6 +3843,25 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1360.2,
+          "rank": 69
+        },
+        {
+          "id": "cadet-b-boys--little-flower-yellow",
+          "band": "Cadet",
+          "school": "Little Flower",
+          "name": "Little Flower-Yellow",
+          "league": "Cadet B Boys",
+          "tier": "B",
+          "division": "2N",
+          "pool": 16,
+          "baseline": 1300.4,
+          "rating": 1269.1,
+          "delta": -31.3,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1338,
           "rank": 70
         },
         {
@@ -3994,7 +3994,7 @@
           "losses": 3,
           "leagueRecord": "0-3",
           "record": "0-3",
-          "sos": 1339.1,
+          "sos": 1345.6,
           "rank": 77
         },
         {
