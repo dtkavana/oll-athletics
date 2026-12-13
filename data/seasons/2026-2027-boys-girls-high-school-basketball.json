@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-13T06:50:56.055Z",
+  "scrapedAt": "2026-12-13T21:51:51.441Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -462,9 +462,16 @@
       "rows": [
         {
           "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 2,
+          "team": "Christ the King-Black",
+          "wins": 3,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Maria Gor.-Red",
+          "wins": 3,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -478,26 +485,19 @@
           "division": "1",
           "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
           "division": "1",
           "team": "St. Luke-Yellow",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1",
           "team": "Mount Carmel-White",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Christ the King-Black",
           "wins": 0,
           "losses": 0,
           "draws": 0
@@ -513,7 +513,7 @@
           "division": "1",
           "team": "St. Simon-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
