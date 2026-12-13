@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-10T00:53:06.587Z",
+  "scrapedAt": "2026-12-13T01:59:17.002Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -539,6 +539,13 @@
         },
         {
           "division": "2",
+          "team": "St. Joseph-Blue",
+          "wins": 1,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
           "team": "Good Shepherd-White",
           "wins": 1,
           "losses": 1,
@@ -548,7 +555,7 @@
           "division": "2",
           "team": "Nativity-Red",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -561,13 +568,6 @@
         {
           "division": "2",
           "team": "St. Barnabas-Yellow",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "St. Joseph-Blue",
           "wins": 0,
           "losses": 0,
           "draws": 0
