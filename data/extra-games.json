@@ -118,16 +118,16 @@
       "startTime": "12:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "Christ the King-Black",
-        "score": null
+        "score": 40
       },
       "team2": {
         "name": "Holy Name-Blue",
-        "score": null
+        "score": 15
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -145,16 +145,16 @@
       "startTime": "13:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "Holy Name-Blue",
-        "score": null
+        "score": 21
       },
       "team2": {
         "name": "St. Barnabas-Maroon",
-        "score": null
+        "score": 50
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -172,16 +172,16 @@
       "startTime": "15:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "Christ the King-Black",
-        "score": null
+        "score": 39
       },
       "team2": {
         "name": "St. Barnabas-Maroon",
-        "score": null
+        "score": 51
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -199,16 +199,16 @@
       "startTime": "16:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Luke-Royal",
-        "score": null
+        "score": 55
       },
       "team2": {
         "name": "St. Simon-Royal",
-        "score": null
+        "score": 52
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -226,16 +226,16 @@
       "startTime": "17:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Roch-Blue",
-        "score": null
+        "score": 21
       },
       "team2": {
         "name": "St. Luke-Royal",
-        "score": null
+        "score": 48
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -253,16 +253,16 @@
       "startTime": "19:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Simon-Royal",
-        "score": null
+        "score": 64
       },
       "team2": {
         "name": "St. Roch-Blue",
-        "score": null
+        "score": 21
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -369,7 +369,7 @@
         "score": null
       },
       "team2": {
-        "name": "Pool A runner-up",
+        "name": "OL Lourdes-Blue",
         "score": null
       },
       "season": "2026-2027 Boys Basketball",
@@ -379,8 +379,10 @@
         "host": "OL Lourdes",
         "notes": "Play-in"
       },
-      "teamIds": [],
-      "homeSide": null,
+      "teamIds": [
+        "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue"
+      ],
+      "homeSide": 2,
       "id": "bfeb4ae0ed15"
     },
     {
@@ -392,11 +394,11 @@
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
-        "name": "Pool A winner",
+        "name": "St. Thomas Aquin.-Blue",
         "score": null
       },
       "team2": {
-        "name": "Pool B runner-up",
+        "name": "Christ the King-Black",
         "score": null
       },
       "season": "2026-2027 Boys Basketball",
@@ -419,7 +421,7 @@
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
-        "name": "Pool C winner",
+        "name": "St. Luke-Royal",
         "score": null
       },
       "team2": {
@@ -446,7 +448,7 @@
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
-        "name": "Pool B winner",
+        "name": "St. Barnabas-Maroon",
         "score": null
       },
       "team2": {
@@ -477,7 +479,7 @@
         "score": null
       },
       "team2": {
-        "name": "Pool C runner-up",
+        "name": "St. Simon-Royal",
         "score": null
       },
       "season": "2026-2027 Boys Basketball",
