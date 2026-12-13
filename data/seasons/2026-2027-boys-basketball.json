@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-13T01:59:17.002Z",
+  "scrapedAt": "2026-12-13T06:50:56.055Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -666,9 +666,9 @@
         },
         {
           "division": "1A",
-          "team": "CYO-BYE",
+          "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -687,9 +687,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "CYO-BYE",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -764,6 +764,13 @@
         },
         {
           "division": "2A",
+          "team": "St. Luke-Royal",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "Christ the King-Black",
           "wins": 2,
           "losses": 0,
@@ -778,13 +785,6 @@
         },
         {
           "division": "2A",
-          "team": "St. Malachy-Green",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "St. Jude-Red",
           "wins": 1,
           "losses": 1,
@@ -792,7 +792,7 @@
         },
         {
           "division": "2A",
-          "team": "St. Luke-Royal",
+          "team": "St. Malachy-Green",
           "wins": 1,
           "losses": 0,
           "draws": 0
@@ -801,7 +801,7 @@
           "division": "2A",
           "team": "OL Of Grace-Gold",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {

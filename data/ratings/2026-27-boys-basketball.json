@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:05:53.845Z",
+  "generatedAt": "2026-12-13T06:56:33.265Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 207,
-    "leagueGames": 203,
+    "games": 208,
+    "leagueGames": 204,
     "tournamentGames": 4,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -2527,7 +2527,7 @@
         "Cadet C Boys"
       ],
       "teams": 81,
-      "games": 84,
+      "games": 85,
       "rankings": [
         {
           "id": "cadet-a-boys--mount-carmel-blue",
@@ -2558,13 +2558,13 @@
           "division": "2A",
           "pool": 40,
           "baseline": 1858.9,
-          "rating": 1897.1,
-          "delta": 38.1,
-          "wins": 1,
+          "rating": 1910.8,
+          "delta": 51.9,
+          "wins": 2,
           "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1841.4,
+          "leagueRecord": "2-0",
+          "record": "2-0",
+          "sos": 1736.8,
           "rank": 2
         },
         {
@@ -2603,7 +2603,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1763.3,
+          "sos": 1770.2,
           "rank": 4
         },
         {
@@ -2641,7 +2641,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1724.9,
+          "sos": 1718,
           "rank": 6
         },
         {
@@ -2736,7 +2736,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1700.5,
+          "sos": 1695.9,
           "rank": 11
         },
         {
@@ -2911,25 +2911,6 @@
           "rank": 20
         },
         {
-          "id": "cadet-a-boys--ol-of-grace-gold",
-          "band": "Cadet",
-          "school": "OL Of Grace",
-          "name": "OL Of Grace-Gold",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2A",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1646,
-          "delta": -53.6,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1814.9,
-          "rank": 21
-        },
-        {
           "id": "cadet-b-boys--mount-carmel-gold",
           "band": "Cadet",
           "school": "Mount Carmel",
@@ -2946,6 +2927,25 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1485.4,
+          "rank": 21
+        },
+        {
+          "id": "cadet-a-boys--ol-of-grace-gold",
+          "band": "Cadet",
+          "school": "OL Of Grace",
+          "name": "OL Of Grace-Gold",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2A",
+          "pool": 16,
+          "baseline": 1699.6,
+          "rating": 1632.3,
+          "delta": -67.3,
+          "wins": 0,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1846.9,
           "rank": 22
         },
         {

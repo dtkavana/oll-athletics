@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-13T01:59:17.002Z",
+  "scrapedAt": "2026-12-13T06:50:56.055Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -97,16 +97,16 @@
       "startTime": "17:00",
       "endTime": "18:00",
       "venue": "CYO Center",
-      "status": "Paired",
+      "status": "Played",
       "league": "Fr. So. Boys Mixed",
       "division": "2",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 38
       },
       "team2": {
         "name": "St. Jude-Gold",
-        "score": null
+        "score": 55
       },
       "id": "1f16bd1bcc11",
       "season": "2026-2027 Boys & Girls High School Basketball",
@@ -400,16 +400,23 @@
         },
         {
           "division": "2",
+          "team": "St. Jude-Gold",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
           "team": "OL Lourdes-Blue",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2",
           "team": "Good Shepherd-Blue",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -430,19 +437,12 @@
           "division": "2",
           "team": "Lumen Christi-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2",
           "team": "Holy Spirit Geist-Navy",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "St. Jude-Gold",
           "wins": 0,
           "losses": 0,
           "draws": 0
