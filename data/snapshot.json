@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T07:03:05.936Z",
+  "scrapedAt": "2026-12-14T17:15:06.302Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,36 +38,44 @@
   ],
   "videos": [
     {
-      "id": "H7jGJxDVFC8",
-      "title": "CYO Cadet B Basketball, OLL vs. Lumen Christi, 12/13/2026",
-      "published": "2026-12-13T20:58:45+00:00",
-      "date": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
-      "thumb": "https://i.ytimg.com/vi/H7jGJxDVFC8/mqdefault.jpg"
-    },
-    {
       "id": "bHYYt7Y5JhE",
       "title": "CYO Cadet B Basketball, OLL vs. Lumen Christi, 12/13/2026",
-      "published": "2026-12-13T19:49:04+00:00",
-      "date": "2026-12-13",
+      "published": "2026-12-14T09:29:27+00:00",
+      "date": "2026-12-14",
       "url": "https://www.youtube.com/watch?v=bHYYt7Y5JhE",
       "thumb": "https://i.ytimg.com/vi/bHYYt7Y5JhE/mqdefault.jpg"
     },
     {
       "id": "tJ4IZq0t0JE",
       "title": "CYO 56A Basketball, OLL vs. SPN, 12/13/2026",
-      "published": "2026-12-13T18:55:47+00:00",
-      "date": "2026-12-13",
+      "published": "2026-12-14T08:17:10+00:00",
+      "date": "2026-12-14",
       "url": "https://www.youtube.com/watch?v=tJ4IZq0t0JE",
       "thumb": "https://i.ytimg.com/vi/tJ4IZq0t0JE/mqdefault.jpg"
     },
     {
       "id": "hzGcPDUgnb4",
       "title": "CYO 56B Basketball, OLL vs. OLG, 12/13/2026",
-      "published": "2026-12-13T17:42:18+00:00",
-      "date": "2026-12-13",
+      "published": "2026-12-14T07:29:58+00:00",
+      "date": "2026-12-14",
       "url": "https://www.youtube.com/watch?v=hzGcPDUgnb4",
       "thumb": "https://i.ytimg.com/vi/hzGcPDUgnb4/mqdefault.jpg"
+    },
+    {
+      "id": "T9HsCKXwGtA",
+      "title": "Cadet A Holiday Tournament, Christ the King vs Holy Name 12/12/2026",
+      "published": "2026-12-14T02:45:45+00:00",
+      "date": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=T9HsCKXwGtA",
+      "thumb": "https://i.ytimg.com/vi/T9HsCKXwGtA/mqdefault.jpg"
+    },
+    {
+      "id": "H7jGJxDVFC8",
+      "title": "CYO Cadet B Basketball, OLL vs. Lumen Christi, 12/13/2026",
+      "published": "2026-12-13T20:58:45+00:00",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
+      "thumb": "https://i.ytimg.com/vi/H7jGJxDVFC8/mqdefault.jpg"
     },
     {
       "id": "Uj0sHS3f9WY",
@@ -1660,6 +1668,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Simon-Royal",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Mount Carmel-Blue",
           "wins": 1,
           "losses": 0,
@@ -1702,16 +1717,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Simon-Royal",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Louis de Mont.-Red",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1730,15 +1738,15 @@
         },
         {
           "division": "1N",
-          "team": "Holy Name-Blue",
+          "team": "Card. Ritter Jr. H-Black",
           "wins": 2,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Card. Ritter Jr. H-Black",
-          "wins": 1,
+          "team": "Holy Name-Blue",
+          "wins": 2,
           "losses": 1,
           "draws": 0
         },
@@ -1767,7 +1775,7 @@
           "division": "1N",
           "team": "St. Roch-Blue",
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
           "draws": 0
         },
         {
@@ -1974,15 +1982,15 @@
         },
         {
           "division": "1N",
-          "team": "St. Malachy-Green",
+          "team": "Nativity-Black",
           "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Nativity-Black",
-          "wins": 2,
+          "team": "St. Malachy-Green",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -2025,7 +2033,7 @@
           "division": "1N",
           "team": "St. Thomas Aquin.-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2176,6 +2184,13 @@
         },
         {
           "division": "1N",
+          "team": "Ss. Fran. & Clare-Gray",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "Mount Carmel-White",
           "wins": 3,
           "losses": 0,
@@ -2185,7 +2200,7 @@
           "division": "1N",
           "team": "Nativity-Red",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2197,9 +2212,9 @@
         },
         {
           "division": "1N",
-          "team": "Ss. Fran. & Clare-Gray",
-          "wins": 2,
-          "losses": 0,
+          "team": "St. Luke-Blue",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2207,13 +2222,6 @@
           "team": "St. Jude-Gold",
           "wins": 1,
           "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Luke-Blue",
-          "wins": 1,
-          "losses": 1,
           "draws": 0
         },
         {
@@ -2309,7 +2317,7 @@
         },
         {
           "division": "2N",
-          "team": "Christ the King-Gold",
+          "team": "OL Of Grace-Navy",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -2323,8 +2331,8 @@
         },
         {
           "division": "2N",
-          "team": "OL Of Grace-Navy",
-          "wins": 1,
+          "team": "Christ the King-Gold",
+          "wins": 2,
           "losses": 1,
           "draws": 0
         },
@@ -2367,7 +2375,7 @@
           "division": "2N",
           "team": "OL Lourdes-Gold",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         }
       ]
@@ -2490,6 +2498,13 @@
         },
         {
           "division": "2A",
+          "team": "St. Luke-Blue",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "St. Jude-Red",
           "wins": 3,
           "losses": 0,
@@ -2504,16 +2519,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Luke-Blue",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "St. Pius X-Gold",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2541,12 +2549,19 @@
           "division": "2A",
           "team": "St. Louis de Mont.-Black",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Holy Name-Gold",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Card. Ritter Jr. H-Gray",
           "wins": 3,
           "losses": 0,
           "draws": 0
@@ -2560,8 +2575,15 @@
         },
         {
           "division": "2N",
-          "team": "Card. Ritter Jr. H-Gray",
-          "wins": 2,
+          "team": "Little Flower-Yellow",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "Lumen Christi-White",
+          "wins": 1,
           "losses": 0,
           "draws": 0
         },
@@ -2577,20 +2599,6 @@
           "team": "OL Lourdes-Gold",
           "wins": 1,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Little Flower-Yellow",
-          "wins": 1,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Lumen Christi-White",
-          "wins": 1,
-          "losses": 0,
           "draws": 0
         },
         {
@@ -2611,7 +2619,7 @@
           "division": "2N",
           "team": "St. Susanna-Royal",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         }
       ]
@@ -2629,15 +2637,8 @@
         },
         {
           "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
           "team": "Immac. Heart-White",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "draws": 0
         },
@@ -2652,7 +2653,28 @@
           "division": "1",
           "team": "Mount Carmel-Yellow",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Christ the King-Black",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Holy Spirit Geist-Blue",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2677,29 +2699,15 @@
           "draws": 0
         },
         {
-          "division": "1",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Holy Spirit Geist-Blue",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
           "division": "2",
-          "team": "Holy Spirit Geist-Navy",
+          "team": "St. Jude-Gold",
           "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "St. Jude-Gold",
+          "team": "Holy Spirit Geist-Navy",
           "wins": 3,
           "losses": 0,
           "draws": 0
@@ -9910,16 +9918,16 @@
       "startTime": "13:00",
       "endTime": "14:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "56 B Boys",
       "division": "2N",
       "team1": {
         "name": "OL Lourdes-Gold",
-        "score": null
+        "score": 6
       },
       "team2": {
         "name": "OL Of Grace-Navy",
-        "score": null
+        "score": 47
       },
       "id": "01fc3f18b529",
       "season": "2026-2027 Boys Basketball",
