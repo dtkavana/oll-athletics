@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T00:17:26.700Z",
+  "scrapedAt": "2026-12-14T01:52:11.923Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1890,6 +1890,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "Immac. Heart-Blue",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Simon-Royal",
           "wins": 2,
           "losses": 0,
@@ -1914,13 +1921,6 @@
           "team": "St. Luke-Royal",
           "wins": 2,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "Immac. Heart-Blue",
-          "wins": 2,
-          "losses": 0,
           "draws": 0
         },
         {
@@ -1955,7 +1955,7 @@
           "division": "1A",
           "team": "St. Maria Gor.-Navy",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2622,6 +2622,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "St. Simon-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Maria Gor.-Red",
           "wins": 1,
           "losses": 1,
@@ -2666,7 +2673,7 @@
           "division": "1",
           "team": "St. Matthew-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2680,13 +2687,13 @@
           "division": "1",
           "team": "Holy Spirit Geist-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
-          "division": "1",
-          "team": "St. Simon-Blue",
-          "wins": 0,
+          "division": "2",
+          "team": "Holy Spirit Geist-Navy",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -2715,28 +2722,21 @@
           "division": "2",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2",
           "team": "St. Simon-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2",
           "team": "Lumen Christi-Blue",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Holy Spirit Geist-Navy",
-          "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {

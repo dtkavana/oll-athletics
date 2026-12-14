@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:22:50.280Z",
+  "generatedAt": "2026-12-14T01:58:07.380Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 211,
-    "games": 233,
-    "leagueGames": 223,
+    "games": 234,
+    "leagueGames": 224,
     "tournamentGames": 10,
     "skippedGames": 0,
     "standingsMismatches": 0,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 87,
+      "games": 88,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -911,13 +911,13 @@
           "division": "1A",
           "pool": 48,
           "baseline": 1885.1,
-          "rating": 1936.5,
-          "delta": 51.4,
-          "wins": 2,
+          "rating": 1951.6,
+          "delta": 66.5,
+          "wins": 3,
           "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1839.5,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1789.8,
           "rank": 1
         },
         {
@@ -993,7 +993,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1840.1,
+          "sos": 1845.1,
           "rank": 5
         },
         {
@@ -1012,7 +1012,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1756.2,
+          "sos": 1748.7,
           "rank": 6
         },
         {
@@ -1187,25 +1187,6 @@
           "rank": 15
         },
         {
-          "id": "56-a-boys--st-maria-gor-navy",
-          "band": "56",
-          "school": "St. Maria Gor.",
-          "name": "St. Maria Gor.-Navy",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "1A",
-          "pool": 24,
-          "baseline": 1776.4,
-          "rating": 1705.5,
-          "delta": -70.9,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1838.4,
-          "rank": 16
-        },
-        {
           "id": "56-a-boys--st-charles-red",
           "band": "56",
           "school": "St. Charles",
@@ -1222,6 +1203,25 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
+          "rank": 16
+        },
+        {
+          "id": "56-a-boys--st-maria-gor-navy",
+          "band": "56",
+          "school": "St. Maria Gor.",
+          "name": "St. Maria Gor.-Navy",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "1A",
+          "pool": 24,
+          "baseline": 1776.4,
+          "rating": 1690.5,
+          "delta": -85.9,
+          "wins": 0,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1876.1,
           "rank": 17
         },
         {

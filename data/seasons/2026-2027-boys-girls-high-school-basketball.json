@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-13T21:51:51.441Z",
+  "scrapedAt": "2026-12-14T01:52:11.923Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -330,6 +330,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "St. Simon-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Maria Gor.-Red",
           "wins": 1,
           "losses": 1,
@@ -374,7 +381,7 @@
           "division": "1",
           "team": "St. Matthew-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -388,13 +395,13 @@
           "division": "1",
           "team": "Holy Spirit Geist-Blue",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
-          "division": "1",
-          "team": "St. Simon-Blue",
-          "wins": 0,
+          "division": "2",
+          "team": "Holy Spirit Geist-Navy",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -423,28 +430,21 @@
           "division": "2",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2",
           "team": "St. Simon-White",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2",
           "team": "Lumen Christi-Blue",
           "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Holy Spirit Geist-Navy",
-          "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
