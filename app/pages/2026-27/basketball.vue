@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import ratings from '~~/data/ratings/2026-27-boys-basketball.json'
-import { isOurs } from '~/composables/useSnapshot'
+import { formatDate, formatTime, isOurs } from '~/composables/useSnapshot'
 import { tournamentList } from '~/composables/useTournaments'
 
 const tournaments = tournamentList()
@@ -37,11 +37,24 @@ interface Band {
   rankings: RatedTeam[]
 }
 
+interface CadetGame {
+  id: string
+  date: string
+  startTime: string | null
+  venue: string | null
+  tournament: string | null
+  team1: string
+  score1: number | null
+  team2: string
+  score2: number | null
+}
+
 const file = ratings as unknown as {
   generatedAt: string
   season: string
   model: { scale: string; slices: string; update: string; sos: string }
   bands: Band[]
+  cadetASchedule?: CadetGame[]
 }
 
 const bands = file.bands
@@ -84,6 +97,35 @@ const updated = computed(() =>
   new Date(file.generatedAt).toLocaleString('en-US', {
     dateStyle: 'medium', timeStyle: 'short', timeZone: 'America/Indiana/Indianapolis'
   }))
+
+const cadetSchedule = file.cadetASchedule ?? []
+const scoreTeam = ref('')
+const cadetTeams = [...new Set(cadetSchedule.flatMap(game => [game.team1, game.team2]))].sort((a, b) => a.localeCompare(b))
+const filteredGames = computed(() => {
+  const name = scoreTeam.value
+  if (!name) return cadetSchedule
+  return cadetSchedule.filter(game => game.team1 === name || game.team2 === name)
+})
+const scoreDays = computed(() => {
+  const groups: { date: string, games: CadetGame[] }[] = []
+  for (const game of filteredGames.value) {
+    const group = groups.find(item => item.date === game.date)
+    if (group) group.games.push(game)
+    else groups.push({ date: game.date, games: [game] })
+  }
+  return groups
+})
+
+function points (score: number | null) {
+  return score == null ? '—' : String(score)
+}
+
+function leading (game: CadetGame, side: 1 | 2) {
+  const a = game.score1
+  const b = game.score2
+  if (a == null || b == null || a === b) return false
+  return side === 1 ? a > b : b > a
+}
 
 function leagueShort (leagueName: string) {
   return leagueName.replace(/ Boys$/, '')
@@ -175,6 +217,47 @@ function ratingText (n: number) {
       </table>
     </div>
     <p v-if="!rows.length" class="card empty">No teams match</p>
+
+    <section v-if="bandId === 'Cadet'" class="scores">
+      <div class="section__head">
+        <h2>Cadet A scores</h2>
+      </div>
+      <p class="muted small lead">
+        Every Cadet A game, league and holiday tournament, including games still waiting on a score.
+        A dash has no score yet. Holiday games are marked.
+      </p>
+      <div class="filters">
+        <select v-model="scoreTeam" aria-label="Filter scores by team">
+          <option value="">All teams</option>
+          <option v-for="name in cadetTeams" :key="name" :value="name">{{ name }}</option>
+        </select>
+        <p class="muted small count">{{ filteredGames.length }} games</p>
+      </div>
+      <div v-if="scoreDays.length" class="card">
+        <template v-for="day in scoreDays" :key="day.date">
+          <p class="daybar">{{ formatDate(day.date) }}</p>
+          <ul class="list">
+            <li v-for="game in day.games" :key="game.id" class="game">
+              <span class="game__time">
+                {{ formatTime(game.startTime) }}
+                <span v-if="game.tournament" class="tag">{{ game.tournament }}</span>
+              </span>
+              <span class="game__sides">
+                <span class="side">
+                  <span class="side__name" :class="{ ours: isOurs(game.team1), winner: leading(game, 1) }">{{ game.team1 }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.score1) }}</span>
+                </span>
+                <span class="side">
+                  <span class="side__name" :class="{ ours: isOurs(game.team2), winner: leading(game, 2) }">{{ game.team2 }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.score2) }}</span>
+                </span>
+              </span>
+            </li>
+          </ul>
+        </template>
+      </div>
+      <p v-else class="card empty">No games match</p>
+    </section>
   </div>
 </template>
 
@@ -241,12 +324,67 @@ th, td { white-space: nowrap; }
   .team-link:hover, .stats-mark { color: var(--gold); }
   .team-link:focus-visible { outline-color: var(--gold); }
 }
+.scores { margin-top: 28px; }
+.scores .lead { margin-bottom: 14px; }
+.list { list-style: none; margin: 0; padding: 0; }
+.game {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 8px 12px;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.game:last-child { border-bottom: 0; }
+.game__time {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--font-cond);
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+.tag {
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+.game__sides { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.75rem;
+  gap: 12px;
+  align-items: baseline;
+}
+.side__name {
+  font-family: var(--font-cond);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+.side__pts {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: .03em;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--muted);
+}
+.ours { color: var(--navy); }
+.winner { color: var(--text); }
+.side__pts.winner { color: var(--text); }
 @media (max-width: 640px) {
   .col-start, .col-div { display: none; }
+  .game { grid-template-columns: 5.5rem minmax(0, 1fr); }
 }
 @media (prefers-color-scheme: dark) {
   .grades button { border-color: var(--border); color: var(--text); }
   .grades button.on { background: var(--gold); color: var(--navy); border-color: var(--gold); }
   .filters input { border-color: var(--border); }
+  .ours, .tag { color: var(--gold); }
 }
 </style>

@@ -574,7 +574,46 @@ function buildFile ({ teams, logGames, skipped, standings, errors }) {
       scheduleErrors: errors.length
     },
     bands,
-    checks: { standingsMismatches: mismatches, skippedGames: skipped, scheduleErrors: errors }
+    checks: { standingsMismatches: mismatches, skippedGames: skipped, scheduleErrors: errors },
+    cadetASchedule: []
+  }
+}
+
+/** Cadet A league games plus the holiday tournament, including games still waiting on a score. */
+function publishCadetASchedule (games) {
+  const byKey = new Map()
+  for (const g of games) {
+    if ((g.league || '').trim() !== 'Cadet A Boys') continue
+    const name1 = g.team1?.name
+    const name2 = g.team2?.name
+    if (!name1 || !name2 || isBye(name1) || isBye(name2)) continue
+    const names = [name1, name2].sort()
+    const key = `${g.date}|${g.startTime ?? ''}|${names[0]}|${names[1]}`
+    const row = {
+      id: g.id,
+      date: g.date,
+      startTime: g.startTime ?? null,
+      venue: g.venue ?? null,
+      tournament: g.tournament ? (g.tournament.notes || g.tournament.name || 'Holiday') : null,
+      team1: name1,
+      score1: g.team1.score ?? null,
+      team2: name2,
+      score2: g.team2.score ?? null
+    }
+    const prev = byKey.get(key)
+    if (!prev || (prev.score1 == null && row.score1 != null)) byKey.set(key, row)
+  }
+  return [...byKey.values()].sort((a, b) =>
+    (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? ''))
+    || a.team1.localeCompare(b.team1))
+}
+
+async function cadetAHolidayGames () {
+  try {
+    const file = JSON.parse(await readFile(resolve(ROOT, 'data/extra-games.json'), 'utf8'))
+    return (file.games ?? []).filter(g => g.league === 'Cadet A Boys' && g.tournament)
+  } catch {
+    return []
   }
 }
 
@@ -675,11 +714,17 @@ async function main () {
   }
 
   await applyReportedScores(games)
+  const scheduleSource = [...games]
+  const scheduleIds = new Set(scheduleSource.map(g => g.id))
+  for (const g of await cadetAHolidayGames()) {
+    if (!scheduleIds.has(g.id)) scheduleSource.push(g)
+  }
   const reportedStandings = await applyReportedStandings(standings)
   assignBaselines(teams)
   await applyManualBaselines(teams)
   const { logGames, skipped } = applyResults(teams, games)
   const file = buildFile({ teams, logGames, skipped, standings: reportedStandings, errors })
+  file.cadetASchedule = publishCadetASchedule(scheduleSource)
 
   const ranked = file.bands.filter(b => b.teams)
   if (!ranked.length || ranked.every(b => b.teams < 8)) {
