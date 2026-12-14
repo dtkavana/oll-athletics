@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-13T21:51:51.441Z",
+  "scrapedAt": "2026-12-14T00:17:26.700Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2267,6 +2267,13 @@
         },
         {
           "division": "2A",
+          "team": "St. Pius X-White",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "Immac. Heart-White",
           "wins": 1,
           "losses": 1,
@@ -2276,14 +2283,7 @@
           "division": "2A",
           "team": "St. Charles-White",
           "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2A",
-          "team": "St. Pius X-White",
-          "wins": 0,
-          "losses": 1,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2399,15 +2399,15 @@
         },
         {
           "division": "1A",
-          "team": "St. Louis de Mont.-Red",
+          "team": "St. Simon-White",
           "wins": 2,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Simon-White",
-          "wins": 1,
+          "team": "St. Louis de Mont.-Red",
+          "wins": 2,
           "losses": 1,
           "draws": 0
         },
@@ -2422,7 +2422,7 @@
           "division": "1A",
           "team": "Immac. Heart-Blue",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
