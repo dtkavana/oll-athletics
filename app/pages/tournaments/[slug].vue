@@ -61,7 +61,12 @@ function byDate (games: Game[]) {
   return groups
 }
 
-function points (score: number | null) {
+function points (game: Game, side: 1 | 2) {
+  const score = side === 1 ? game.team1.score : game.team2.score
+  const other = side === 1 ? game.team2.score : game.team1.score
+  if (game.resultOnly && score != null && other != null && score !== other) {
+    return score > other ? 'W' : 'L'
+  }
   return score == null ? '—' : String(score)
 }
 
@@ -96,7 +101,7 @@ function nameOf (name: string) {
       <template v-if="first && last">
         {{ formatDate(first, { year: 'numeric' }) }}<template v-if="last !== first"> – {{ formatDate(last, { year: 'numeric' }) }}</template>.
       </template>
-      Home team is listed first. A dash is a game waiting on a score, and a reported score counts in the ratings.
+      Home team is listed first. A dash is a game waiting on a score. W and L mark a result whose point total is not listed. A reported score counts in the ratings.
     </p>
 
     <section v-for="note in earlyNotes" :key="note" class="section">
@@ -110,11 +115,11 @@ function nameOf (name: string) {
               <span class="game__sides">
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team1.name), winner: leading(game, 1) }">{{ nameOf(game.team1.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.team1.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game, 1) }}</span>
                 </span>
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team2.name), winner: leading(game, 2) }">{{ nameOf(game.team2.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.team2.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game, 2) }}</span>
                 </span>
               </span>
             </li>
@@ -135,11 +140,11 @@ function nameOf (name: string) {
               <span class="game__sides">
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team1.name), winner: leading(game, 1) }">{{ nameOf(game.team1.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.team1.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game, 1) }}</span>
                 </span>
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team2.name), winner: leading(game, 2) }">{{ nameOf(game.team2.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.team2.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game, 2) }}</span>
                 </span>
               </span>
             </li>
@@ -159,11 +164,11 @@ function nameOf (name: string) {
               <span class="game__sides">
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team1.name), winner: leading(game, 1) }">{{ nameOf(game.team1.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.team1.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game, 1) }}</span>
                 </span>
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team2.name), winner: leading(game, 2) }">{{ nameOf(game.team2.name) }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.team2.score) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game, 2) }}</span>
                 </span>
               </span>
             </li>

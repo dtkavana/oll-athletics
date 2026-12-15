@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:44:48.544Z",
+  "generatedAt": "2026-12-15T15:27:23.624Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -15,12 +15,12 @@
     "sos": "SOS is the average final rating of the opponents played."
   },
   "summary": {
-    "teams": 211,
-    "games": 250,
-    "leagueGames": 240,
-    "tournamentGames": 10,
+    "teams": 210,
+    "games": 255,
+    "leagueGames": 242,
+    "tournamentGames": 13,
     "skippedGames": 0,
-    "standingsMismatches": 0,
+    "standingsMismatches": 2,
     "scheduleErrors": 0
   },
   "bands": [
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 95,
+      "games": 96,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -2270,25 +2270,6 @@
           "rank": 72
         },
         {
-          "id": "56-c-boys--st-simon-white",
-          "band": "56",
-          "school": "St. Simon",
-          "name": "St. Simon-White",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "2",
-          "pool": 40,
-          "baseline": 1251.2,
-          "rating": 1251.2,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
-          "rank": 73
-        },
-        {
           "id": "56-c-boys--st-barnabas-maroon",
           "band": "56",
           "school": "St. Barnabas",
@@ -2305,7 +2286,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1162.3,
-          "rank": 74
+          "rank": 73
         },
         {
           "id": "56-c-boys--nativity-white",
@@ -2324,7 +2305,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1206.8,
-          "rank": 75
+          "rank": 74
         },
         {
           "id": "56-c-boys--immac-heart-blue",
@@ -2343,7 +2324,7 @@
           "leagueRecord": "0-0",
           "record": "0-0",
           "sos": null,
-          "rank": 76
+          "rank": 75
         },
         {
           "id": "56-c-boys--immac-heart-white",
@@ -2361,7 +2342,26 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1227.2,
+          "sos": 1245.6,
+          "rank": 76
+        },
+        {
+          "id": "56-c-boys--st-simon-white",
+          "band": "56",
+          "school": "St. Simon",
+          "name": "St. Simon-White",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "2",
+          "pool": 40,
+          "baseline": 1251.2,
+          "rating": 1214.3,
+          "delta": -36.8,
+          "wins": 0,
+          "losses": 1,
+          "leagueRecord": "0-1",
+          "record": "0-1",
+          "sos": 1207.4,
           "rank": 77
         },
         {
@@ -2384,6 +2384,25 @@
           "rank": 78
         },
         {
+          "id": "56-c-boys--st-malachy-green",
+          "band": "56",
+          "school": "St. Malachy",
+          "name": "St. Malachy-Green",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "2",
+          "pool": 32,
+          "baseline": 1175,
+          "rating": 1207.4,
+          "delta": 32.4,
+          "wins": 2,
+          "losses": 1,
+          "leagueRecord": "2-1",
+          "record": "2-1",
+          "sos": 1200.2,
+          "rank": 79
+        },
+        {
           "id": "56-c-boys--ss-fran-clare-white",
           "band": "56",
           "school": "Ss. Fran. & Clare",
@@ -2400,7 +2419,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1241.7,
-          "rank": 79
+          "rank": 80
         },
         {
           "id": "56-c-boys--st-matthew-white",
@@ -2419,25 +2438,6 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1209.8,
-          "rank": 80
-        },
-        {
-          "id": "56-c-boys--st-malachy-green",
-          "band": "56",
-          "school": "St. Malachy",
-          "name": "St. Malachy-Green",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "2",
-          "pool": 32,
-          "baseline": 1175,
-          "rating": 1170.6,
-          "delta": -4.4,
-          "wins": 1,
-          "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1193.2,
           "rank": 81
         },
         {
@@ -2456,7 +2456,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1206.1,
+          "sos": 1224.6,
           "rank": 82
         },
         {
@@ -2526,8 +2526,8 @@
         "Cadet B Boys",
         "Cadet C Boys"
       ],
-      "teams": 81,
-      "games": 104,
+      "teams": 80,
+      "games": 108,
       "rankings": [
         {
           "id": "cadet-a-boys--st-luke-royal",
@@ -2545,7 +2545,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "4-0",
-          "sos": 1703.3,
+          "sos": 1721.7,
           "rank": 1
         },
         {
@@ -2564,7 +2564,7 @@
           "losses": 0,
           "leagueRecord": "1-0",
           "record": "1-0",
-          "sos": 1825.5,
+          "sos": 1858.5,
           "rank": 2
         },
         {
@@ -2602,26 +2602,26 @@
           "losses": 2,
           "leagueRecord": "1-1",
           "record": "2-2",
-          "sos": 1769.1,
+          "sos": 1752.4,
           "rank": 4
         },
         {
-          "id": "cadet-a-boys--immac-heart-blue",
+          "id": "cadet-a-boys--st-pius-x-purple",
           "band": "Cadet",
-          "school": "Immac. Heart",
-          "name": "Immac. Heart-Blue",
+          "school": "St. Pius X",
+          "name": "St. Pius X-Purple",
           "league": "Cadet A Boys",
           "tier": "A",
           "division": "1A",
           "pool": 32,
           "baseline": 1825,
-          "rating": 1861,
-          "delta": 36,
-          "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1757.3,
+          "rating": 1858.5,
+          "delta": 33.5,
+          "wins": 2,
+          "losses": 1,
+          "leagueRecord": "1-1",
+          "record": "2-1",
+          "sos": 1778.9,
           "rank": 5
         },
         {
@@ -2660,26 +2660,26 @@
           "losses": 1,
           "leagueRecord": "3-0",
           "record": "4-1",
-          "sos": 1763.1,
+          "sos": 1777.8,
           "rank": 7
         },
         {
-          "id": "cadet-a-boys--st-pius-x-purple",
+          "id": "cadet-a-boys--immac-heart-blue",
           "band": "Cadet",
-          "school": "St. Pius X",
-          "name": "St. Pius X-Purple",
+          "school": "Immac. Heart",
+          "name": "Immac. Heart-Blue",
           "league": "Cadet A Boys",
           "tier": "A",
           "division": "1A",
           "pool": 32,
           "baseline": 1825,
-          "rating": 1825.5,
-          "delta": 0.5,
+          "rating": 1827.9,
+          "delta": 2.9,
           "wins": 1,
           "losses": 1,
-          "leagueRecord": "0-1",
+          "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1754.3,
+          "sos": 1774.4,
           "rank": 8
         },
         {
@@ -2698,7 +2698,7 @@
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1802.9,
+          "sos": 1800.7,
           "rank": 9
         },
         {
@@ -2717,7 +2717,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1701.5,
+          "sos": 1723.9,
           "rank": 10
         },
         {
@@ -2736,7 +2736,7 @@
           "losses": 0,
           "leagueRecord": "1-0",
           "record": "1-0",
-          "sos": 1629.5,
+          "sos": 1622.9,
           "rank": 11
         },
         {
@@ -2778,25 +2778,6 @@
           "rank": 13
         },
         {
-          "id": "cadet-a-boys--st-louis-de-mont-red",
-          "band": "Cadet",
-          "school": "St. Louis de Mont.",
-          "name": "St. Louis de Mont.-Red",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "1A",
-          "pool": 32,
-          "baseline": 1825,
-          "rating": 1757.3,
-          "delta": -67.7,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1861.6,
-          "rank": 14
-        },
-        {
           "id": "cadet-a-boys--card-ritter-jr-h-black",
           "band": "Cadet",
           "school": "Card. Ritter Jr. H",
@@ -2813,25 +2794,44 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1630.1,
+          "rank": 14
+        },
+        {
+          "id": "cadet-a-boys--ol-of-grace-gold",
+          "band": "Cadet",
+          "school": "OL Of Grace",
+          "name": "OL Of Grace-Gold",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2A",
+          "pool": 16,
+          "baseline": 1699.6,
+          "rating": 1705.9,
+          "delta": 6.3,
+          "wins": 2,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "2-3",
+          "sos": 1779.2,
           "rank": 15
         },
         {
-          "id": "cadet-a-boys--st-charles-red",
+          "id": "cadet-a-boys--st-louis-de-mont-red",
           "band": "Cadet",
-          "school": "St. Charles",
-          "name": "St. Charles-Red",
+          "school": "St. Louis de Mont.",
+          "name": "St. Louis de Mont.-Red",
           "league": "Cadet A Boys",
           "tier": "A",
           "division": "1A",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1699.6,
-          "delta": 0,
+          "pool": 32,
+          "baseline": 1825,
+          "rating": 1690.2,
+          "delta": -134.8,
           "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
+          "losses": 4,
+          "leagueRecord": "0-2",
+          "record": "0-4",
+          "sos": 1754.7,
           "rank": 16
         },
         {
@@ -2911,25 +2911,6 @@
           "rank": 20
         },
         {
-          "id": "cadet-a-boys--ol-of-grace-gold",
-          "band": "Cadet",
-          "school": "OL Of Grace",
-          "name": "OL Of Grace-Gold",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2A",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1632.3,
-          "delta": -67.3,
-          "wins": 0,
-          "losses": 3,
-          "leagueRecord": "0-3",
-          "record": "0-3",
-          "sos": 1861,
-          "rank": 21
-        },
-        {
           "id": "cadet-b-boys--st-jude-red",
           "band": "Cadet",
           "school": "St. Jude",
@@ -2946,26 +2927,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1400.2,
-          "rank": 22
-        },
-        {
-          "id": "cadet-a-boys--st-matthew-red",
-          "band": "Cadet",
-          "school": "St. Matthew",
-          "name": "St. Matthew-Red",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2A",
-          "pool": 16,
-          "baseline": 1699.6,
-          "rating": 1629.5,
-          "delta": -70.1,
-          "wins": 0,
-          "losses": 3,
-          "leagueRecord": "0-3",
-          "record": "0-3",
-          "sos": 1807.5,
-          "rank": 23
+          "rank": 21
         },
         {
           "id": "cadet-a-boys--ss-fran-clare-navy",
@@ -2984,7 +2946,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1702.5,
-          "rank": 24
+          "rank": 22
         },
         {
           "id": "cadet-b-boys--st-simon-white",
@@ -3003,7 +2965,26 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1490.3,
-          "rank": 25
+          "rank": 23
+        },
+        {
+          "id": "cadet-a-boys--st-matthew-red",
+          "band": "Cadet",
+          "school": "St. Matthew",
+          "name": "St. Matthew-Red",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2A",
+          "pool": 16,
+          "baseline": 1699.6,
+          "rating": 1622.9,
+          "delta": -76.7,
+          "wins": 1,
+          "losses": 4,
+          "leagueRecord": "0-3",
+          "record": "1-4",
+          "sos": 1763.8,
+          "rank": 24
         },
         {
           "id": "cadet-a-boys--little-flower-blue",
@@ -3023,7 +3004,7 @@
           "leagueRecord": "3-0",
           "record": "3-2",
           "sos": 1621.7,
-          "rank": 26
+          "rank": 25
         },
         {
           "id": "cadet-b-boys--mount-carmel-blue",
@@ -3042,7 +3023,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1551.1,
-          "rank": 27
+          "rank": 26
         },
         {
           "id": "cadet-b-boys--st-luke-blue",
@@ -3061,7 +3042,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1482.5,
-          "rank": 28
+          "rank": 27
         },
         {
           "id": "cadet-b-boys--st-malachy-green",
@@ -3080,7 +3061,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1498.5,
-          "rank": 29
+          "rank": 28
         },
         {
           "id": "cadet-a-boys--st-joan-of-arc-black",
@@ -3099,8 +3080,8 @@
           "losses": 3,
           "leagueRecord": "2-2",
           "record": "2-3",
-          "sos": 1653.7,
-          "rank": 30
+          "sos": 1660.3,
+          "rank": 29
         },
         {
           "id": "cadet-a-boys--st-susanna-gold",
@@ -3120,7 +3101,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1722.1,
-          "rank": 31
+          "rank": 30
         },
         {
           "id": "cadet-b-boys--st-louis-de-mont-red",
@@ -3139,7 +3120,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1523.7,
-          "rank": 32
+          "rank": 31
         },
         {
           "id": "cadet-b-boys--christ-the-king-black",
@@ -3158,7 +3139,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1513.7,
-          "rank": 33
+          "rank": 32
         },
         {
           "id": "cadet-b-boys--st-pius-x-purple",
@@ -3177,7 +3158,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1545.2,
-          "rank": 34
+          "rank": 33
         },
         {
           "id": "cadet-b-boys--mount-carmel-white",
@@ -3196,7 +3177,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1456.3,
-          "rank": 35
+          "rank": 34
         },
         {
           "id": "cadet-a-boys--st-monica-red",
@@ -3215,7 +3196,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1633.6,
-          "rank": 36
+          "rank": 35
         },
         {
           "id": "cadet-a-boys--holy-spirit-geist-blue",
@@ -3234,7 +3215,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1631.9,
-          "rank": 37
+          "rank": 36
         },
         {
           "id": "cadet-b-boys--lumen-christi-white",
@@ -3253,7 +3234,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1299.4,
-          "rank": 38
+          "rank": 37
         },
         {
           "id": "cadet-b-boys--st-maria-gor-red",
@@ -3272,7 +3253,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1440.5,
-          "rank": 39
+          "rank": 38
         },
         {
           "id": "cadet-a-boys--st-roch-blue",
@@ -3292,7 +3273,7 @@
           "leagueRecord": "0-4",
           "record": "0-6",
           "sos": 1759,
-          "rank": 40
+          "rank": 39
         },
         {
           "id": "cadet-b-boys--st-pius-x-gold",
@@ -3311,7 +3292,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1585,
-          "rank": 41
+          "rank": 40
         },
         {
           "id": "cadet-b-boys--st-jude-gold",
@@ -3330,7 +3311,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1459.9,
-          "rank": 42
+          "rank": 41
         },
         {
           "id": "cadet-b-boys--st-luke-gold",
@@ -3349,7 +3330,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1565.4,
-          "rank": 43
+          "rank": 42
         },
         {
           "id": "cadet-b-boys--immac-heart-white",
@@ -3368,7 +3349,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1586.4,
-          "rank": 44
+          "rank": 43
         },
         {
           "id": "cadet-a-boys--holy-spirit-indy-green",
@@ -3387,7 +3368,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1652.1,
-          "rank": 45
+          "rank": 44
         },
         {
           "id": "cadet-a-boys--st-michael-grnfld-blue",
@@ -3406,7 +3387,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1602.3,
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "cadet-c-boys--central-cath-blue",
@@ -3425,7 +3406,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1326.6,
-          "rank": 47
+          "rank": 46
         },
         {
           "id": "cadet-b-boys--st-luke-yellow",
@@ -3444,7 +3425,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1522,
-          "rank": 48
+          "rank": 47
         },
         {
           "id": "cadet-b-boys--st-barnabas-maroon",
@@ -3463,7 +3444,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1608.3,
-          "rank": 49
+          "rank": 48
         },
         {
           "id": "cadet-b-boys--st-louis-de-mont-black",
@@ -3482,7 +3463,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1624.1,
-          "rank": 50
+          "rank": 49
         },
         {
           "id": "cadet-b-boys--immac-heart-blue",
@@ -3501,7 +3482,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1551.1,
-          "rank": 51
+          "rank": 50
         },
         {
           "id": "cadet-c-boys--st-rose-blue",
@@ -3520,7 +3501,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1332.2,
-          "rank": 52
+          "rank": 51
         },
         {
           "id": "cadet-b-boys--card-ritter-jr-h-gray",
@@ -3539,7 +3520,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1251.3,
-          "rank": 53
+          "rank": 52
         },
         {
           "id": "cadet-b-boys--holy-name-gold",
@@ -3558,7 +3539,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1240.7,
-          "rank": 54
+          "rank": 53
         },
         {
           "id": "cadet-b-boys--st-thomas-aquin-blue",
@@ -3577,7 +3558,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1284.3,
-          "rank": 55
+          "rank": 54
         },
         {
           "id": "cadet-c-boys--mount-carmel-white",
@@ -3596,7 +3577,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1296.9,
-          "rank": 56
+          "rank": 55
         },
         {
           "id": "cadet-c-boys--ol-greenwood-green",
@@ -3615,7 +3596,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1183,
-          "rank": 57
+          "rank": 56
         },
         {
           "id": "cadet-b-boys--ol-of-grace-navy",
@@ -3634,7 +3615,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1496,
-          "rank": 58
+          "rank": 57
         },
         {
           "id": "cadet-c-boys--st-malachy-green",
@@ -3653,7 +3634,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1425.4,
-          "rank": 59
+          "rank": 58
         },
         {
           "id": "cadet-c-boys--christ-the-king-black",
@@ -3672,7 +3653,7 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1202.9,
-          "rank": 60
+          "rank": 59
         },
         {
           "id": "cadet-c-boys--st-simon-royal",
@@ -3691,7 +3672,7 @@
           "leagueRecord": "1-0-1",
           "record": "1-0-1",
           "sos": 1285.1,
-          "rank": 61
+          "rank": 60
         },
         {
           "id": "cadet-b-boys--ol-lourdes-gold",
@@ -3710,7 +3691,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1316.6,
-          "rank": 62
+          "rank": 61
         },
         {
           "id": "cadet-b-boys--nativity-red",
@@ -3729,7 +3710,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1359.3,
-          "rank": 63
+          "rank": 62
         },
         {
           "id": "cadet-c-boys--mount-carmel-blue",
@@ -3748,7 +3729,7 @@
           "leagueRecord": "1-0-1",
           "record": "1-0-1",
           "sos": 1207.4,
-          "rank": 64
+          "rank": 63
         },
         {
           "id": "cadet-b-boys--st-matthew-black",
@@ -3767,7 +3748,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1528.9,
-          "rank": 65
+          "rank": 64
         },
         {
           "id": "cadet-b-boys--st-charles-white",
@@ -3786,7 +3767,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1639,
-          "rank": 66
+          "rank": 65
         },
         {
           "id": "cadet-c-boys--st-barnabas-maroon",
@@ -3805,7 +3786,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1280.7,
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "cadet-c-boys--mount-carmel-gold",
@@ -3824,7 +3805,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1228.5,
-          "rank": 68
+          "rank": 67
         },
         {
           "id": "cadet-b-boys--little-flower-yellow",
@@ -3843,7 +3824,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1327.8,
-          "rank": 69
+          "rank": 68
         },
         {
           "id": "cadet-c-boys--st-jude-red",
@@ -3862,7 +3843,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1254,
-          "rank": 70
+          "rank": 69
         },
         {
           "id": "cadet-b-boys--st-roch-gold",
@@ -3881,7 +3862,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1285,
-          "rank": 71
+          "rank": 70
         },
         {
           "id": "cadet-b-boys--st-susanna-royal",
@@ -3900,7 +3881,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1382.2,
-          "rank": 72
+          "rank": 71
         },
         {
           "id": "cadet-c-boys--st-maria-gor-white",
@@ -3919,7 +3900,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1251.1,
-          "rank": 73
+          "rank": 72
         },
         {
           "id": "cadet-c-boys--st-simon-white",
@@ -3938,7 +3919,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1263.2,
-          "rank": 74
+          "rank": 73
         },
         {
           "id": "cadet-c-boys--immac-heart-gray",
@@ -3957,7 +3938,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1107.2,
-          "rank": 75
+          "rank": 74
         },
         {
           "id": "cadet-b-boys--ss-fran-clare-gray",
@@ -3976,7 +3957,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1354.6,
-          "rank": 76
+          "rank": 75
         },
         {
           "id": "cadet-c-boys--st-jude-gold",
@@ -3995,7 +3976,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1328.5,
-          "rank": 77
+          "rank": 76
         },
         {
           "id": "cadet-c-boys--st-simon-black",
@@ -4014,7 +3995,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1295.8,
-          "rank": 78
+          "rank": 77
         },
         {
           "id": "cadet-c-boys--st-pius-x-purple",
@@ -4033,7 +4014,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1193.9,
-          "rank": 79
+          "rank": 78
         },
         {
           "id": "cadet-c-boys--st-louis-de-mont-red",
@@ -4052,7 +4033,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1200.4,
-          "rank": 80
+          "rank": 79
         },
         {
           "id": "cadet-c-boys--st-luke-white",
@@ -4071,13 +4052,26 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1255.9,
-          "rank": 81
+          "rank": 80
         }
       ]
     }
   ],
   "checks": {
-    "standingsMismatches": [],
+    "standingsMismatches": [
+      {
+        "team": "Immac. Heart-Blue",
+        "league": "Cadet A Boys",
+        "games": "1-1",
+        "standings": "1-0"
+      },
+      {
+        "team": "St. Pius X-Purple",
+        "league": "Cadet A Boys",
+        "games": "1-1",
+        "standings": "0-1"
+      }
+    ],
     "skippedGames": [],
     "scheduleErrors": []
   },
@@ -4090,8 +4084,10 @@
       "tournament": null,
       "team1": "St. Jude-Red",
       "score1": 48,
+      "result1": null,
       "team2": "St. Matthew-Red",
-      "score2": 33
+      "score2": 33,
+      "result2": null
     },
     {
       "id": "5552e762d9c6",
@@ -4101,8 +4097,10 @@
       "tournament": null,
       "team1": "Nativity-Black",
       "score1": 47,
+      "result1": null,
       "team2": "St. Susanna-Gold",
-      "score2": 27
+      "score2": 27,
+      "result2": null
     },
     {
       "id": "4a7cc4735bbc",
@@ -4112,8 +4110,10 @@
       "tournament": null,
       "team1": "OL Of Grace-Gold",
       "score1": 30,
+      "result1": null,
       "team2": "St. Maria Gor.-Navy",
-      "score2": 61
+      "score2": 61,
+      "result2": null
     },
     {
       "id": "3c581bd54a23",
@@ -4123,8 +4123,10 @@
       "tournament": null,
       "team1": "Mount Carmel-Blue",
       "score1": 36,
+      "result1": null,
       "team2": "St. Pius X-Purple",
-      "score2": 34
+      "score2": 34,
+      "result2": null
     },
     {
       "id": "88a89fdabeae",
@@ -4134,8 +4136,10 @@
       "tournament": null,
       "team1": "St. Barnabas-Maroon",
       "score1": 42,
+      "result1": null,
       "team2": "St. Simon-Royal",
-      "score2": 26
+      "score2": 26,
+      "result2": null
     },
     {
       "id": "eec52b6524e8",
@@ -4145,8 +4149,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": 32,
+      "result1": null,
       "team2": "OL Lourdes-Blue",
-      "score2": 34
+      "score2": 34,
+      "result2": null
     },
     {
       "id": "4391b9a2b8e9",
@@ -4156,8 +4162,10 @@
       "tournament": null,
       "team1": "Holy Spirit Geist-Blue",
       "score1": 28,
+      "result1": null,
       "team2": "St. Roch-Blue",
-      "score2": 24
+      "score2": 24,
+      "result2": null
     },
     {
       "id": "ea4fc4f9a902",
@@ -4167,8 +4175,10 @@
       "tournament": null,
       "team1": "St. Joan of Arc-Black",
       "score1": 30,
+      "result1": null,
       "team2": "St. Thomas Aquin.-Blue",
-      "score2": 46
+      "score2": 46,
+      "result2": null
     },
     {
       "id": "a3d8e4474aee",
@@ -4178,8 +4188,10 @@
       "tournament": null,
       "team1": "OL Greenwood-Gold",
       "score1": 37,
+      "result1": null,
       "team2": "St. Monica-Red",
-      "score2": 40
+      "score2": 40,
+      "result2": null
     },
     {
       "id": "c497396c5231",
@@ -4189,8 +4201,10 @@
       "tournament": null,
       "team1": "Holy Name-Blue",
       "score1": 38,
+      "result1": null,
       "team2": "Ss. Fran. & Clare-Navy",
-      "score2": 16
+      "score2": 16,
+      "result2": null
     },
     {
       "id": "cddb8dbc27f8",
@@ -4200,8 +4214,10 @@
       "tournament": null,
       "team1": "Little Flower-Blue",
       "score1": 39,
+      "result1": null,
       "team2": "St. Michael, Grnfld.-Blue",
-      "score2": 37
+      "score2": 37,
+      "result2": null
     },
     {
       "id": "652d5cd4205b",
@@ -4211,8 +4227,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": 42,
+      "result1": null,
       "team2": "OL Of Grace-Gold",
-      "score2": 25
+      "score2": 25,
+      "result2": null
     },
     {
       "id": "4f2089d85c1e",
@@ -4222,8 +4240,10 @@
       "tournament": null,
       "team1": "St. Thomas Aquin.-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Monica-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "dfdd48429761",
@@ -4233,8 +4253,10 @@
       "tournament": null,
       "team1": "St. Joan of Arc-Black",
       "score1": 43,
+      "result1": null,
       "team2": "St. Michael, Grnfld.-Blue",
-      "score2": 20
+      "score2": 20,
+      "result2": null
     },
     {
       "id": "7eb12c857e48",
@@ -4244,8 +4266,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": 47,
+      "result1": null,
       "team2": "Ss. Fran. & Clare-Navy",
-      "score2": 23
+      "score2": 23,
+      "result2": null
     },
     {
       "id": "bb8025b92d13",
@@ -4255,8 +4279,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": 10,
+      "result1": null,
       "team2": "OL Greenwood-Gold",
-      "score2": 53
+      "score2": 53,
+      "result2": null
     },
     {
       "id": "ca3f74bc344d",
@@ -4266,19 +4292,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": 18,
+      "result1": null,
       "team2": "Little Flower-Blue",
-      "score2": 30
-    },
-    {
-      "id": "811a25886ce9",
-      "date": "2026-12-05",
-      "startTime": "10:00",
-      "venue": "St. Charles Gym",
-      "tournament": null,
-      "team1": "Immac. Heart-Blue",
-      "score1": null,
-      "team2": "St. Charles-Red",
-      "score2": null
+      "score2": 30,
+      "result2": null
     },
     {
       "id": "415196440154",
@@ -4288,8 +4305,10 @@
       "tournament": null,
       "team1": "Holy Spirit Geist-Blue",
       "score1": 36,
+      "result1": null,
       "team2": "Nativity-Black",
-      "score2": 56
+      "score2": 56,
+      "result2": null
     },
     {
       "id": "6e3d0ab83d5d",
@@ -4299,8 +4318,10 @@
       "tournament": null,
       "team1": "St. Malachy-Green",
       "score1": 58,
+      "result1": null,
       "team2": "St. Matthew-Red",
-      "score2": 37
+      "score2": 37,
+      "result2": null
     },
     {
       "id": "509b3ba4654e",
@@ -4310,8 +4331,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": 37,
+      "result1": null,
       "team2": "St. Maria Gor.-Navy",
-      "score2": 35
+      "score2": 35,
+      "result2": null
     },
     {
       "id": "213a2fe3602e",
@@ -4321,8 +4344,10 @@
       "tournament": null,
       "team1": "St. Simon-Royal",
       "score1": null,
+      "result1": null,
       "team2": "Mount Carmel-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "3ebc12421980",
@@ -4332,8 +4357,10 @@
       "tournament": null,
       "team1": "St. Jude-Red",
       "score1": 35,
+      "result1": null,
       "team2": "St. Luke-Royal",
-      "score2": 57
+      "score2": 57,
+      "result2": null
     },
     {
       "id": "865323174c8d",
@@ -4343,8 +4370,10 @@
       "tournament": null,
       "team1": "OL Lourdes-Blue",
       "score1": 51,
+      "result1": null,
       "team2": "St. Roch-Blue",
-      "score2": 18
+      "score2": 18,
+      "result2": null
     },
     {
       "id": "cc2db577fb2f",
@@ -4354,8 +4383,10 @@
       "tournament": null,
       "team1": "Holy Name-Blue",
       "score1": 48,
+      "result1": null,
       "team2": "St. Susanna-Gold",
-      "score2": 21
+      "score2": 21,
+      "result2": null
     },
     {
       "id": "fb585a399b03",
@@ -4365,8 +4396,10 @@
       "tournament": null,
       "team1": "St. Pius X-Purple",
       "score1": null,
+      "result1": null,
       "team2": "St. Louis de Mont.-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "3f8eb9f17b80",
@@ -4376,8 +4409,10 @@
       "tournament": null,
       "team1": "St. Michael, Grnfld.-Blue",
       "score1": null,
+      "result1": null,
       "team2": "OL Greenwood-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "9f7911e5bd83",
@@ -4387,8 +4422,10 @@
       "tournament": null,
       "team1": "OL Lourdes-Blue",
       "score1": 39,
+      "result1": null,
       "team2": "Holy Name-Blue",
-      "score2": 35
+      "score2": 35,
+      "result2": null
     },
     {
       "id": "cabfda2d22df",
@@ -4398,8 +4435,10 @@
       "tournament": null,
       "team1": "St. Monica-Red",
       "score1": 28,
+      "result1": null,
       "team2": "St. Joan of Arc-Black",
-      "score2": 30
+      "score2": 30,
+      "result2": null
     },
     {
       "id": "7c15a0c5da00",
@@ -4409,8 +4448,10 @@
       "tournament": "Added game",
       "team1": "St. Pius X-Purple",
       "score1": 49,
+      "result1": null,
       "team2": "St. Joan of Arc-Black",
-      "score2": 20
+      "score2": 20,
+      "result2": null
     },
     {
       "id": "25bfc1c6d5ef",
@@ -4420,8 +4461,10 @@
       "tournament": "Pool A",
       "team1": "OL Lourdes-Blue",
       "score1": 55,
+      "result1": null,
       "team2": "Little Flower-Blue",
-      "score2": 24
+      "score2": 24,
+      "result2": null
     },
     {
       "id": "cd5514b303bb",
@@ -4431,8 +4474,10 @@
       "tournament": "Pool A",
       "team1": "Little Flower-Blue",
       "score1": 13,
+      "result1": null,
       "team2": "St. Thomas Aquin.-Blue",
-      "score2": 52
+      "score2": 52,
+      "result2": null
     },
     {
       "id": "5866c4ae7c81",
@@ -4442,8 +4487,10 @@
       "tournament": "Pool A",
       "team1": "St. Thomas Aquin.-Blue",
       "score1": 58,
+      "result1": null,
       "team2": "OL Lourdes-Blue",
-      "score2": 20
+      "score2": 20,
+      "result2": null
     },
     {
       "id": "fef28d85974b",
@@ -4453,19 +4500,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": 35,
+      "result1": null,
       "team2": "St. Jude-Red",
-      "score2": 34
-    },
-    {
-      "id": "646aebb553d8",
-      "date": "2026-12-12",
-      "startTime": "10:00",
-      "venue": "St. Charles Gym",
-      "tournament": null,
-      "team1": "St. Barnabas-Maroon",
-      "score1": null,
-      "team2": "St. Charles-Red",
-      "score2": null
+      "score2": 34,
+      "result2": null
     },
     {
       "id": "da2fa2cdf54e",
@@ -4475,8 +4513,10 @@
       "tournament": null,
       "team1": "St. Matthew-Red",
       "score1": 37,
+      "result1": null,
       "team2": "St. Maria Gor.-Navy",
-      "score2": 80
+      "score2": 80,
+      "result2": null
     },
     {
       "id": "4257435f7994",
@@ -4486,8 +4526,10 @@
       "tournament": null,
       "team1": "St. Roch-Blue",
       "score1": 14,
+      "result1": null,
       "team2": "Nativity-Black",
-      "score2": 33
+      "score2": 33,
+      "result2": null
     },
     {
       "id": "f9cdf7694cd8",
@@ -4497,8 +4539,10 @@
       "tournament": null,
       "team1": "St. Joan of Arc-Black",
       "score1": 0,
+      "result1": null,
       "team2": "Little Flower-Blue",
-      "score2": 1
+      "score2": 1,
+      "result2": null
     },
     {
       "id": "b33cb1308494",
@@ -4508,8 +4552,10 @@
       "tournament": "Pool B",
       "team1": "Christ the King-Black",
       "score1": 40,
+      "result1": null,
       "team2": "Holy Name-Blue",
-      "score2": 15
+      "score2": 15,
+      "result2": null
     },
     {
       "id": "e57370a5edea",
@@ -4519,8 +4565,10 @@
       "tournament": null,
       "team1": "St. Luke-Royal",
       "score1": 51,
+      "result1": null,
       "team2": "OL Of Grace-Gold",
-      "score2": 30
+      "score2": 30,
+      "result2": null
     },
     {
       "id": "22667430f40c",
@@ -4530,8 +4578,10 @@
       "tournament": null,
       "team1": "Immac. Heart-Blue",
       "score1": 59,
+      "result1": null,
       "team2": "St. Louis de Mont.-Red",
-      "score2": 32
+      "score2": 32,
+      "result2": null
     },
     {
       "id": "899fb4c30811",
@@ -4541,8 +4591,10 @@
       "tournament": "Pool B",
       "team1": "Holy Name-Blue",
       "score1": 21,
+      "result1": null,
       "team2": "St. Barnabas-Maroon",
-      "score2": 50
+      "score2": 50,
+      "result2": null
     },
     {
       "id": "4457c7665390",
@@ -4552,8 +4604,10 @@
       "tournament": "Pool B",
       "team1": "Christ the King-Black",
       "score1": 39,
+      "result1": null,
       "team2": "St. Barnabas-Maroon",
-      "score2": 51
+      "score2": 51,
+      "result2": null
     },
     {
       "id": "e7d12f217dd6",
@@ -4563,8 +4617,10 @@
       "tournament": "Pool C",
       "team1": "St. Luke-Royal",
       "score1": 55,
+      "result1": null,
       "team2": "St. Simon-Royal",
-      "score2": 52
+      "score2": 52,
+      "result2": null
     },
     {
       "id": "c1f22bb1b8cb",
@@ -4574,8 +4630,10 @@
       "tournament": "Pool C",
       "team1": "St. Roch-Blue",
       "score1": 21,
+      "result1": null,
       "team2": "St. Luke-Royal",
-      "score2": 48
+      "score2": 48,
+      "result2": null
     },
     {
       "id": "219bc417d6cb",
@@ -4585,8 +4643,10 @@
       "tournament": "Pool C",
       "team1": "St. Simon-Royal",
       "score1": 64,
+      "result1": null,
       "team2": "St. Roch-Blue",
-      "score2": 21
+      "score2": 21,
+      "result2": null
     },
     {
       "id": "668f65089968",
@@ -4596,8 +4656,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": 35,
+      "result1": null,
       "team2": "St. Roch-Blue",
-      "score2": 32
+      "score2": 32,
+      "result2": null
     },
     {
       "id": "42788f7c26df",
@@ -4607,8 +4669,10 @@
       "tournament": null,
       "team1": "Immac. Heart-Blue",
       "score1": null,
+      "result1": "L",
       "team2": "St. Pius X-Purple",
-      "score2": null
+      "score2": null,
+      "result2": "W"
     },
     {
       "id": "f7e7810981ff",
@@ -4618,8 +4682,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": null,
+      "result1": null,
       "team2": "St. Thomas Aquin.-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "8c4cb752b72b",
@@ -4629,8 +4695,10 @@
       "tournament": null,
       "team1": "Ss. Fran. & Clare-Navy",
       "score1": null,
+      "result1": null,
       "team2": "Holy Spirit Geist-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "945ac9ffd61b",
@@ -4640,8 +4708,10 @@
       "tournament": null,
       "team1": "St. Louis de Mont.-Red",
       "score1": 27,
+      "result1": null,
       "team2": "St. Simon-Royal",
-      "score2": 44
+      "score2": 44,
+      "result2": null
     },
     {
       "id": "659b929f515f",
@@ -4651,8 +4721,10 @@
       "tournament": "Pool D",
       "team1": "St. Louis de Mont.-Red",
       "score1": null,
+      "result1": "L",
       "team2": "St. Matthew-Red",
-      "score2": null
+      "score2": null,
+      "result2": "W"
     },
     {
       "id": "41ca30c44feb",
@@ -4662,8 +4734,10 @@
       "tournament": "Pool D",
       "team1": "St. Matthew-Red",
       "score1": null,
+      "result1": "L",
       "team2": "OL Of Grace-Gold",
-      "score2": null
+      "score2": null,
+      "result2": "W"
     },
     {
       "id": "e2217d889f58",
@@ -4673,8 +4747,10 @@
       "tournament": "Pool D",
       "team1": "OL Of Grace-Gold",
       "score1": null,
+      "result1": "W",
       "team2": "St. Louis de Mont.-Red",
-      "score2": null
+      "score2": null,
+      "result2": "L"
     },
     {
       "id": "bfeb4ae0ed15",
@@ -4684,8 +4760,10 @@
       "tournament": "Play-in",
       "team1": "St. Pius X-Purple",
       "score1": null,
+      "result1": null,
       "team2": "OL Lourdes-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "53f884ea9a6b",
@@ -4695,8 +4773,10 @@
       "tournament": "Quarterfinal",
       "team1": "St. Thomas Aquin.-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Christ the King-Black",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "49efc9ef6629",
@@ -4706,8 +4786,10 @@
       "tournament": null,
       "team1": "OL Greenwood-Gold",
       "score1": null,
+      "result1": null,
       "team2": "St. Joan of Arc-Black",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "2256f767735f",
@@ -4717,8 +4799,10 @@
       "tournament": "Quarterfinal",
       "team1": "St. Luke-Royal",
       "score1": null,
-      "team2": "Pool D runner-up",
-      "score2": null
+      "result1": null,
+      "team2": "St. Matthew-Red",
+      "score2": null,
+      "result2": null
     },
     {
       "id": "f2545215b897",
@@ -4728,8 +4812,10 @@
       "tournament": "Quarterfinal",
       "team1": "St. Barnabas-Maroon",
       "score1": null,
+      "result1": null,
       "team2": "Play-in winner",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "c4dd9eadb1b0",
@@ -4737,10 +4823,12 @@
       "startTime": "20:30",
       "venue": "OL Lourdes Gym",
       "tournament": "Quarterfinal",
-      "team1": "Pool D winner",
+      "team1": "OL Of Grace-Gold",
       "score1": null,
+      "result1": null,
       "team2": "St. Simon-Royal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "e2bdef387c20",
@@ -4750,8 +4838,10 @@
       "tournament": "Semifinal",
       "team1": "Winner of 5:30 quarterfinal",
       "score1": null,
+      "result1": null,
       "team2": "Winner of 6:30 quarterfinal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "39bac82ee990",
@@ -4761,8 +4851,10 @@
       "tournament": "Semifinal",
       "team1": "Winner of 7:30 quarterfinal",
       "score1": null,
+      "result1": null,
       "team2": "Winner of 8:30 quarterfinal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "ece60e1b7c86",
@@ -4772,8 +4864,10 @@
       "tournament": "Final",
       "team1": "Winner of 6:00 semifinal",
       "score1": null,
+      "result1": null,
       "team2": "Winner of 7:00 semifinal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "6fb4e924da2a",
@@ -4783,8 +4877,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": null,
+      "result1": null,
       "team2": "St. Michael, Grnfld.-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "304791fdc0e3",
@@ -4794,8 +4890,10 @@
       "tournament": null,
       "team1": "Ss. Fran. & Clare-Navy",
       "score1": null,
+      "result1": null,
       "team2": "St. Susanna-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "827595ffa543",
@@ -4805,8 +4903,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": null,
+      "result1": null,
       "team2": "St. Malachy-Green",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "f37f9bf87e57",
@@ -4816,8 +4916,10 @@
       "tournament": null,
       "team1": "OL Of Grace-Gold",
       "score1": null,
+      "result1": null,
       "team2": "St. Jude-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "4bfe3701ea67",
@@ -4827,8 +4929,10 @@
       "tournament": null,
       "team1": "Little Flower-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Thomas Aquin.-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "d2e2a85ca8d2",
@@ -4838,19 +4942,10 @@
       "tournament": null,
       "team1": "St. Louis de Mont.-Red",
       "score1": null,
+      "result1": null,
       "team2": "Mount Carmel-Blue",
-      "score2": null
-    },
-    {
-      "id": "0d7216098eb6",
-      "date": "2026-12-19",
-      "startTime": "10:00",
-      "venue": "St. Simon Gym",
-      "tournament": null,
-      "team1": "St. Simon-Royal",
-      "score1": null,
-      "team2": "St. Charles-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "1d7dfcd29782",
@@ -4860,8 +4955,10 @@
       "tournament": null,
       "team1": "St. Malachy-Green",
       "score1": null,
+      "result1": null,
       "team2": "St. Luke-Royal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "5d9b0af444cd",
@@ -4871,8 +4968,10 @@
       "tournament": null,
       "team1": "St. Pius X-Purple",
       "score1": null,
+      "result1": null,
       "team2": "St. Barnabas-Maroon",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "b89da836ce08",
@@ -4882,8 +4981,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": null,
+      "result1": null,
       "team2": "St. Matthew-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "d4207e87df26",
@@ -4893,8 +4994,10 @@
       "tournament": null,
       "team1": "OL Lourdes-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Nativity-Black",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "12da93190925",
@@ -4904,8 +5007,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": null,
+      "result1": null,
       "team2": "St. Susanna-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "bc91ea1230c4",
@@ -4915,19 +5020,10 @@
       "tournament": null,
       "team1": "Holy Name-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Holy Spirit Geist-Blue",
-      "score2": null
-    },
-    {
-      "id": "c021b60152f9",
-      "date": "2027-01-02",
-      "startTime": "14:00",
-      "venue": "St. Louis Gym",
-      "tournament": null,
-      "team1": "St. Louis de Mont.-Red",
-      "score1": null,
-      "team2": "St. Charles-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "63a7926502ac",
@@ -4937,8 +5033,10 @@
       "tournament": null,
       "team1": "St. Malachy-Green",
       "score1": null,
+      "result1": null,
       "team2": "OL Of Grace-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "477b7d13a2df",
@@ -4948,8 +5046,10 @@
       "tournament": null,
       "team1": "Immac. Heart-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Simon-Royal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "14be7322e6b9",
@@ -4959,8 +5059,10 @@
       "tournament": null,
       "team1": "Mount Carmel-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Barnabas-Maroon",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "c88ce78392a1",
@@ -4970,8 +5072,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": null,
+      "result1": null,
       "team2": "Nativity-Black",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "e427a1b94c11",
@@ -4981,8 +5085,10 @@
       "tournament": null,
       "team1": "St. Maria Gor.-Navy",
       "score1": null,
+      "result1": null,
       "team2": "St. Jude-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "4f541fc7b3bd",
@@ -4992,19 +5098,10 @@
       "tournament": null,
       "team1": "St. Matthew-Red",
       "score1": null,
+      "result1": null,
       "team2": "St. Luke-Royal",
-      "score2": null
-    },
-    {
-      "id": "82d92a31435a",
-      "date": "2027-01-03",
-      "startTime": "15:00",
-      "venue": "Bishop Chatard HS Gym # 1",
-      "tournament": null,
-      "team1": "St. Charles-Red",
-      "score1": null,
-      "team2": "St. Pius X-Purple",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "f1764a1ddc04",
@@ -5014,8 +5111,10 @@
       "tournament": null,
       "team1": "St. Roch-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Holy Name-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "e592bf5cbdd9",
@@ -5025,8 +5124,10 @@
       "tournament": null,
       "team1": "St. Susanna-Gold",
       "score1": null,
+      "result1": null,
       "team2": "Holy Spirit Geist-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "2e8ab7ed2769",
@@ -5036,8 +5137,10 @@
       "tournament": null,
       "team1": "St. Monica-Red",
       "score1": null,
+      "result1": null,
       "team2": "St. Michael, Grnfld.-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "8a81511c1a60",
@@ -5047,8 +5150,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": null,
+      "result1": null,
       "team2": "St. Joan of Arc-Black",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "4a950fa767ac",
@@ -5058,8 +5163,10 @@
       "tournament": null,
       "team1": "St. Luke-Royal",
       "score1": null,
+      "result1": null,
       "team2": "St. Maria Gor.-Navy",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "a5bb4f9bab2a",
@@ -5069,8 +5176,10 @@
       "tournament": null,
       "team1": "St. Barnabas-Maroon",
       "score1": null,
+      "result1": null,
       "team2": "St. Louis de Mont.-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "e56d9cda7ca2",
@@ -5080,8 +5189,10 @@
       "tournament": null,
       "team1": "St. Monica-Red",
       "score1": null,
+      "result1": null,
       "team2": "Little Flower-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "ea19cfd3c6b9",
@@ -5091,8 +5202,10 @@
       "tournament": null,
       "team1": "Ss. Fran. & Clare-Navy",
       "score1": null,
+      "result1": null,
       "team2": "OL Lourdes-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "eae755d2cfb1",
@@ -5102,8 +5215,10 @@
       "tournament": null,
       "team1": "St. Thomas Aquin.-Blue",
       "score1": null,
+      "result1": null,
       "team2": "OL Greenwood-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "c757c42dc876",
@@ -5113,8 +5228,10 @@
       "tournament": null,
       "team1": "St. Jude-Red",
       "score1": null,
+      "result1": null,
       "team2": "St. Malachy-Green",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "643f8bd6816e",
@@ -5124,8 +5241,10 @@
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
       "score1": null,
+      "result1": null,
       "team2": "St. Monica-Red",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "61a18b2ba2ac",
@@ -5135,8 +5254,10 @@
       "tournament": null,
       "team1": "Little Flower-Blue",
       "score1": null,
+      "result1": null,
       "team2": "OL Greenwood-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "f7346b62e180",
@@ -5146,19 +5267,10 @@
       "tournament": null,
       "team1": "Nativity-Black",
       "score1": null,
+      "result1": null,
       "team2": "Holy Name-Blue",
-      "score2": null
-    },
-    {
-      "id": "8bb1664df755",
-      "date": "2027-01-09",
-      "startTime": "10:00",
-      "venue": "OL Mount Carmel Gym",
-      "tournament": null,
-      "team1": "St. Charles-Red",
-      "score1": null,
-      "team2": "Mount Carmel-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "63f928775a7f",
@@ -5168,8 +5280,10 @@
       "tournament": null,
       "team1": "St. Maria Gor.-Navy",
       "score1": null,
+      "result1": null,
       "team2": "St. Malachy-Green",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "133ff2c8c9eb",
@@ -5179,8 +5293,10 @@
       "tournament": null,
       "team1": "Immac. Heart-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Barnabas-Maroon",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "b687ad5b6978",
@@ -5190,8 +5306,10 @@
       "tournament": null,
       "team1": "St. Matthew-Red",
       "score1": null,
+      "result1": null,
       "team2": "OL Of Grace-Gold",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "b04f05977883",
@@ -5201,8 +5319,10 @@
       "tournament": null,
       "team1": "Card. Ritter Jr. H-Black",
       "score1": null,
+      "result1": null,
       "team2": "Holy Spirit Geist-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "00728ab9d81c",
@@ -5212,8 +5332,10 @@
       "tournament": null,
       "team1": "St. Simon-Royal",
       "score1": null,
+      "result1": null,
       "team2": "St. Pius X-Purple",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "3ae9ee1ade98",
@@ -5223,8 +5345,10 @@
       "tournament": null,
       "team1": "Christ the King-Black",
       "score1": null,
+      "result1": null,
       "team2": "St. Luke-Royal",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "a34a3e5f975b",
@@ -5234,8 +5358,10 @@
       "tournament": null,
       "team1": "St. Michael, Grnfld.-Blue",
       "score1": null,
+      "result1": null,
       "team2": "St. Thomas Aquin.-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "16e23efd9c64",
@@ -5245,8 +5371,10 @@
       "tournament": null,
       "team1": "St. Roch-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Ss. Fran. & Clare-Navy",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "7d46586d2817",
@@ -5256,8 +5384,10 @@
       "tournament": null,
       "team1": "St. Susanna-Gold",
       "score1": null,
+      "result1": null,
       "team2": "OL Lourdes-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     },
     {
       "id": "eca061e87f68",
@@ -5267,8 +5397,10 @@
       "tournament": null,
       "team1": "Immac. Heart-Blue",
       "score1": null,
+      "result1": null,
       "team2": "Mount Carmel-Blue",
-      "score2": null
+      "score2": null,
+      "result2": null
     }
   ]
 }

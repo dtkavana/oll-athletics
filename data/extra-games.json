@@ -280,16 +280,16 @@
       "startTime": "17:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Louis de Mont.-Red",
-        "score": null
+        "score": 36
       },
       "team2": {
         "name": "St. Matthew-Red",
-        "score": null
+        "score": 37
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -300,6 +300,7 @@
       },
       "teamIds": [],
       "homeSide": null,
+      "resultOnly": true,
       "id": "659b929f515f"
     },
     {
@@ -307,16 +308,16 @@
       "startTime": "19:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Matthew-Red",
-        "score": null
+        "score": 23
       },
       "team2": {
         "name": "OL Of Grace-Gold",
-        "score": null
+        "score": 56
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -327,6 +328,7 @@
       },
       "teamIds": [],
       "homeSide": null,
+      "resultOnly": true,
       "id": "41ca30c44feb"
     },
     {
@@ -334,16 +336,16 @@
       "startTime": "20:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "OL Of Grace-Gold",
-        "score": null
+        "score": 55
       },
       "team2": {
         "name": "St. Louis de Mont.-Red",
-        "score": null
+        "score": 49
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -354,6 +356,7 @@
       },
       "teamIds": [],
       "homeSide": null,
+      "resultOnly": true,
       "id": "e2217d889f58"
     },
     {
@@ -425,7 +428,7 @@
         "score": null
       },
       "team2": {
-        "name": "Pool D runner-up",
+        "name": "St. Matthew-Red",
         "score": null
       },
       "season": "2026-2027 Boys Basketball",
@@ -475,7 +478,7 @@
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
-        "name": "Pool D winner",
+        "name": "OL Of Grace-Gold",
         "score": null
       },
       "team2": {

@@ -45,8 +45,10 @@ interface CadetGame {
   tournament: string | null
   team1: string
   score1: number | null
+  result1?: 'W' | 'L' | null
   team2: string
   score2: number | null
+  result2?: 'W' | 'L' | null
 }
 
 const file = ratings as unknown as {
@@ -116,11 +118,16 @@ const scoreDays = computed(() => {
   return groups
 })
 
-function points (score: number | null) {
+function points (game: CadetGame, side: 1 | 2) {
+  const result = side === 1 ? game.result1 : game.result2
+  if (result) return result
+  const score = side === 1 ? game.score1 : game.score2
   return score == null ? '—' : String(score)
 }
 
 function leading (game: CadetGame, side: 1 | 2) {
+  const result = side === 1 ? game.result1 : game.result2
+  if (result) return result === 'W'
   const a = game.score1
   const b = game.score2
   if (a == null || b == null || a === b) return false
@@ -224,7 +231,7 @@ function ratingText (n: number) {
       </div>
       <p class="muted small lead">
         Every Cadet A game, league and holiday tournament, including games still waiting on a score.
-        A dash has no score yet. Holiday games are marked.
+        A dash has no score yet. W and L mark a result whose point total is not listed. Holiday games are marked.
       </p>
       <div class="filters">
         <select v-model="scoreTeam" aria-label="Filter scores by team">
@@ -245,11 +252,11 @@ function ratingText (n: number) {
               <span class="game__sides">
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team1), winner: leading(game, 1) }">{{ game.team1 }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game.score1) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 1) }">{{ points(game, 1) }}</span>
                 </span>
                 <span class="side">
                   <span class="side__name" :class="{ ours: isOurs(game.team2), winner: leading(game, 2) }">{{ game.team2 }}</span>
-                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game.score2) }}</span>
+                  <span class="side__pts" :class="{ winner: leading(game, 2) }">{{ points(game, 2) }}</span>
                 </span>
               </span>
             </li>

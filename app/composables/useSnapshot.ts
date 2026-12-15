@@ -28,6 +28,8 @@ export interface Game {
   homeSide?: 1 | 2 | null
   /** Present only on bracket games from Athletics_Tournaments.aspx. */
   tournament?: TournamentRef
+  /** Point total is for the ratings only. The list shows the win and the loss. */
+  resultOnly?: boolean
 }
 export interface Team {
   id: string; org: string; orgName: string; season: string; seasonId: string

@@ -410,10 +410,27 @@ async function applyManualBaselines (teams) {
   }
 }
 
+let droppedKeys = new Set()
+
+async function loadDroppedTeams () {
+  try {
+    const file = JSON.parse(await readFile(resolve(ROOT, 'data/rating-drops.json'), 'utf8'))
+    droppedKeys = new Set((file.teams ?? []).map(t => `${(t.league || '').trim()}||${t.name}`))
+  } catch {
+    droppedKeys = new Set()
+  }
+  for (const key of droppedKeys) log(`dropped ${key.replace('||', ' ')}`)
+}
+
+function isDropped (league, name) {
+  return droppedKeys.has(`${(league || '').trim()}||${name}`)
+}
+
 function applyResults (teams, games) {
   const played = games
     .filter(g => g.team1.score != null && g.team2.score != null)
     .filter(g => !isBye(g.team1.name) && !isBye(g.team2.name))
+    .filter(g => !isDropped(g.league, g.team1.name) && !isDropped(g.league, g.team2.name))
     .sort((a, b) => (a.date + (a.startTime ?? '') + a.id).localeCompare(b.date + (b.startTime ?? '') + b.id))
 
   const byId = new Map([...teams.values()].map(t => [t.id, t]))
@@ -514,7 +531,7 @@ function scheduleStrength (team) {
 }
 
 function buildFile ({ teams, logGames, skipped, standings, errors }) {
-  const list = [...teams.values()].map(publishTeam)
+  const list = [...teams.values()].filter(t => !isDropped(t.league, t.name)).map(publishTeam)
   const mismatches = []
   for (const row of standings) {
     if (isBye(row.team)) continue
@@ -587,8 +604,13 @@ function publishCadetASchedule (games) {
     const name1 = g.team1?.name
     const name2 = g.team2?.name
     if (!name1 || !name2 || isBye(name1) || isBye(name2)) continue
+    if (isDropped(g.league, name1) || isDropped(g.league, name2)) continue
     const names = [name1, name2].sort()
     const key = `${g.date}|${g.startTime ?? ''}|${names[0]}|${names[1]}`
+    const raw1 = g.team1.score ?? null
+    const raw2 = g.team2.score ?? null
+    const hide = Boolean(g.resultOnly) && raw1 != null && raw2 != null && raw1 !== raw2
+    const letter = (mine, theirs) => mine > theirs ? 'W' : 'L'
     const row = {
       id: g.id,
       date: g.date,
@@ -596,12 +618,15 @@ function publishCadetASchedule (games) {
       venue: g.venue ?? null,
       tournament: g.tournament ? (g.tournament.notes || g.tournament.name || 'Holiday') : null,
       team1: name1,
-      score1: g.team1.score ?? null,
+      score1: hide ? null : raw1,
+      result1: hide ? letter(raw1, raw2) : null,
       team2: name2,
-      score2: g.team2.score ?? null
+      score2: hide ? null : raw2,
+      result2: hide ? letter(raw2, raw1) : null
     }
     const prev = byKey.get(key)
-    if (!prev || (prev.score1 == null && row.score1 != null)) byKey.set(key, row)
+    const rank = item => item.score1 != null ? 2 : item.result1 ? 1 : 0
+    if (!prev || rank(row) > rank(prev)) byKey.set(key, row)
   }
   return [...byKey.values()].sort((a, b) =>
     (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? ''))
@@ -651,7 +676,11 @@ async function applyReportedScores (games) {
     game.team1.score = row.score1
     game.team2.score = row.score2
     game.status = 'Played'
-    log(`reported score ${row.score1}-${row.score2}: ${game.team1.name} vs ${game.team2.name} ${game.date}`)
+    game.resultOnly = Boolean(row.resultOnly)
+    const margin = Math.abs(row.score1 - row.score2)
+    log(row.resultOnly
+      ? `reported result only, margin ${margin}: ${game.team1.name} vs ${game.team2.name} ${game.date}`
+      : `reported score ${row.score1}-${row.score2}: ${game.team1.name} vs ${game.team2.name} ${game.date}`)
   }
 }
 
@@ -696,6 +725,7 @@ async function localTournamentGames () {
 async function main () {
   assertModel()
   const started = Date.now()
+  await loadDroppedTeams()
   const client = new CyoClient({ delayMs: Number(process.env.CYO_DELAY_MS ?? 500), log: () => {} })
   log(`schedules for ${SEASON}`)
   const { teams, games, errors } = await scrapeSchedules(client)

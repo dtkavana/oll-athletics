@@ -1,0 +1,6 @@
+{
+  "note": "Teams that left the season. They stay out of the ratings and the Cadet A score list. An unscored game against one of them is not a result.",
+  "teams": [
+    { "league": "Cadet A Boys", "name": "St. Charles-Red" }
+  ]
+}

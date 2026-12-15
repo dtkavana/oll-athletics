@@ -1,5 +1,5 @@
 {
-  "note": "Scores CYO has not posted. Ratings use one only while that game is still unscored. Standings get the win and loss only while each team is still on the record CYO published before the game. A posted CYO score, or a standings row that has already moved, replaces this.",
+  "note": "Scores CYO has not posted. Ratings use one only while that game is still unscored. Standings get the win and loss only while each team is still on the record CYO published before the game. A posted CYO score, or a standings row that has already moved, replaces this. A resultOnly game keeps the point total out of the score list and shows W and L. Those points are a margin placeholder, not a posted score.",
   "games": [
     {
       "id": "415196440154",
@@ -16,6 +16,19 @@
         "Holy Spirit Geist-Blue": { "wins": 1, "losses": 0, "draws": 0 },
         "Nativity-Black": { "wins": 1, "losses": 0, "draws": 0 }
       }
+    },
+    {
+      "id": "42788f7c26df",
+      "date": "2026-12-13",
+      "startTime": "13:00",
+      "venue": "Bishop Chatard HS Gym # 1",
+      "league": "Cadet A Boys",
+      "division": "1A",
+      "team1": "Immac. Heart-Blue",
+      "score1": 20,
+      "team2": "St. Pius X-Purple",
+      "score2": 30,
+      "resultOnly": true
     }
   ]
 }
