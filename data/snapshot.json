@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T17:15:06.302Z",
+  "scrapedAt": "2026-12-15T07:37:01.235Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1898,15 +1898,15 @@
       "rows": [
         {
           "division": "1A",
-          "team": "Immac. Heart-Blue",
+          "team": "Ss. Fran. & Clare-Navy",
           "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Simon-Royal",
-          "wins": 2,
+          "team": "Immac. Heart-Blue",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -1919,7 +1919,7 @@
         },
         {
           "division": "1A",
-          "team": "Ss. Fran. & Clare-Navy",
+          "team": "St. Simon-Royal",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -1933,13 +1933,6 @@
         },
         {
           "division": "1A",
-          "team": "St. Barnabas-Maroon",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "Mount Carmel-Gold",
           "wins": 1,
           "losses": 1,
@@ -1947,16 +1940,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Charles-Red",
-          "wins": 0,
-          "losses": 0,
+          "team": "St. Barnabas-Maroon",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1975,9 +1961,23 @@
         },
         {
           "division": "1A",
+          "team": "St. Charles-Red",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Jude-Red",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Pius X-Purple",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2003,7 +2003,7 @@
         },
         {
           "division": "1N",
-          "team": "St. Christopher-Blue",
+          "team": "St. Roch-Blue",
           "wins": 1,
           "losses": 2,
           "draws": 0
@@ -2017,15 +2017,8 @@
         },
         {
           "division": "1N",
-          "team": "St. Roch-Blue",
+          "team": "St. Christopher-Blue",
           "wins": 1,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "Holy Name-Blue",
-          "wins": 0,
           "losses": 2,
           "draws": 0
         },
@@ -2037,22 +2030,29 @@
           "draws": 0
         },
         {
-          "division": "2N",
-          "team": "St. Joan of Arc-Gold",
-          "wins": 3,
-          "losses": 0,
+          "division": "1N",
+          "team": "Holy Name-Blue",
+          "wins": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
-          "wins": 2,
+          "team": "St. Joan of Arc-Gold",
+          "wins": 4,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Little Flower-Blue",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Lourdes-Blue",
           "wins": 2,
           "losses": 0,
           "draws": 0
@@ -2087,13 +2087,6 @@
         },
         {
           "division": "2N",
-          "team": "St. Philip-Green",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Mark-Black",
           "wins": 0,
           "losses": 3,
@@ -2105,6 +2098,13 @@
           "wins": 0,
           "losses": 0,
           "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Philip-Green",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
         }
       ]
     },
@@ -2114,8 +2114,8 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Simon-Blue",
-          "wins": 2,
+          "team": "St. Pius X-Gold",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -2128,35 +2128,35 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Gold",
-          "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "Immac. Heart-Blue",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "St. Barnabas-Maroon",
           "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "Mount Carmel-Blue",
-          "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1A",
+          "team": "St. Simon-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Mount Carmel-Gold",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "Mount Carmel-Blue",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -2449,15 +2449,15 @@
         },
         {
           "division": "1N",
-          "team": "St. Maria Gor.-Red",
+          "team": "Christ the King-Black",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 1,
+          "team": "St. Maria Gor.-Red",
+          "wins": 2,
           "losses": 1,
           "draws": 0
         },
