@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-15T07:37:01.235Z",
+  "scrapedAt": "2026-12-15T21:34:09.388Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -327,16 +327,16 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "56 A Boys",
       "division": "2N",
       "team1": {
         "name": "St. Philip-Green",
-        "score": null
+        "score": 5
       },
       "team2": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 31
       },
       "id": "01fadf0c0dca",
       "season": "2026-2027 Boys Basketball",
@@ -1029,16 +1029,16 @@
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 2,
-          "losses": 1,
+          "team": "OL Lourdes-Blue",
+          "wins": 3,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
+          "team": "Little Flower-Blue",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1087,7 +1087,7 @@
           "division": "2N",
           "team": "St. Philip-Green",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         }
       ]

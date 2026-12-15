@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T15:44:03.003Z",
+  "scrapedAt": "2026-12-15T21:34:09.388Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "id": "H7jGJxDVFC8",
-      "title": "CYO Cadet B Basketball, OLL vs. Lumen Christi, 12/13/2026",
+      "title": "Cadet A Holiday Tournament, OLL vs. St. Pius X, 12/15/2026",
       "published": "2026-12-13T20:58:45+00:00",
       "date": "2026-12-13",
       "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
@@ -2045,16 +2045,16 @@
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 2,
-          "losses": 1,
+          "team": "OL Lourdes-Blue",
+          "wins": 3,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Blue",
+          "team": "Little Flower-Blue",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2103,7 +2103,7 @@
           "division": "2N",
           "team": "St. Philip-Green",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         }
       ]
@@ -9941,16 +9941,16 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "56 A Boys",
       "division": "2N",
       "team1": {
         "name": "St. Philip-Green",
-        "score": null
+        "score": 5
       },
       "team2": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 31
       },
       "id": "01fadf0c0dca",
       "season": "2026-2027 Boys Basketball",

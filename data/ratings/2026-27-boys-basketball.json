@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:40:13.928Z",
+  "generatedAt": "2026-12-15T21:39:50.016Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 257,
-    "leagueGames": 244,
+    "games": 258,
+    "leagueGames": 245,
     "tournamentGames": 13,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 98,
+      "games": 99,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1158,13 +1158,13 @@
           "division": "2N",
           "pool": 16,
           "baseline": 1684.2,
-          "rating": 1719.9,
-          "delta": 35.7,
-          "wins": 2,
+          "rating": 1728,
+          "delta": 43.7,
+          "wins": 3,
           "losses": 0,
-          "leagueRecord": "2-0",
-          "record": "2-0",
-          "sos": 1537.4,
+          "leagueRecord": "3-0",
+          "record": "3-0",
+          "sos": 1505.8,
           "rank": 14
         },
         {
@@ -1221,7 +1221,7 @@
           "losses": 0,
           "leagueRecord": "4-0",
           "record": "4-0",
-          "sos": 1507.9,
+          "sos": 1504.1,
           "rank": 17
         },
         {
@@ -1297,7 +1297,7 @@
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1584.5,
+          "sos": 1587.2,
           "rank": 21
         },
         {
@@ -1833,25 +1833,6 @@
           "rank": 49
         },
         {
-          "id": "56-a-boys--st-philip-green",
-          "band": "56",
-          "school": "St. Philip",
-          "name": "St. Philip-Green",
-          "league": "56 A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1458,
-          "delta": -42,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1660.6,
-          "rank": 50
-        },
-        {
           "id": "56-a-boys--st-anthony-red",
           "band": "56",
           "school": "St. Anthony",
@@ -1867,8 +1848,8 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1669.7,
-          "rank": 51
+          "sos": 1673.8,
+          "rank": 50
         },
         {
           "id": "56-b-boys--st-pius-x-cream",
@@ -1887,7 +1868,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1532.5,
-          "rank": 52
+          "rank": 51
         },
         {
           "id": "56-b-boys--lumen-christi-blue",
@@ -1906,7 +1887,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1394.4,
-          "rank": 53
+          "rank": 52
         },
         {
           "id": "56-b-boys--st-matthew-black",
@@ -1925,6 +1906,25 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1588.1,
+          "rank": 53
+        },
+        {
+          "id": "56-a-boys--st-philip-green",
+          "band": "56",
+          "school": "St. Philip",
+          "name": "St. Philip-Green",
+          "league": "56 A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1442.8,
+          "delta": -57.2,
+          "wins": 0,
+          "losses": 2,
+          "leagueRecord": "0-2",
+          "record": "0-2",
+          "sos": 1694.3,
           "rank": 54
         },
         {
