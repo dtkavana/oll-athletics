@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:27:23.624Z",
+  "generatedAt": "2026-12-15T15:36:54.835Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 255,
-    "leagueGames": 242,
+    "games": 257,
+    "leagueGames": 244,
     "tournamentGames": 13,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 96,
+      "games": 98,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -2099,6 +2099,25 @@
           "rank": 63
         },
         {
+          "id": "56-c-boys--st-barnabas-gold",
+          "band": "56",
+          "school": "St. Barnabas",
+          "name": "St. Barnabas-Gold",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "2",
+          "pool": 40,
+          "baseline": 1251.2,
+          "rating": 1305.7,
+          "delta": 54.5,
+          "wins": 2,
+          "losses": 0,
+          "leagueRecord": "2-0",
+          "record": "2-0",
+          "sos": 1224.4,
+          "rank": 64
+        },
+        {
           "id": "56-b-boys--st-thomas-aquin-blue",
           "band": "56",
           "school": "St. Thomas Aquin.",
@@ -2115,25 +2134,6 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1563.1,
-          "rank": 64
-        },
-        {
-          "id": "56-c-boys--st-barnabas-gold",
-          "band": "56",
-          "school": "St. Barnabas",
-          "name": "St. Barnabas-Gold",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "2",
-          "pool": 40,
-          "baseline": 1251.2,
-          "rating": 1283.8,
-          "delta": 32.6,
-          "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1217.1,
           "rank": 65
         },
         {
@@ -2175,6 +2175,25 @@
           "rank": 67
         },
         {
+          "id": "56-c-boys--st-maria-gor-white",
+          "band": "56",
+          "school": "St. Maria Gor.",
+          "name": "St. Maria Gor.-White",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "2",
+          "pool": 24,
+          "baseline": 1223.6,
+          "rating": 1266.2,
+          "delta": 42.6,
+          "wins": 2,
+          "losses": 1,
+          "leagueRecord": "2-1",
+          "record": "2-1",
+          "sos": 1243.3,
+          "rank": 68
+        },
+        {
           "id": "56-c-boys--mount-carmel-blue",
           "band": "56",
           "school": "Mount Carmel",
@@ -2191,7 +2210,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1249.3,
-          "rank": 68
+          "rank": 69
         },
         {
           "id": "56-b-boys--st-charles-white",
@@ -2210,7 +2229,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1554.4,
-          "rank": 69
+          "rank": 70
         },
         {
           "id": "56-b-boys--st-mark-gold",
@@ -2229,7 +2248,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1406.8,
-          "rank": 70
+          "rank": 71
         },
         {
           "id": "56-b-boys--st-roch-gold",
@@ -2248,25 +2267,6 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1548.2,
-          "rank": 71
-        },
-        {
-          "id": "56-c-boys--st-maria-gor-white",
-          "band": "56",
-          "school": "St. Maria Gor.",
-          "name": "St. Maria Gor.-White",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "2",
-          "pool": 24,
-          "baseline": 1223.6,
-          "rating": 1253.6,
-          "delta": 30,
-          "wins": 1,
-          "losses": 0,
-          "leagueRecord": "1-0",
-          "record": "1-0",
-          "sos": 1241.7,
           "rank": 72
         },
         {
@@ -2304,7 +2304,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1206.8,
+          "sos": 1211,
           "rank": 74
         },
         {
@@ -2327,25 +2327,6 @@
           "rank": 75
         },
         {
-          "id": "56-c-boys--immac-heart-white",
-          "band": "56",
-          "school": "Immac. Heart",
-          "name": "Immac. Heart-White",
-          "league": "56 C Boys",
-          "tier": "C",
-          "division": "2",
-          "pool": 48,
-          "baseline": 1218.3,
-          "rating": 1217.1,
-          "delta": -1.2,
-          "wins": 1,
-          "losses": 1,
-          "leagueRecord": "1-1",
-          "record": "1-1",
-          "sos": 1245.6,
-          "rank": 76
-        },
-        {
           "id": "56-c-boys--st-simon-white",
           "band": "56",
           "school": "St. Simon",
@@ -2362,7 +2343,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1207.4,
-          "rank": 77
+          "rank": 76
         },
         {
           "id": "56-c-boys--st-luke-yellow",
@@ -2381,7 +2362,7 @@
           "leagueRecord": "1-0",
           "record": "1-0",
           "sos": 1091.1,
-          "rank": 78
+          "rank": 77
         },
         {
           "id": "56-c-boys--st-malachy-green",
@@ -2399,8 +2380,8 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1200.2,
-          "rank": 79
+          "sos": 1188.7,
+          "rank": 78
         },
         {
           "id": "56-c-boys--ss-fran-clare-white",
@@ -2419,7 +2400,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1241.7,
-          "rank": 80
+          "rank": 79
         },
         {
           "id": "56-c-boys--st-matthew-white",
@@ -2438,6 +2419,25 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1209.8,
+          "rank": 80
+        },
+        {
+          "id": "56-c-boys--immac-heart-white",
+          "band": "56",
+          "school": "Immac. Heart",
+          "name": "Immac. Heart-White",
+          "league": "56 C Boys",
+          "tier": "C",
+          "division": "2",
+          "pool": 48,
+          "baseline": 1218.3,
+          "rating": 1182.6,
+          "delta": -35.7,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1259.8,
           "rank": 81
         },
         {
