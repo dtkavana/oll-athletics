@@ -10,9 +10,10 @@
  * Each team is 8 boys from that school's tryout in that grade. Five teams
  * is a pool of 40, one team is a pool of 8. A takes the best 8, then B, then
  * C. Teams in the same letter share a slice and start equal. The best 8 of a
- * 32-boy pool start 325 points above a one-team school, and the bottom 8
- * start 325 below. A close game counts less than a blowout. League and
- * tournament results both update Elo; the published record includes both,
+ * 32-boy pool start 300 points above a one-team school, and the bottom 8
+ * start 300 below. A close game counts less than a blowout, and a win over a
+ * much weaker team counts less than the same margin against an even team.
+ * League and tournament results both update Elo; the published record includes both,
  * while standings checks still use league play only.
  *
  * Last year's finished 5/6 board stays in ratings-basketball-2025.mjs. That
@@ -43,7 +44,7 @@ const BANDS = [
 const SEASON = '2026-2027 Boys Basketball'
 const ROSTER = 8
 const CENTER = 1500
-const K = 48
+const K = 56
 const CLOSE_MARGIN = 5
 const COMFORTABLE_MARGIN = 14
 const CLOSE_WEIGHT = 1
@@ -51,7 +52,7 @@ const COMFORTABLE_WEIGHT = 1.25
 const BLOWOUT_WEIGHT = 1.5
 // Best 8 of a 32-boy pool start this far above a one-team school.
 // The bottom 8 of that pool start the same distance below.
-const PRIOR_HEAD_START = 325
+const PRIOR_HEAD_START = 300
 
 const log = (...a) => console.error(...a)
 
@@ -170,6 +171,17 @@ const teamKey = (league, name) => `${league}||${name}`
 
 function expectScore (ra, rb) {
   return 1 / (1 + 10 ** ((rb - ra) / 400))
+}
+
+/**
+ * A win over a weaker team is worth less as the gap grows. A loss always
+ * counts in full, so an easy schedule cannot float a rating up.
+ */
+function resultStake (own, opponent, delta) {
+  if (delta <= 0) return delta
+  const gap = own - opponent
+  if (gap <= 50) return delta
+  return delta * Math.max(0.5, 1 - (gap - 50) / 450)
 }
 
 function teamRows ($) {
@@ -452,8 +464,8 @@ function applyResults (teams, games) {
     else sa = 0.5
     const weight = sa === 0.5 ? 1 : resultWeight(g.team1.score, g.team2.score)
     const k = K * weight
-    a.rating = beforeA + k * (sa - ea)
-    b.rating = beforeB + k * ((1 - sa) - (1 - ea))
+    a.rating = beforeA + resultStake(beforeA, beforeB, k * (sa - ea))
+    b.rating = beforeB + resultStake(beforeB, beforeA, k * ((1 - sa) - (1 - ea)))
     if (g.tournament) {
       if (sa === 1) { a.tourneyWins++; b.tourneyLosses++ }
       else if (sa === 0) { a.tourneyLosses++; b.tourneyWins++ }
@@ -577,8 +589,8 @@ function buildFile ({ teams, logGames, skipped, standings, errors }) {
       priorHeadStart: PRIOR_HEAD_START,
       pool: 'Each team is 8 boys from that school\'s tryout in that grade. Five teams is a pool of 40. One team is a pool of 8. 3rd, 4th, 3/4, 5/6, and Cadet are separate pools.',
       slices: 'A takes the best 8, then B, then C. Teams in the same letter share a slice and start equal. A grade with no letter starts every team at 1500.',
-      scale: 'A one-team school starts at 1500. The best 8 of a 32-boy pool start 325 points higher, and the bottom 8 start 325 lower. The middle of a big pool starts near a one-team school.',
-      update: 'A game decided by 5 points or fewer is ±24 between even teams. A margin of 6 to 14 is ±30. A margin of 15 or more is ±36. League and tournament games both count.',
+      scale: `A one-team school starts at 1500. The best 8 of a 32-boy pool start ${PRIOR_HEAD_START} points higher, and the bottom 8 start ${PRIOR_HEAD_START} lower. The middle of a big pool starts near a one-team school.`,
+      update: `A game decided by 5 points or fewer is ±${K / 2} between even teams. A margin of 6 to 14 is ±${K * COMFORTABLE_WEIGHT / 2}. A margin of 15 or more is ±${K * BLOWOUT_WEIGHT / 2}. A win over a much weaker team counts less than the same margin against an even team. League and tournament games both count.`,
       sos: 'SOS is the average final rating of the opponents played.'
     },
     summary: {
