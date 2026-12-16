@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-15T21:34:09.388Z",
+  "scrapedAt": "2026-12-16T04:46:03.020Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -820,24 +820,17 @@
         },
         {
           "division": "2N",
-          "team": "Little Flower-Blue",
-          "wins": 3,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Joan of Arc-Black",
-          "wins": 2,
-          "losses": 2,
-          "draws": 0
+          "wins": 3,
+          "losses": 1,
+          "draws": 1
         },
         {
           "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
+          "team": "Little Flower-Blue",
+          "wins": 2,
+          "losses": 0,
+          "draws": 1
         },
         {
           "division": "2N",
@@ -855,9 +848,9 @@
         },
         {
           "division": "2N",
-          "team": "CYO-BYE-1",
-          "wins": 0,
-          "losses": 0,
+          "team": "OL Greenwood-Gold",
+          "wins": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -872,6 +865,13 @@
           "team": "St. Michael, Grnfld.-Blue",
           "wins": 0,
           "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "CYO-BYE-1",
+          "wins": 0,
+          "losses": 0,
           "draws": 0
         }
       ]
@@ -1036,6 +1036,13 @@
         },
         {
           "division": "2N",
+          "team": "OL Greenwood-Gold",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Little Flower-Blue",
           "wins": 2,
           "losses": 1,
@@ -1043,16 +1050,9 @@
         },
         {
           "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 1,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Susanna-Gold",
           "wins": 1,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1087,7 +1087,7 @@
           "division": "2N",
           "team": "St. Philip-Green",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         }
       ]
