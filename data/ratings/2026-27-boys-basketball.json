@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:27:03.528Z",
+  "generatedAt": "2026-12-16T20:01:16.060Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 268,
-    "leagueGames": 250,
+    "games": 269,
+    "leagueGames": 251,
     "tournamentGames": 18,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -31,7 +31,7 @@
         "4th Boys"
       ],
       "teams": 45,
-      "games": 52,
+      "games": 53,
       "rankings": [
         {
           "id": "4th-boys--st-joan-of-arc-red",
@@ -125,7 +125,7 @@
           "losses": 0,
           "leagueRecord": "3-0",
           "record": "3-0",
-          "sos": 1455.6,
+          "sos": 1471.9,
           "rank": 5
         },
         {
@@ -414,25 +414,6 @@
           "rank": 20
         },
         {
-          "id": "4th-boys--st-louis-de-mont-red",
-          "band": "4th",
-          "school": "St. Louis de Mont.",
-          "name": "St. Louis de Mont.-Red",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "1A",
-          "pool": 24,
-          "baseline": 1500,
-          "rating": 1500,
-          "delta": 0,
-          "wins": 0,
-          "losses": 0,
-          "leagueRecord": "0-0",
-          "record": "0-0",
-          "sos": null,
-          "rank": 21
-        },
-        {
           "id": "4th-boys--ss-fran-clare-navy",
           "band": "4th",
           "school": "Ss. Fran. & Clare",
@@ -449,6 +430,25 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1506.6,
+          "rank": 21
+        },
+        {
+          "id": "4th-boys--mount-carmel-blue",
+          "band": "4th",
+          "school": "Mount Carmel",
+          "name": "Mount Carmel-Blue",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "1A",
+          "pool": 24,
+          "baseline": 1500,
+          "rating": 1491.9,
+          "delta": -8.1,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1502.1,
           "rank": 22
         },
         {
@@ -543,7 +543,7 @@
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1545.2,
+          "sos": 1561.5,
           "rank": 27
         },
         {
@@ -680,6 +680,25 @@
           "rank": 34
         },
         {
+          "id": "4th-boys--st-louis-de-mont-red",
+          "band": "4th",
+          "school": "St. Louis de Mont.",
+          "name": "St. Louis de Mont.-Red",
+          "league": "4th Boys",
+          "tier": null,
+          "division": "1A",
+          "pool": 24,
+          "baseline": 1500,
+          "rating": 1451.2,
+          "delta": -48.8,
+          "wins": 0,
+          "losses": 1,
+          "leagueRecord": "0-1",
+          "record": "0-1",
+          "sos": 1491.9,
+          "rank": 35
+        },
+        {
           "id": "4th-boys--nativity-black",
           "band": "4th",
           "school": "Nativity",
@@ -696,7 +715,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1525.3,
-          "rank": 35
+          "rank": 36
         },
         {
           "id": "4th-boys--st-simon-black",
@@ -715,7 +734,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1558.2,
-          "rank": 36
+          "rank": 37
         },
         {
           "id": "4th-boys--christ-the-king-gold",
@@ -734,25 +753,6 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1548.4,
-          "rank": 37
-        },
-        {
-          "id": "4th-boys--mount-carmel-blue",
-          "band": "4th",
-          "school": "Mount Carmel",
-          "name": "Mount Carmel-Blue",
-          "league": "4th Boys",
-          "tier": null,
-          "division": "1A",
-          "pool": 24,
-          "baseline": 1500,
-          "rating": 1443.1,
-          "delta": -56.9,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1527.6,
           "rank": 38
         },
         {
