@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T08:00:26.748Z",
+  "scrapedAt": "2026-12-16T13:26:03.036Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,6 +38,30 @@
   ],
   "videos": [
     {
+      "id": "vRwvXgZejEU",
+      "title": "Cadet A Holiday Tournament, St. Matthew vs. St. Luke, 12/15/2026",
+      "published": "2026-12-16T12:34:34+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=vRwvXgZejEU",
+      "thumb": "https://i.ytimg.com/vi/vRwvXgZejEU/mqdefault.jpg"
+    },
+    {
+      "id": "YhQWRV25B-o",
+      "title": "Cadet A Holiday Tournament, St. Thomas vs. Christ the King, 12/15/2026",
+      "published": "2026-12-16T11:27:11+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=YhQWRV25B-o",
+      "thumb": "https://i.ytimg.com/vi/YhQWRV25B-o/mqdefault.jpg"
+    },
+    {
+      "id": "H7jGJxDVFC8",
+      "title": "Cadet A Holiday Tournament, OLL vs. St. Pius X, 12/15/2026",
+      "published": "2026-12-16T10:21:49+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
+      "thumb": "https://i.ytimg.com/vi/H7jGJxDVFC8/mqdefault.jpg"
+    },
+    {
       "id": "mByAZiLdzrs",
       "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
       "published": "2026-12-16T02:24:56+00:00",
@@ -60,22 +84,6 @@
       "date": "2026-12-16",
       "url": "https://www.youtube.com/watch?v=3OYId_Yvk_I",
       "thumb": "https://i.ytimg.com/vi/3OYId_Yvk_I/mqdefault.jpg"
-    },
-    {
-      "id": "vRwvXgZejEU",
-      "title": "Cadet A Holiday Tournament, St. Matthew vs. St. Luke, 12/15/2026",
-      "published": "2026-12-15T23:18:39+00:00",
-      "date": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=vRwvXgZejEU",
-      "thumb": "https://i.ytimg.com/vi/vRwvXgZejEU/mqdefault.jpg"
-    },
-    {
-      "id": "YhQWRV25B-o",
-      "title": "Cadet A Holiday Tournament, St. Thomas vs. Christ the King, 12/15/2026",
-      "published": "2026-12-15T22:17:23+00:00",
-      "date": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=YhQWRV25B-o",
-      "thumb": "https://i.ytimg.com/vi/YhQWRV25B-o/mqdefault.jpg"
     },
     {
       "id": "bHYYt7Y5JhE",
@@ -108,14 +116,6 @@
       "date": "2026-12-14",
       "url": "https://www.youtube.com/watch?v=T9HsCKXwGtA",
       "thumb": "https://i.ytimg.com/vi/T9HsCKXwGtA/mqdefault.jpg"
-    },
-    {
-      "id": "H7jGJxDVFC8",
-      "title": "Cadet A Holiday Tournament, OLL vs. St. Pius X, 12/15/2026",
-      "published": "2026-12-13T20:58:45+00:00",
-      "date": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
-      "thumb": "https://i.ytimg.com/vi/H7jGJxDVFC8/mqdefault.jpg"
     },
     {
       "id": "Uj0sHS3f9WY",
