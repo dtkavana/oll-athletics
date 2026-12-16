@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T13:26:03.036Z",
+  "scrapedAt": "2026-12-16T18:22:45.118Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,6 +38,22 @@
   ],
   "videos": [
     {
+      "id": "ctq8rsuAOpA",
+      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
+      "published": "2026-12-16T18:10:21+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=ctq8rsuAOpA",
+      "thumb": "https://i.ytimg.com/vi/ctq8rsuAOpA/mqdefault.jpg"
+    },
+    {
+      "id": "3OYId_Yvk_I",
+      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Pius, 12/15/2026",
+      "published": "2026-12-16T16:57:59+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=3OYId_Yvk_I",
+      "thumb": "https://i.ytimg.com/vi/3OYId_Yvk_I/mqdefault.jpg"
+    },
+    {
       "id": "vRwvXgZejEU",
       "title": "Cadet A Holiday Tournament, St. Matthew vs. St. Luke, 12/15/2026",
       "published": "2026-12-16T12:34:34+00:00",
@@ -68,22 +84,6 @@
       "date": "2026-12-16",
       "url": "https://www.youtube.com/watch?v=mByAZiLdzrs",
       "thumb": "https://i.ytimg.com/vi/mByAZiLdzrs/mqdefault.jpg"
-    },
-    {
-      "id": "ctq8rsuAOpA",
-      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
-      "published": "2026-12-16T01:27:06+00:00",
-      "date": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=ctq8rsuAOpA",
-      "thumb": "https://i.ytimg.com/vi/ctq8rsuAOpA/mqdefault.jpg"
-    },
-    {
-      "id": "3OYId_Yvk_I",
-      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Pius, 12/15/2026",
-      "published": "2026-12-16T00:17:22+00:00",
-      "date": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=3OYId_Yvk_I",
-      "thumb": "https://i.ytimg.com/vi/3OYId_Yvk_I/mqdefault.jpg"
     },
     {
       "id": "bHYYt7Y5JhE",
