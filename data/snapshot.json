@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T08:20:43.338Z",
+  "scrapedAt": "2026-12-17T14:48:32.101Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,20 +38,28 @@
   ],
   "videos": [
     {
+      "id": "3zGzMG-x7Zc",
+      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Simon, 12/15/2026",
+      "published": "2026-12-17T13:10:42+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=3zGzMG-x7Zc",
+      "thumb": "https://i.ytimg.com/vi/3zGzMG-x7Zc/mqdefault.jpg"
+    },
+    {
+      "id": "mByAZiLdzrs",
+      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
+      "published": "2026-12-17T12:28:41+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=mByAZiLdzrs",
+      "thumb": "https://i.ytimg.com/vi/mByAZiLdzrs/mqdefault.jpg"
+    },
+    {
       "id": "Xh15MEKDUQI",
       "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
       "published": "2026-12-17T01:01:43+00:00",
       "date": "2026-12-17",
       "url": "https://www.youtube.com/watch?v=Xh15MEKDUQI",
       "thumb": "https://i.ytimg.com/vi/Xh15MEKDUQI/mqdefault.jpg"
-    },
-    {
-      "id": "3zGzMG-x7Zc",
-      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Simon, 12/15/2026",
-      "published": "2026-12-17T00:01:01+00:00",
-      "date": "2026-12-17",
-      "url": "https://www.youtube.com/watch?v=3zGzMG-x7Zc",
-      "thumb": "https://i.ytimg.com/vi/3zGzMG-x7Zc/mqdefault.jpg"
     },
     {
       "id": "ctq8rsuAOpA",
@@ -92,14 +100,6 @@
       "date": "2026-12-16",
       "url": "https://www.youtube.com/watch?v=H7jGJxDVFC8",
       "thumb": "https://i.ytimg.com/vi/H7jGJxDVFC8/mqdefault.jpg"
-    },
-    {
-      "id": "mByAZiLdzrs",
-      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
-      "published": "2026-12-16T02:24:56+00:00",
-      "date": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=mByAZiLdzrs",
-      "thumb": "https://i.ytimg.com/vi/mByAZiLdzrs/mqdefault.jpg"
     },
     {
       "id": "bHYYt7Y5JhE",
@@ -2261,6 +2261,13 @@
         },
         {
           "division": "1N",
+          "team": "St. Jude-Gold",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "Christ the King-Black",
           "wins": 2,
           "losses": 0,
@@ -2275,13 +2282,6 @@
         },
         {
           "division": "1N",
-          "team": "St. Jude-Gold",
-          "wins": 1,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Malachy-White",
           "wins": 1,
           "losses": 2,
@@ -2291,7 +2291,7 @@
           "division": "1N",
           "team": "St. Roch-Gold",
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
           "draws": 0
         },
         {
@@ -2554,14 +2554,14 @@
         },
         {
           "division": "2A",
-          "team": "St. Luke-Blue",
-          "wins": 3,
+          "team": "St. Jude-Red",
+          "wins": 4,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "St. Jude-Red",
+          "team": "St. Luke-Blue",
           "wins": 3,
           "losses": 0,
           "draws": 0
@@ -2598,7 +2598,7 @@
           "division": "2A",
           "team": "St. Matthew-Black",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
