@@ -501,16 +501,16 @@
       "startTime": "18:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "Christ the King-Black",
-        "score": null
+        "score": 35
       },
       "team2": {
         "name": "St. Luke-Royal",
-        "score": null
+        "score": 33
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -528,16 +528,16 @@
       "startTime": "19:00",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
         "name": "St. Barnabas-Maroon",
-        "score": null
+        "score": 45
       },
       "team2": {
         "name": "St. Simon-Royal",
-        "score": null
+        "score": 43
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -555,16 +555,16 @@
       "startTime": "20:30",
       "endTime": null,
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet A Boys",
       "division": null,
       "team1": {
-        "name": "Winner of 6:00 semifinal",
-        "score": null
+        "name": "Christ the King-Black",
+        "score": 40
       },
       "team2": {
-        "name": "Winner of 7:00 semifinal",
-        "score": null
+        "name": "St. Barnabas-Maroon",
+        "score": 47
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
