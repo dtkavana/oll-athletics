@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:31:57.979Z",
+  "generatedAt": "2026-12-17T21:14:51.232Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 280,
-    "leagueGames": 259,
+    "games": 281,
+    "leagueGames": 260,
     "tournamentGames": 21,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 105,
+      "games": 106,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1544,7 +1544,7 @@
           "losses": 0,
           "leagueRecord": "3-0",
           "record": "3-0",
-          "sos": 1408.2,
+          "sos": 1400.9,
           "rank": 34
         },
         {
@@ -1753,7 +1753,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1393.1,
+          "sos": 1399.9,
           "rank": 45
         },
         {
@@ -2000,7 +2000,7 @@
           "losses": 2,
           "leagueRecord": "0-2",
           "record": "0-2",
-          "sos": 1471.4,
+          "sos": 1481.5,
           "rank": 58
         },
         {
@@ -2042,6 +2042,25 @@
           "rank": 60
         },
         {
+          "id": "56-b-boys--ol-of-grace-navy",
+          "band": "56",
+          "school": "OL Of Grace",
+          "name": "OL Of Grace-Navy",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "2N",
+          "pool": 16,
+          "baseline": 1315.8,
+          "rating": 1396.8,
+          "delta": 81.1,
+          "wins": 3,
+          "losses": 1,
+          "leagueRecord": "3-1",
+          "record": "3-1",
+          "sos": 1369.8,
+          "rank": 61
+        },
+        {
           "id": "56-c-boys--st-simon-blue",
           "band": "56",
           "school": "St. Simon",
@@ -2058,25 +2077,6 @@
           "leagueRecord": "3-0",
           "record": "3-0",
           "sos": 1231.9,
-          "rank": 61
-        },
-        {
-          "id": "56-b-boys--ol-of-grace-navy",
-          "band": "56",
-          "school": "OL Of Grace",
-          "name": "OL Of Grace-Navy",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "2N",
-          "pool": 16,
-          "baseline": 1315.8,
-          "rating": 1376.5,
-          "delta": 60.7,
-          "wins": 2,
-          "losses": 1,
-          "leagueRecord": "2-1",
-          "record": "2-1",
-          "sos": 1401,
           "rank": 62
         },
         {
@@ -2118,25 +2118,6 @@
           "rank": 64
         },
         {
-          "id": "56-b-boys--st-thomas-aquin-blue",
-          "band": "56",
-          "school": "St. Thomas Aquin.",
-          "name": "St. Thomas Aquin.-Blue",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "2N",
-          "pool": 16,
-          "baseline": 1315.8,
-          "rating": 1297.7,
-          "delta": -18,
-          "wins": 0,
-          "losses": 1,
-          "leagueRecord": "0-1",
-          "record": "0-1",
-          "sos": 1566.3,
-          "rank": 65
-        },
-        {
           "id": "56-c-boys--st-maria-gor-white",
           "band": "56",
           "school": "St. Maria Gor.",
@@ -2153,7 +2134,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1266.6,
-          "rank": 66
+          "rank": 65
         },
         {
           "id": "56-c-boys--mount-carmel-blue",
@@ -2172,7 +2153,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1280.8,
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "56-b-boys--ol-lourdes-gold",
@@ -2190,7 +2171,26 @@
           "losses": 1,
           "leagueRecord": "0-1",
           "record": "0-1",
-          "sos": 1376.5,
+          "sos": 1396.8,
+          "rank": 67
+        },
+        {
+          "id": "56-b-boys--st-thomas-aquin-blue",
+          "band": "56",
+          "school": "St. Thomas Aquin.",
+          "name": "St. Thomas Aquin.-Blue",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "2N",
+          "pool": 16,
+          "baseline": 1315.8,
+          "rating": 1276,
+          "delta": -39.8,
+          "wins": 0,
+          "losses": 2,
+          "leagueRecord": "0-2",
+          "record": "0-2",
+          "sos": 1481.5,
           "rank": 68
         },
         {

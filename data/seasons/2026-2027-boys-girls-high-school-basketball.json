@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-14T17:15:06.302Z",
+  "scrapedAt": "2026-12-17T21:09:33.133Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -330,6 +330,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Simon-Blue",
           "wins": 2,
           "losses": 0,
@@ -337,9 +344,9 @@
         },
         {
           "division": "1",
-          "team": "Immac. Heart-White",
-          "wins": 2,
-          "losses": 0,
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -353,27 +360,6 @@
           "division": "1",
           "team": "Mount Carmel-Yellow",
           "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Holy Spirit Geist-Blue",
-          "wins": 0,
           "losses": 1,
           "draws": 0
         },
@@ -399,15 +385,29 @@
           "draws": 0
         },
         {
+          "division": "1",
+          "team": "Christ the King-Black",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Holy Spirit Geist-Blue",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
           "division": "2",
-          "team": "St. Jude-Gold",
+          "team": "Holy Spirit Geist-Navy",
           "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Holy Spirit Geist-Navy",
+          "team": "St. Jude-Gold",
           "wins": 3,
           "losses": 0,
           "draws": 0

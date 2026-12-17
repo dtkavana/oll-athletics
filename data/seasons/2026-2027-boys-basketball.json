@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-17T16:24:11.016Z",
+  "scrapedAt": "2026-12-17T21:09:33.133Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1294,6 +1294,13 @@
         },
         {
           "division": "2N",
+          "team": "OL Of Grace-Navy",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Holy Spirit Geist-Blue",
           "wins": 3,
           "losses": 0,
@@ -1309,13 +1316,6 @@
         {
           "division": "2N",
           "team": "Christ the King-Gold",
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Of Grace-Navy",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -1352,7 +1352,7 @@
           "division": "2N",
           "team": "St. Thomas Aquin.-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T16:24:11.016Z",
+  "scrapedAt": "2026-12-17T21:09:33.133Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,6 +38,22 @@
   ],
   "videos": [
     {
+      "id": "ssM81EyfNaM",
+      "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
+      "published": "2026-12-17T20:28:00+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=ssM81EyfNaM",
+      "thumb": "https://i.ytimg.com/vi/ssM81EyfNaM/mqdefault.jpg"
+    },
+    {
+      "id": "Xh15MEKDUQI",
+      "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/16/2026",
+      "published": "2026-12-17T18:04:15+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=Xh15MEKDUQI",
+      "thumb": "https://i.ytimg.com/vi/Xh15MEKDUQI/mqdefault.jpg"
+    },
+    {
       "id": "6wIxKzLYS2w",
       "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
       "published": "2026-12-17T15:23:34+00:00",
@@ -60,14 +76,6 @@
       "date": "2026-12-17",
       "url": "https://www.youtube.com/watch?v=mByAZiLdzrs",
       "thumb": "https://i.ytimg.com/vi/mByAZiLdzrs/mqdefault.jpg"
-    },
-    {
-      "id": "Xh15MEKDUQI",
-      "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
-      "published": "2026-12-17T01:01:43+00:00",
-      "date": "2026-12-17",
-      "url": "https://www.youtube.com/watch?v=Xh15MEKDUQI",
-      "thumb": "https://i.ytimg.com/vi/Xh15MEKDUQI/mqdefault.jpg"
     },
     {
       "id": "ctq8rsuAOpA",
@@ -2374,6 +2382,13 @@
         },
         {
           "division": "2N",
+          "team": "OL Of Grace-Navy",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "Holy Spirit Geist-Blue",
           "wins": 3,
           "losses": 0,
@@ -2389,13 +2404,6 @@
         {
           "division": "2N",
           "team": "Christ the King-Gold",
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "OL Of Grace-Navy",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -2432,7 +2440,7 @@
           "division": "2N",
           "team": "St. Thomas Aquin.-Blue",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2694,6 +2702,13 @@
       "rows": [
         {
           "division": "1",
+          "team": "Immac. Heart-White",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1",
           "team": "St. Simon-Blue",
           "wins": 2,
           "losses": 0,
@@ -2701,9 +2716,9 @@
         },
         {
           "division": "1",
-          "team": "Immac. Heart-White",
-          "wins": 2,
-          "losses": 0,
+          "team": "St. Maria Gor.-Red",
+          "wins": 1,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2717,27 +2732,6 @@
           "division": "1",
           "team": "Mount Carmel-Yellow",
           "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Maria Gor.-Red",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Christ the King-Black",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "Holy Spirit Geist-Blue",
-          "wins": 0,
           "losses": 1,
           "draws": 0
         },
@@ -2763,15 +2757,29 @@
           "draws": 0
         },
         {
+          "division": "1",
+          "team": "Christ the King-Black",
+          "wins": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1",
+          "team": "Holy Spirit Geist-Blue",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0
+        },
+        {
           "division": "2",
-          "team": "St. Jude-Gold",
+          "team": "Holy Spirit Geist-Navy",
           "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2",
-          "team": "Holy Spirit Geist-Navy",
+          "team": "St. Jude-Gold",
           "wins": 3,
           "losses": 0,
           "draws": 0
