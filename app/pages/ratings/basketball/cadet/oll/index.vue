@@ -15,6 +15,8 @@ useHead({
 
 const games = stats.games
 const played = computed(() => games.filter(g => g.oll != null && g.opp != null))
+const boxed = computed(() => games.filter(hasBox))
+const picked = ref<string[]>(boxed.value.map(g => g.id))
 const record = computed(() => {
   let w = 0, l = 0, t = 0, pf = 0, pa = 0
   for (const g of played.value) {
@@ -26,8 +28,36 @@ const record = computed(() => {
   }
   return { w, l, t, pf, pa }
 })
+const allOn = computed(() => boxed.value.every(g => picked.value.includes(g.id)))
+const sample = computed(() => boxed.value.filter(g => picked.value.includes(g.id)))
+const lines = computed(() => seasonLines(sample.value))
+const teamGames = computed(() => allOn.value ? played.value.length : Math.max(sample.value.length, 1))
 const overall = computed(() => seasonLines(games))
 const shots = computed(() => games.flatMap(game => game.shots ?? []))
+
+function isOn (id: string) {
+  return picked.value.includes(id)
+}
+
+function toggle (id: string) {
+  picked.value = isOn(id) ? picked.value.filter(gameId => gameId !== id) : [...picked.value, id]
+}
+
+function pickAll () {
+  picked.value = boxed.value.map(g => g.id)
+}
+
+const shortName: Record<string, string> = {
+  'Card. Ritter Jr. H': 'Ritter',
+  'St. Roch': 'Roch',
+  'Holy Name': 'Holy Name',
+  'St. Thomas Aquinas': 'Thomas',
+  'St. Pius X': 'Pius'
+}
+
+function gameLabel (game: StatsGame) {
+  return shortName[game.opponent] ?? game.opponent
+}
 
 function when (game: StatsGame) {
   return formatDate(game.date, { year: 'numeric' })
@@ -125,13 +155,24 @@ function chip (game: StatsGame) {
 
     <section class="section">
       <div class="section__head"><h2>Overall</h2></div>
-      <template v-if="overall.length">
+      <div v-if="boxed.length" class="filters" role="group" aria-label="Games included in the season stats">
+        <button type="button" :class="{ on: allOn }" :aria-pressed="allOn" @click="pickAll">All</button>
+        <button
+          v-for="game in boxed"
+          :key="game.id"
+          type="button"
+          :class="{ on: isOn(game.id) }"
+          :aria-pressed="isOn(game.id)"
+          @click="toggle(game.id)"
+        >{{ gameLabel(game) }}</button>
+      </div>
+      <template v-if="lines.length">
         <h3 class="table-title">Traditional</h3>
-        <BoxScore mode="season" :players="overall" :team-games="played.length" />
+        <BoxScore mode="season" :players="lines" :team-games="teamGames" />
         <h3 class="table-title table-title--next">Advanced</h3>
-        <AdvancedBoxScore mode="season" :players="overall" :team-games="played.length" />
+        <AdvancedBoxScore mode="season" :players="lines" :team-games="teamGames" />
       </template>
-      <p v-else class="card empty">No box scores yet.</p>
+      <p v-else class="card empty">{{ boxed.length ? 'Pick at least one game.' : 'No box scores yet.' }}</p>
     </section>
 
     <section v-if="shots.length" class="section">
@@ -157,6 +198,19 @@ function chip (game: StatsGame) {
   color: var(--muted);
 }
 .table-title--next { margin-top: 18px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.filters button {
+  appearance: none; border: 2px solid var(--navy); background: var(--surface);
+  color: var(--navy); cursor: pointer; border-radius: 3px;
+  font-family: var(--font-cond); font-weight: 700; font-size: .92rem;
+  letter-spacing: .04em; text-transform: uppercase; padding: 7px 12px;
+}
+.filters button.on { background: var(--navy); color: #fff; }
+.filters button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  .filters button { border-color: var(--border); color: var(--text); }
+  .filters button.on { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+}
 .rec { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; margin: 0 0 22px; }
 .rec__wl {
   font-family: var(--font-display); font-size: 2.2rem; letter-spacing: .04em; line-height: 1;

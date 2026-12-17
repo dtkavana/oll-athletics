@@ -10,7 +10,7 @@ const props = defineProps<{
   teamGames?: number
 }>()
 
-const rows = computed(() => props.players as SeasonLine[])
+const rows = computed(() => (props.players as SeasonLine[]).filter(row => row.name !== 'Team'))
 const FT_POSSESSION_FACTOR = 0.44
 
 const totals = computed(() => {

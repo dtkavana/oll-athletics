@@ -7,7 +7,10 @@ const props = defineProps<{
   teamGames?: number
 }>()
 
-const rows = computed(() => props.players as SeasonLine[])
+const rows = computed(() => {
+  const list = props.players as SeasonLine[]
+  return season.value ? list.filter(row => row.name !== 'Team') : list
+})
 const season = computed(() => props.mode === 'season')
 const teamGames = computed(() => {
   if (props.teamGames) return props.teamGames
@@ -100,8 +103,8 @@ function plusMinus (value: number, games: number) {
           <td class="num">{{ row.num }}</td>
           <td class="name">{{ row.name }}</td>
           <td v-if="mode === 'season'" class="num">{{ row.gp }}</td>
-          <td class="num">{{ gsText(row) }}</td>
-          <td class="num">{{ minutes(row.min, row.gp) }}</td>
+          <td class="num">{{ row.name === 'Team' ? '' : gsText(row) }}</td>
+          <td class="num">{{ row.name === 'Team' ? '' : minutes(row.min, row.gp) }}</td>
           <td class="num">{{ count(row.pts, row.gp) }}</td>
           <td class="num">{{ count(row.reb, row.gp) }}</td>
           <td class="num">{{ count(row.ast, row.gp) }}</td>
@@ -117,7 +120,7 @@ function plusMinus (value: number, games: number) {
           <td class="num">{{ count(row.stl, row.gp) }}</td>
           <td class="num">{{ count(row.blk, row.gp) }}</td>
           <td class="num">{{ count(row.to, row.gp) }}</td>
-          <td class="num">{{ plusMinus(row.pm, row.gp) }}</td>
+          <td class="num">{{ row.name === 'Team' ? '' : plusMinus(row.pm, row.gp) }}</td>
         </tr>
         <tr class="totals">
           <td class="num" />
