@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-16T04:46:03.020Z",
+  "scrapedAt": "2026-12-17T08:20:43.338Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1301,21 +1301,21 @@
         },
         {
           "division": "2N",
-          "team": "OL Of Grace-Navy",
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Susanna-Royal",
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Christ the King-Gold",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Of Grace-Navy",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -1331,7 +1331,7 @@
           "division": "2N",
           "team": "St. Mark-Gold",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {

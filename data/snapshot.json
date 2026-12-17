@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T13:26:03.036Z",
+  "scrapedAt": "2026-12-17T08:20:43.338Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,6 +38,38 @@
   ],
   "videos": [
     {
+      "id": "Xh15MEKDUQI",
+      "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
+      "published": "2026-12-17T01:01:43+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=Xh15MEKDUQI",
+      "thumb": "https://i.ytimg.com/vi/Xh15MEKDUQI/mqdefault.jpg"
+    },
+    {
+      "id": "3zGzMG-x7Zc",
+      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Simon, 12/15/2026",
+      "published": "2026-12-17T00:01:01+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=3zGzMG-x7Zc",
+      "thumb": "https://i.ytimg.com/vi/3zGzMG-x7Zc/mqdefault.jpg"
+    },
+    {
+      "id": "ctq8rsuAOpA",
+      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
+      "published": "2026-12-16T18:10:21+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=ctq8rsuAOpA",
+      "thumb": "https://i.ytimg.com/vi/ctq8rsuAOpA/mqdefault.jpg"
+    },
+    {
+      "id": "3OYId_Yvk_I",
+      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Pius, 12/15/2026",
+      "published": "2026-12-16T16:57:59+00:00",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=3OYId_Yvk_I",
+      "thumb": "https://i.ytimg.com/vi/3OYId_Yvk_I/mqdefault.jpg"
+    },
+    {
       "id": "vRwvXgZejEU",
       "title": "Cadet A Holiday Tournament, St. Matthew vs. St. Luke, 12/15/2026",
       "published": "2026-12-16T12:34:34+00:00",
@@ -68,22 +100,6 @@
       "date": "2026-12-16",
       "url": "https://www.youtube.com/watch?v=mByAZiLdzrs",
       "thumb": "https://i.ytimg.com/vi/mByAZiLdzrs/mqdefault.jpg"
-    },
-    {
-      "id": "ctq8rsuAOpA",
-      "title": "Cadet A Holiday Tournament, Our Lady of Grace vs. St. Simon, 12/15/2026",
-      "published": "2026-12-16T01:27:06+00:00",
-      "date": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=ctq8rsuAOpA",
-      "thumb": "https://i.ytimg.com/vi/ctq8rsuAOpA/mqdefault.jpg"
-    },
-    {
-      "id": "3OYId_Yvk_I",
-      "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Pius, 12/15/2026",
-      "published": "2026-12-16T00:17:22+00:00",
-      "date": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=3OYId_Yvk_I",
-      "thumb": "https://i.ytimg.com/vi/3OYId_Yvk_I/mqdefault.jpg"
     },
     {
       "id": "bHYYt7Y5JhE",
@@ -2357,21 +2373,21 @@
         },
         {
           "division": "2N",
-          "team": "OL Of Grace-Navy",
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "St. Susanna-Royal",
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2N",
           "team": "Christ the King-Gold",
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "OL Of Grace-Navy",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -2387,7 +2403,7 @@
           "division": "2N",
           "team": "St. Mark-Gold",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
