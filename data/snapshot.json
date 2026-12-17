@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T14:48:32.101Z",
+  "scrapedAt": "2026-12-17T16:24:11.016Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -37,6 +37,14 @@
     "2026 Spring Girls Kickball"
   ],
   "videos": [
+    {
+      "id": "6wIxKzLYS2w",
+      "title": "Cadet A Holiday Tournament, Christ the King vs. St. Barnabas, Championship, 12/15/2026",
+      "published": "2026-12-17T15:23:34+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=6wIxKzLYS2w",
+      "thumb": "https://i.ytimg.com/vi/6wIxKzLYS2w/mqdefault.jpg"
+    },
     {
       "id": "3zGzMG-x7Zc",
       "title": "Cadet A Holiday Tournament, St. Barnabas vs. St. Simon, 12/15/2026",
@@ -2289,15 +2297,8 @@
         },
         {
           "division": "1N",
-          "team": "St. Roch-Gold",
-          "wins": 0,
-          "losses": 4,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Pius X-Cream",
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "draws": 0
         },
@@ -2305,7 +2306,14 @@
           "division": "1N",
           "team": "Immac. Heart-Gray",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Roch-Gold",
+          "wins": 0,
+          "losses": 4,
           "draws": 0
         },
         {

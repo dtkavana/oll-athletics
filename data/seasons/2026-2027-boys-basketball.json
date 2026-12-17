@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-17T14:48:32.101Z",
+  "scrapedAt": "2026-12-17T16:24:11.016Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1217,15 +1217,8 @@
         },
         {
           "division": "1N",
-          "team": "St. Roch-Gold",
-          "wins": 0,
-          "losses": 4,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Pius X-Cream",
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "draws": 0
         },
@@ -1233,7 +1226,14 @@
           "division": "1N",
           "team": "Immac. Heart-Gray",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Roch-Gold",
+          "wins": 0,
+          "losses": 4,
           "draws": 0
         },
         {

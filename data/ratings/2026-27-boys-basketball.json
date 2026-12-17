@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:11:20.055Z",
+  "generatedAt": "2026-12-17T16:31:57.979Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 279,
-    "leagueGames": 258,
+    "games": 280,
+    "leagueGames": 259,
     "tournamentGames": 21,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 104,
+      "games": 105,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1354,7 +1354,7 @@
           "losses": 0,
           "leagueRecord": "3-0",
           "record": "3-0",
-          "sos": 1387.5,
+          "sos": 1377.2,
           "rank": 24
         },
         {
@@ -1582,7 +1582,7 @@
           "losses": 0,
           "leagueRecord": "2-0",
           "record": "2-0",
-          "sos": 1474.3,
+          "sos": 1489.7,
           "rank": 36
         },
         {
@@ -1658,7 +1658,7 @@
           "losses": 1,
           "leagueRecord": "1-1",
           "record": "1-1",
-          "sos": 1536.6,
+          "sos": 1521.2,
           "rank": 40
         },
         {
@@ -1715,7 +1715,7 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1512.3,
+          "sos": 1522.6,
           "rank": 43
         },
         {
@@ -1757,25 +1757,6 @@
           "rank": 45
         },
         {
-          "id": "56-b-boys--immac-heart-gray",
-          "band": "56",
-          "school": "Immac. Heart",
-          "name": "Immac. Heart-Gray",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "1N",
-          "pool": 48,
-          "baseline": 1554.8,
-          "rating": 1484.9,
-          "delta": -70,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1566.4,
-          "rank": 46
-        },
-        {
           "id": "56-b-boys--st-simon-white",
           "band": "56",
           "school": "St. Simon",
@@ -1792,6 +1773,25 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1590.9,
+          "rank": 46
+        },
+        {
+          "id": "56-b-boys--st-pius-x-cream",
+          "band": "56",
+          "school": "St. Pius X",
+          "name": "St. Pius X-Cream",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "1N",
+          "pool": 48,
+          "baseline": 1500,
+          "rating": 1479.9,
+          "delta": -20.1,
+          "wins": 1,
+          "losses": 2,
+          "leagueRecord": "1-2",
+          "record": "1-2",
+          "sos": 1506.4,
           "rank": 47
         },
         {
@@ -1852,22 +1852,22 @@
           "rank": 50
         },
         {
-          "id": "56-b-boys--st-pius-x-cream",
+          "id": "56-b-boys--immac-heart-gray",
           "band": "56",
-          "school": "St. Pius X",
-          "name": "St. Pius X-Cream",
+          "school": "Immac. Heart",
+          "name": "Immac. Heart-Gray",
           "league": "56 B Boys",
           "tier": "B",
           "division": "1N",
           "pool": 48,
-          "baseline": 1500,
-          "rating": 1449,
-          "delta": -51,
+          "baseline": 1554.8,
+          "rating": 1454,
+          "delta": -100.8,
           "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1532.5,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1537.6,
           "rank": 51
         },
         {
