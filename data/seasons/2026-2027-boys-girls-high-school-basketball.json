@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-17T21:09:33.133Z",
+  "scrapedAt": "2026-12-18T21:05:57.236Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -365,21 +365,14 @@
         },
         {
           "division": "1",
-          "team": "St. Luke-Gold",
+          "team": "St. Matthew-Red",
           "wins": 0,
           "losses": 1,
           "draws": 0
         },
         {
           "division": "1",
-          "team": "CYO-BYE",
-          "wins": 0,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1",
-          "team": "St. Matthew-Red",
+          "team": "St. Luke-Gold",
           "wins": 0,
           "losses": 1,
           "draws": 0
@@ -399,6 +392,13 @@
           "draws": 0
         },
         {
+          "division": "1",
+          "team": "CYO-BYE",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
+        },
+        {
           "division": "2",
           "team": "Holy Spirit Geist-Navy",
           "wins": 3,
@@ -414,13 +414,6 @@
         },
         {
           "division": "2",
-          "team": "OL Lourdes-Blue",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2",
           "team": "Good Shepherd-Blue",
           "wins": 1,
           "losses": 2,
@@ -428,9 +421,23 @@
         },
         {
           "division": "2",
+          "team": "Lumen Christi-Blue",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "OL Lourdes-Blue",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -438,13 +445,6 @@
           "team": "St. Simon-White",
           "wins": 0,
           "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Lumen Christi-Blue",
-          "wins": 0,
-          "losses": 2,
           "draws": 0
         },
         {
