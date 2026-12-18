@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-17T21:09:33.133Z",
+  "scrapedAt": "2026-12-18T08:03:02.482Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -373,16 +373,16 @@
       "startTime": "17:30",
       "endTime": "18:30",
       "venue": "St. Joan of Arc Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "56 A Boys",
       "division": "2N",
       "team1": {
         "name": "St. Joan of Arc-Gold",
-        "score": null
+        "score": 39
       },
       "team2": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 22
       },
       "id": "c5b72040c8a8",
       "season": "2026-2027 Boys Basketball",
@@ -1023,7 +1023,7 @@
         {
           "division": "2N",
           "team": "St. Joan of Arc-Gold",
-          "wins": 4,
+          "wins": 5,
           "losses": 0,
           "draws": 0
         },
@@ -1031,7 +1031,7 @@
           "division": "2N",
           "team": "OL Lourdes-Blue",
           "wins": 3,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
