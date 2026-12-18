@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:08:03.543Z",
+  "generatedAt": "2026-12-18T16:19:50.398Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,8 +16,8 @@
   },
   "summary": {
     "teams": 210,
-    "games": 283,
-    "leagueGames": 262,
+    "games": 285,
+    "leagueGames": 264,
     "tournamentGames": 21,
     "skippedGames": 0,
     "standingsMismatches": 2,
@@ -2527,7 +2527,7 @@
         "Cadet C Boys"
       ],
       "teams": 80,
-      "games": 120,
+      "games": 122,
       "rankings": [
         {
           "id": "cadet-a-boys--st-barnabas-maroon",
@@ -2850,7 +2850,7 @@
           "losses": 0,
           "leagueRecord": "3-0",
           "record": "3-0",
-          "sos": 1481.8,
+          "sos": 1495.6,
           "rank": 17
         },
         {
@@ -2889,7 +2889,7 @@
           "losses": 2,
           "leagueRecord": "3-1-1",
           "record": "3-2-1",
-          "sos": 1636.5,
+          "sos": 1641.2,
           "rank": 19
         },
         {
@@ -2946,7 +2946,7 @@
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1538.4,
+          "sos": 1529,
           "rank": 22
         },
         {
@@ -3104,25 +3104,6 @@
           "rank": 30
         },
         {
-          "id": "cadet-b-boys--st-louis-de-mont-red",
-          "band": "Cadet",
-          "school": "St. Louis de Mont.",
-          "name": "St. Louis de Mont.-Red",
-          "league": "Cadet B Boys",
-          "tier": "B",
-          "division": "1A",
-          "pool": 32,
-          "baseline": 1500,
-          "rating": 1545.3,
-          "delta": 45.3,
-          "wins": 2,
-          "losses": 1,
-          "leagueRecord": "2-1",
-          "record": "2-1",
-          "sos": 1518.2,
-          "rank": 31
-        },
-        {
           "id": "cadet-b-boys--christ-the-king-black",
           "band": "Cadet",
           "school": "Christ the King",
@@ -3139,7 +3120,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1513.2,
-          "rank": 32
+          "rank": 31
         },
         {
           "id": "cadet-b-boys--st-pius-x-purple",
@@ -3157,7 +3138,26 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1541.1,
+          "sos": 1527.3,
+          "rank": 32
+        },
+        {
+          "id": "cadet-b-boys--st-luke-gold",
+          "band": "Cadet",
+          "school": "St. Luke",
+          "name": "St. Luke-Gold",
+          "league": "Cadet B Boys",
+          "tier": "B",
+          "division": "1A",
+          "pool": 40,
+          "baseline": 1500,
+          "rating": 1522.5,
+          "delta": 22.5,
+          "wins": 2,
+          "losses": 2,
+          "leagueRecord": "2-2",
+          "record": "2-2",
+          "sos": 1543,
           "rank": 33
         },
         {
@@ -3237,6 +3237,25 @@
           "rank": 37
         },
         {
+          "id": "cadet-b-boys--st-louis-de-mont-red",
+          "band": "Cadet",
+          "school": "St. Louis de Mont.",
+          "name": "St. Louis de Mont.-Red",
+          "league": "Cadet B Boys",
+          "tier": "B",
+          "division": "1A",
+          "pool": 32,
+          "baseline": 1500,
+          "rating": 1503.9,
+          "delta": 3.9,
+          "wins": 2,
+          "losses": 2,
+          "leagueRecord": "2-2",
+          "record": "2-2",
+          "sos": 1519.2,
+          "rank": 38
+        },
+        {
           "id": "cadet-b-boys--st-maria-gor-red",
           "band": "Cadet",
           "school": "St. Maria Gor.",
@@ -3253,7 +3272,7 @@
           "leagueRecord": "2-1",
           "record": "2-1",
           "sos": 1446.1,
-          "rank": 38
+          "rank": 39
         },
         {
           "id": "cadet-b-boys--st-pius-x-gold",
@@ -3272,7 +3291,7 @@
           "leagueRecord": "1-2",
           "record": "1-2",
           "sos": 1579.2,
-          "rank": 39
+          "rank": 40
         },
         {
           "id": "cadet-a-boys--st-roch-blue",
@@ -3292,26 +3311,26 @@
           "leagueRecord": "0-4",
           "record": "0-6",
           "sos": 1729.9,
-          "rank": 40
+          "rank": 41
         },
         {
-          "id": "cadet-b-boys--st-luke-gold",
+          "id": "cadet-a-boys--st-michael-grnfld-blue",
           "band": "Cadet",
-          "school": "St. Luke",
-          "name": "St. Luke-Gold",
-          "league": "Cadet B Boys",
-          "tier": "B",
-          "division": "1A",
-          "pool": 40,
+          "school": "St. Michael, Grnfld.",
+          "name": "St. Michael, Grnfld.-Blue",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
           "baseline": 1500,
-          "rating": 1481.1,
-          "delta": -18.9,
+          "rating": 1478,
+          "delta": -22,
           "wins": 1,
           "losses": 2,
           "leagueRecord": "1-2",
           "record": "1-2",
-          "sos": 1556,
-          "rank": 41
+          "sos": 1552.2,
+          "rank": 42
         },
         {
           "id": "cadet-b-boys--st-jude-gold",
@@ -3330,7 +3349,7 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1474.8,
-          "rank": 42
+          "rank": 43
         },
         {
           "id": "cadet-b-boys--immac-heart-white",
@@ -3349,45 +3368,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1597.7,
-          "rank": 43
-        },
-        {
-          "id": "cadet-a-boys--holy-spirit-indy-green",
-          "band": "Cadet",
-          "school": "Holy Spirit, Indy",
-          "name": "Holy Spirit, Indy-Green",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1453.2,
-          "delta": -46.8,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1605.2,
           "rank": 44
-        },
-        {
-          "id": "cadet-a-boys--st-michael-grnfld-blue",
-          "band": "Cadet",
-          "school": "St. Michael, Grnfld.",
-          "name": "St. Michael, Grnfld.-Blue",
-          "league": "Cadet A Boys",
-          "tier": "A",
-          "division": "2N",
-          "pool": 8,
-          "baseline": 1500,
-          "rating": 1449.7,
-          "delta": -50.3,
-          "wins": 0,
-          "losses": 2,
-          "leagueRecord": "0-2",
-          "record": "0-2",
-          "sos": 1615.9,
-          "rank": 45
         },
         {
           "id": "cadet-c-boys--central-cath-blue",
@@ -3406,7 +3387,7 @@
           "leagueRecord": "0-1",
           "record": "0-1",
           "sos": 1360.4,
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "cadet-b-boys--st-luke-yellow",
@@ -3425,6 +3406,25 @@
           "leagueRecord": "0-2",
           "record": "0-2",
           "sos": 1523.1,
+          "rank": 46
+        },
+        {
+          "id": "cadet-a-boys--holy-spirit-indy-green",
+          "band": "Cadet",
+          "school": "Holy Spirit, Indy",
+          "name": "Holy Spirit, Indy-Green",
+          "league": "Cadet A Boys",
+          "tier": "A",
+          "division": "2N",
+          "pool": 8,
+          "baseline": 1500,
+          "rating": 1424.9,
+          "delta": -75.1,
+          "wins": 0,
+          "losses": 3,
+          "leagueRecord": "0-3",
+          "record": "0-3",
+          "sos": 1562.8,
           "rank": 47
         },
         {
@@ -4876,10 +4876,10 @@
       "venue": "Holy Spirit, Indy Gym",
       "tournament": null,
       "team1": "Holy Spirit, Indy-Green",
-      "score1": null,
+      "score1": 31,
       "result1": null,
       "team2": "St. Michael, Grnfld.-Blue",
-      "score2": null,
+      "score2": 36,
       "result2": null
     },
     {

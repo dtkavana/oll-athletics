@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-18T08:03:02.482Z",
+  "scrapedAt": "2026-12-18T16:13:51.333Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -855,16 +855,16 @@
         },
         {
           "division": "2N",
-          "team": "Holy Spirit, Indy-Green",
-          "wins": 0,
+          "team": "St. Michael, Grnfld.-Blue",
+          "wins": 1,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Michael, Grnfld.-Blue",
+          "team": "Holy Spirit, Indy-Green",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1400,13 +1400,13 @@
           "division": "1A",
           "team": "St. Louis de Mont.-Red",
           "wins": 2,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1A",
           "team": "St. Luke-Gold",
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "draws": 0
         },
