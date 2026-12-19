@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-19T07:46:48.753Z",
+  "scrapedAt": "2026-12-19T15:28:35.700Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -38,20 +38,20 @@
   ],
   "videos": [
     {
+      "id": "7FKtAORS37k",
+      "title": "Christmas Concert 12/18/2026",
+      "published": "2026-12-19T03:48:10+00:00",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=7FKtAORS37k",
+      "thumb": "https://i.ytimg.com/vi/7FKtAORS37k/mqdefault.jpg"
+    },
+    {
       "id": "ssM81EyfNaM",
       "title": "Christmas Concert 12/18/2026",
       "published": "2026-12-18T14:42:30+00:00",
       "date": "2026-12-18",
       "url": "https://www.youtube.com/watch?v=ssM81EyfNaM",
       "thumb": "https://i.ytimg.com/vi/ssM81EyfNaM/mqdefault.jpg"
-    },
-    {
-      "id": "7FKtAORS37k",
-      "title": "Christmas Concert 12/18/2026",
-      "published": "2026-12-18T14:04:02+00:00",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=7FKtAORS37k",
-      "thumb": "https://i.ytimg.com/vi/7FKtAORS37k/mqdefault.jpg"
     },
     {
       "id": "Xh15MEKDUQI",
@@ -1751,14 +1751,14 @@
           "team": "St. Simon-Royal",
           "wins": 1,
           "losses": 1,
-          "draws": 0
+          "draws": 1
         },
         {
           "division": "1A",
           "team": "Mount Carmel-Blue",
           "wins": 1,
           "losses": 0,
-          "draws": 0
+          "draws": 1
         },
         {
           "division": "1A",
@@ -1861,7 +1861,7 @@
         {
           "division": "2A",
           "team": "Christ the King-Black",
-          "wins": 3,
+          "wins": 4,
           "losses": 0,
           "draws": 0
         },
@@ -1890,7 +1890,7 @@
           "division": "2A",
           "team": "St. Malachy-Green",
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1978,6 +1978,13 @@
       "rows": [
         {
           "division": "1A",
+          "team": "St. Simon-Royal",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "Ss. Fran. & Clare-Navy",
           "wins": 3,
           "losses": 0,
@@ -1999,13 +2006,6 @@
         },
         {
           "division": "1A",
-          "team": "St. Simon-Royal",
-          "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Luke-Royal",
           "wins": 2,
           "losses": 1,
@@ -2015,7 +2015,7 @@
           "division": "1A",
           "team": "Mount Carmel-Gold",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2264,6 +2264,13 @@
         },
         {
           "division": "1N",
+          "team": "Christ the King-Black",
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "Ss. Fran. & Clare-Gray",
           "wins": 3,
           "losses": 0,
@@ -2292,13 +2299,6 @@
         },
         {
           "division": "1N",
-          "team": "Christ the King-Black",
-          "wins": 2,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Luke-Blue",
           "wins": 1,
           "losses": 1,
@@ -2308,7 +2308,7 @@
           "division": "1N",
           "team": "St. Malachy-White",
           "wins": 1,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2593,7 +2593,7 @@
         {
           "division": "2A",
           "team": "St. Simon-Royal",
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
@@ -2622,7 +2622,7 @@
           "division": "2A",
           "team": "St. Matthew-Black",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
