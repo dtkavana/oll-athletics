@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-19T20:14:06.361Z",
+  "scrapedAt": "2026-12-20T07:57:15.727Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2083,15 +2083,8 @@
         },
         {
           "division": "1N",
-          "team": "St. Roch-Blue",
-          "wins": 1,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Christ the King-Black",
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "draws": 0
         },
@@ -2100,6 +2093,13 @@
           "team": "St. Christopher-Blue",
           "wins": 1,
           "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "St. Roch-Blue",
+          "wins": 1,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2125,6 +2125,13 @@
         },
         {
           "division": "2N",
+          "team": "OL Greenwood-Gold",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "OL Lourdes-Blue",
           "wins": 3,
           "losses": 1,
@@ -2132,16 +2139,9 @@
         },
         {
           "division": "2N",
-          "team": "OL Greenwood-Gold",
-          "wins": 3,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "Little Flower-Blue",
           "wins": 2,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2300,7 +2300,7 @@
         {
           "division": "1N",
           "team": "St. Pius X-Cream",
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "draws": 0
         },
@@ -2308,7 +2308,7 @@
           "division": "1N",
           "team": "St. Luke-Blue",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
