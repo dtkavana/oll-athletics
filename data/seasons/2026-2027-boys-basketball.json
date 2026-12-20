@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-20T07:57:15.727Z",
+  "scrapedAt": "2026-12-20T20:34:35.784Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -765,7 +765,7 @@
         {
           "division": "2A",
           "team": "Christ the King-Black",
-          "wins": 4,
+          "wins": 5,
           "losses": 0,
           "draws": 0
         },
@@ -808,7 +808,7 @@
           "division": "2A",
           "team": "St. Matthew-Red",
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
           "draws": 0
         },
         {
