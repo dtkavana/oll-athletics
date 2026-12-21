@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-21T08:46:28.191Z",
+  "scrapedAt": "2026-12-21T17:44:57.052Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -912,7 +912,7 @@
           "division": "1A",
           "team": "St. Luke-Royal",
           "wins": 2,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -924,15 +924,15 @@
         },
         {
           "division": "1A",
-          "team": "Mount Carmel-Gold",
+          "team": "St. Pius X-Purple",
           "wins": 1,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 0,
+          "team": "Mount Carmel-Gold",
+          "wins": 1,
           "losses": 2,
           "draws": 0
         },
@@ -966,23 +966,23 @@
         },
         {
           "division": "1N",
-          "team": "OL Of Grace-Gold",
-          "wins": 3,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "Nativity-Black",
-          "wins": 3,
+          "wins": 4,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Malachy-Green",
-          "wins": 3,
+          "wins": 4,
           "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "OL Of Grace-Gold",
+          "wins": 3,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1010,14 +1010,14 @@
           "division": "1N",
           "team": "Holy Name-Blue",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
           "division": "1N",
           "team": "St. Thomas Aquin.-Blue",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1177,7 +1177,7 @@
           "division": "1N",
           "team": "Christ the King-Black",
           "wins": 3,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1196,6 +1196,13 @@
         },
         {
           "division": "1N",
+          "team": "St. Luke-Blue",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "Nativity-Red",
           "wins": 2,
           "losses": 2,
@@ -1205,13 +1212,6 @@
           "division": "1N",
           "team": "St. Pius X-Cream",
           "wins": 2,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Luke-Blue",
-          "wins": 1,
           "losses": 2,
           "draws": 0
         },
@@ -1317,7 +1317,14 @@
           "division": "2N",
           "team": "St. Susanna-Royal",
           "wins": 3,
-          "losses": 0,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2N",
+          "team": "St. Monica-Red",
+          "wins": 1,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1336,13 +1343,6 @@
         },
         {
           "division": "2N",
-          "team": "OL Lourdes-Gold",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2N",
           "team": "Lumen Christi-Blue",
           "wins": 0,
           "losses": 2,
@@ -1350,16 +1350,16 @@
         },
         {
           "division": "2N",
-          "team": "St. Monica-Red",
+          "team": "St. Thomas Aquin.-Blue",
           "wins": 0,
-          "losses": 3,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Thomas Aquin.-Blue",
+          "team": "OL Lourdes-Gold",
           "wins": 0,
-          "losses": 2,
+          "losses": 1,
           "draws": 0
         }
       ]
