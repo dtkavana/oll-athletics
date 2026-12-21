@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-20T20:34:35.784Z",
+  "scrapedAt": "2026-12-21T08:46:28.191Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -189,16 +189,16 @@
       "startTime": "15:00",
       "endTime": "16:00",
       "venue": "OL Lourdes Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Fr. So. Boys Mixed",
       "division": "2",
       "team1": {
         "name": "OL Lourdes-Blue",
-        "score": null
+        "score": 45
       },
       "team2": {
         "name": "Holy Spirit Geist-Navy",
-        "score": null
+        "score": 63
       },
       "id": "8380f9a740a3",
       "season": "2026-2027 Boys & Girls High School Basketball",
@@ -400,6 +400,13 @@
         },
         {
           "division": "2",
+          "team": "Holy Spirit Geist-Navy",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2",
           "team": "St. Jude-Gold",
           "wins": 3,
           "losses": 0,
@@ -407,9 +414,9 @@
         },
         {
           "division": "2",
-          "team": "Holy Spirit Geist-Navy",
-          "wins": 3,
-          "losses": 0,
+          "team": "Good Shepherd-Blue",
+          "wins": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -423,21 +430,7 @@
           "division": "2",
           "team": "OL Lourdes-Blue",
           "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Good Shepherd-Blue",
-          "wins": 1,
           "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2",
-          "team": "Nativity-Black",
-          "wins": 0,
-          "losses": 0,
           "draws": 0
         },
         {
@@ -453,6 +446,13 @@
           "wins": 0,
           "losses": 1,
           "draws": 0
+        },
+        {
+          "division": "2",
+          "team": "Nativity-Black",
+          "wins": 0,
+          "losses": 0,
+          "draws": 0
         }
       ]
     },
@@ -462,16 +462,16 @@
       "rows": [
         {
           "division": "1",
-          "team": "Christ the King-Black",
-          "wins": 3,
-          "losses": 0,
+          "team": "St. Maria Gor.-Red",
+          "wins": 4,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "1",
-          "team": "St. Maria Gor.-Red",
+          "team": "Christ the King-Black",
           "wins": 3,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -520,7 +520,7 @@
           "division": "1",
           "team": "St. Louis de Mont.-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
