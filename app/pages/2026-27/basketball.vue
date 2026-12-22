@@ -176,6 +176,10 @@ function ratingText (n: number) {
       </button>
     </div>
 
+    <p v-if="bandId === 'Cadet'" class="muted small lead">
+      Across this season’s cadet games, about 11 rating points have lined up with 1 point of final margin.
+    </p>
+
     <div class="filters">
       <select v-if="(band?.leagues.length ?? 0) > 1" v-model="league" aria-label="League">
         <option value="all">All leagues</option>
