@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-22T17:32:14.467Z",
+  "scrapedAt": "2026-12-22T21:54:29.388Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -910,22 +910,15 @@
         },
         {
           "division": "1A",
-          "team": "St. Luke-Royal",
+          "team": "St. Pius X-Purple",
           "wins": 2,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Barnabas-Maroon",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 1,
+          "team": "St. Luke-Royal",
+          "wins": 2,
           "losses": 2,
           "draws": 0
         },
@@ -938,9 +931,16 @@
         },
         {
           "division": "1A",
+          "team": "St. Barnabas-Maroon",
+          "wins": 1,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1A",
           "team": "St. Charles-Red",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1245,6 +1245,13 @@
         },
         {
           "division": "2A",
+          "team": "Immac. Heart-White",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "2A",
           "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
@@ -1259,16 +1266,9 @@
         },
         {
           "division": "2A",
-          "team": "Immac. Heart-White",
-          "wins": 1,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "St. Pius X-White",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -1282,7 +1282,7 @@
           "division": "2A",
           "team": "St. Simon-White",
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
