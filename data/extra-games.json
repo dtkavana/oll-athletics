@@ -798,16 +798,16 @@
       "startTime": "17:00",
       "endTime": null,
       "venue": "St. Malachy Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": null,
       "team1": {
         "name": "St. Malachy-Green",
-        "score": null
+        "score": 30
       },
       "team2": {
         "name": "St. Louis de Mont.-Red",
-        "score": null
+        "score": 36
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -825,16 +825,16 @@
       "startTime": "18:00",
       "endTime": null,
       "venue": "St. Malachy Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": null,
       "team1": {
         "name": "St. Simon-White",
-        "score": null
+        "score": 59
       },
       "team2": {
         "name": "OL Of Grace-Navy",
-        "score": null
+        "score": 20
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -852,16 +852,16 @@
       "startTime": "19:00",
       "endTime": null,
       "venue": "St. Malachy Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": null,
       "team1": {
         "name": "St. Roch-Gold",
-        "score": null
+        "score": 8
       },
       "team2": {
         "name": "St. Pius X-Purple",
-        "score": null
+        "score": 62
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
@@ -879,16 +879,16 @@
       "startTime": "20:00",
       "endTime": null,
       "venue": "St. Malachy Gym",
-      "status": "Paired",
+      "status": "Played",
       "league": "Cadet B Boys",
       "division": null,
       "team1": {
         "name": "St. Barnabas-Maroon",
-        "score": null
+        "score": 32
       },
       "team2": {
         "name": "St. Jude-Red",
-        "score": null
+        "score": 27
       },
       "season": "2026-2027 Boys Basketball",
       "tournament": {
