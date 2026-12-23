@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-23T17:14:36.727Z",
+  "scrapedAt": "2026-12-23T21:56:01.992Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1776,9 +1776,9 @@
         },
         {
           "division": "1A",
-          "team": "CYO-BYE",
+          "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -1790,9 +1790,9 @@
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "CYO-BYE",
           "wins": 0,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -1867,9 +1867,9 @@
         },
         {
           "division": "2A",
-          "team": "St. Maria Gor.-Navy",
-          "wins": 2,
-          "losses": 1,
+          "team": "St. Luke-Royal",
+          "wins": 3,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -1881,16 +1881,16 @@
         },
         {
           "division": "2A",
-          "team": "St. Luke-Royal",
+          "team": "St. Maria Gor.-Navy",
           "wins": 2,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Malachy-Green",
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2529,6 +2529,13 @@
         },
         {
           "division": "1N",
+          "team": "St. Luke-Yellow",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "Christ the King-Black",
           "wins": 2,
           "losses": 1,
@@ -2552,14 +2559,7 @@
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Luke-Yellow",
-          "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -2573,7 +2573,7 @@
           "division": "1N",
           "team": "Immac. Heart-White",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -2599,14 +2599,14 @@
         },
         {
           "division": "2A",
-          "team": "St. Pius X-Gold",
+          "team": "Mount Carmel-White",
           "wins": 1,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "2A",
-          "team": "Mount Carmel-White",
+          "team": "St. Pius X-Gold",
           "wins": 1,
           "losses": 2,
           "draws": 0
@@ -2676,6 +2676,13 @@
         },
         {
           "division": "2N",
+          "team": "Ss. Fran. & Clare-Gray",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "division": "2N",
           "team": "OL Lourdes-Gold",
           "wins": 1,
           "losses": 1,
@@ -2683,21 +2690,14 @@
         },
         {
           "division": "2N",
-          "team": "St. Roch-Gold",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "2N",
-          "team": "Ss. Fran. & Clare-Gray",
+          "team": "St. Susanna-Royal",
           "wins": 0,
           "losses": 3,
           "draws": 0
         },
         {
           "division": "2N",
-          "team": "St. Susanna-Royal",
+          "team": "St. Roch-Gold",
           "wins": 0,
           "losses": 2,
           "draws": 0
