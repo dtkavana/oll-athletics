@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-23T21:56:01.992Z",
+  "scrapedAt": "2026-12-24T17:15:02.742Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -652,10 +652,10 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Simon-Royal",
-          "wins": 1,
-          "losses": 1,
-          "draws": 1
+          "team": "St. Barnabas-Maroon",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
         },
         {
           "division": "1A",
@@ -673,16 +673,16 @@
         },
         {
           "division": "1A",
-          "team": "St. Barnabas-Maroon",
+          "team": "St. Simon-Royal",
           "wins": 1,
-          "losses": 0,
-          "draws": 0
+          "losses": 1,
+          "draws": 1
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
+          "team": "St. Louis de Mont.-Red",
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "draws": 0
         },
         {
@@ -694,16 +694,16 @@
         },
         {
           "division": "1A",
-          "team": "CYO-BYE",
+          "team": "St. Pius X-Purple",
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Louis de Mont.-Red",
+          "team": "CYO-BYE",
           "wins": 0,
-          "losses": 2,
+          "losses": 0,
           "draws": 0
         },
         {
