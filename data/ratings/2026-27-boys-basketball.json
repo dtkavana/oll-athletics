@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:46:31.538Z",
+  "generatedAt": "2026-12-28T20:56:16.980Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -16,12 +16,12 @@
   },
   "summary": {
     "teams": 210,
-    "games": 359,
-    "leagueGames": 326,
+    "games": 360,
+    "leagueGames": 327,
     "tournamentGames": 33,
     "skippedGames": 0,
     "standingsMismatches": 2,
-    "scheduleErrors": 0
+    "scheduleErrors": 2
   },
   "bands": [
     {
@@ -899,7 +899,7 @@
         "56 C Boys"
       ],
       "teams": 85,
-      "games": 131,
+      "games": 132,
       "rankings": [
         {
           "id": "56-a-boys--immac-heart-blue",
@@ -1320,6 +1320,25 @@
           "rank": 22
         },
         {
+          "id": "56-b-boys--st-pius-x-gold",
+          "band": "56",
+          "school": "St. Pius X",
+          "name": "St. Pius X-Gold",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "1A",
+          "pool": 48,
+          "baseline": 1500,
+          "rating": 1621.9,
+          "delta": 121.9,
+          "wins": 4,
+          "losses": 0,
+          "leagueRecord": "4-0",
+          "record": "4-0",
+          "sos": 1528.9,
+          "rank": 23
+        },
+        {
           "id": "56-b-boys--st-simon-blue",
           "band": "56",
           "school": "St. Simon",
@@ -1336,7 +1355,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1422.3,
-          "rank": 23
+          "rank": 24
         },
         {
           "id": "56-a-boys--st-thomas-aquin-blue",
@@ -1355,7 +1374,7 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1819.4,
-          "rank": 24
+          "rank": 25
         },
         {
           "id": "56-b-boys--immac-heart-white",
@@ -1374,7 +1393,7 @@
           "leagueRecord": "3-1",
           "record": "3-1",
           "sos": 1480,
-          "rank": 25
+          "rank": 26
         },
         {
           "id": "56-a-boys--holy-name-blue",
@@ -1393,25 +1412,6 @@
           "leagueRecord": "0-3",
           "record": "0-3",
           "sos": 1778.4,
-          "rank": 26
-        },
-        {
-          "id": "56-b-boys--st-pius-x-gold",
-          "band": "56",
-          "school": "St. Pius X",
-          "name": "St. Pius X-Gold",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "1A",
-          "pool": 48,
-          "baseline": 1500,
-          "rating": 1595.9,
-          "delta": 95.9,
-          "wins": 3,
-          "losses": 0,
-          "leagueRecord": "3-0",
-          "record": "3-0",
-          "sos": 1523.6,
           "rank": 27
         },
         {
@@ -1506,27 +1506,8 @@
           "losses": 1,
           "leagueRecord": "3-1",
           "record": "3-1",
-          "sos": 1482,
+          "sos": 1475.5,
           "rank": 32
-        },
-        {
-          "id": "56-b-boys--st-barnabas-maroon",
-          "band": "56",
-          "school": "St. Barnabas",
-          "name": "St. Barnabas-Maroon",
-          "league": "56 B Boys",
-          "tier": "B",
-          "division": "1A",
-          "pool": 40,
-          "baseline": 1564,
-          "rating": 1570.5,
-          "delta": 6.4,
-          "wins": 2,
-          "losses": 1,
-          "leagueRecord": "2-1",
-          "record": "2-1",
-          "sos": 1515.3,
-          "rank": 33
         },
         {
           "id": "56-b-boys--immac-heart-blue",
@@ -1544,8 +1525,8 @@
           "losses": 1,
           "leagueRecord": "2-1",
           "record": "2-1",
-          "sos": 1489.6,
-          "rank": 34
+          "sos": 1498.3,
+          "rank": 33
         },
         {
           "id": "56-b-boys--mount-carmel-gold",
@@ -1564,7 +1545,7 @@
           "leagueRecord": "1-1",
           "record": "1-1",
           "sos": 1583.2,
-          "rank": 35
+          "rank": 34
         },
         {
           "id": "56-b-boys--st-malachy-green",
@@ -1583,7 +1564,7 @@
           "leagueRecord": "2-0",
           "record": "2-0",
           "sos": 1363.3,
-          "rank": 36
+          "rank": 35
         },
         {
           "id": "56-b-boys--christ-the-king-black",
@@ -1602,7 +1583,7 @@
           "leagueRecord": "3-1",
           "record": "3-1",
           "sos": 1483,
-          "rank": 37
+          "rank": 36
         },
         {
           "id": "56-a-boys--little-flower-blue",
@@ -1621,6 +1602,25 @@
           "leagueRecord": "2-2",
           "record": "2-2",
           "sos": 1614.6,
+          "rank": 37
+        },
+        {
+          "id": "56-b-boys--st-barnabas-maroon",
+          "band": "56",
+          "school": "St. Barnabas",
+          "name": "St. Barnabas-Maroon",
+          "league": "56 B Boys",
+          "tier": "B",
+          "division": "1A",
+          "pool": 40,
+          "baseline": 1564,
+          "rating": 1544.5,
+          "delta": -19.5,
+          "wins": 2,
+          "losses": 2,
+          "leagueRecord": "2-2",
+          "record": "2-2",
+          "sos": 1542,
           "rank": 38
         },
         {
@@ -1943,7 +1943,7 @@
           "losses": 3,
           "leagueRecord": "0-3",
           "record": "0-3",
-          "sos": 1591.7,
+          "sos": 1600.4,
           "rank": 55
         },
         {
@@ -2000,7 +2000,7 @@
           "losses": 3,
           "leagueRecord": "0-3",
           "record": "0-3",
-          "sos": 1584,
+          "sos": 1575.3,
           "rank": 58
         },
         {
@@ -4073,7 +4073,10 @@
       }
     ],
     "skippedGames": [],
-    "scheduleErrors": []
+    "scheduleErrors": [
+      "St. Louis de Mont.-White / 4th Boys: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500",
+      "St. Mark-Black / 4th Boys: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500"
+    ]
   },
   "cadetASchedule": [
     {

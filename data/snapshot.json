@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T09:41:39.588Z",
+  "scrapedAt": "2026-12-28T20:49:08.413Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -2194,16 +2194,16 @@
       "rows": [
         {
           "division": "1A",
-          "team": "St. Pius X-Purple",
-          "wins": 3,
-          "losses": 1,
+          "team": "St. Pius X-Gold",
+          "wins": 4,
+          "losses": 0,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Pius X-Gold",
+          "team": "St. Pius X-Purple",
           "wins": 3,
-          "losses": 0,
+          "losses": 1,
           "draws": 0
         },
         {
@@ -2215,16 +2215,16 @@
         },
         {
           "division": "1A",
-          "team": "St. Simon-Blue",
+          "team": "St. Barnabas-Maroon",
           "wins": 2,
-          "losses": 0,
+          "losses": 2,
           "draws": 0
         },
         {
           "division": "1A",
-          "team": "St. Barnabas-Maroon",
+          "team": "St. Simon-Blue",
           "wins": 2,
-          "losses": 1,
+          "losses": 0,
           "draws": 0
         },
         {
@@ -2299,14 +2299,14 @@
         },
         {
           "division": "1N",
-          "team": "Nativity-Red",
+          "team": "St. Pius X-Cream",
           "wins": 2,
           "losses": 2,
           "draws": 0
         },
         {
           "division": "1N",
-          "team": "St. Pius X-Cream",
+          "team": "Nativity-Red",
           "wins": 2,
           "losses": 2,
           "draws": 0
@@ -2334,13 +2334,6 @@
         },
         {
           "division": "2A",
-          "team": "St. Barnabas-Gold",
-          "wins": 3,
-          "losses": 0,
-          "draws": 0
-        },
-        {
-          "division": "2A",
           "team": "Immac. Heart-White",
           "wins": 3,
           "losses": 1,
@@ -2348,14 +2341,21 @@
         },
         {
           "division": "2A",
-          "team": "St. Malachy-Green",
-          "wins": 2,
+          "team": "St. Barnabas-Gold",
+          "wins": 3,
           "losses": 0,
           "draws": 0
         },
         {
           "division": "2A",
           "team": "St. Maria Gor.-Red",
+          "wins": 2,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "division": "2A",
+          "team": "St. Malachy-Green",
           "wins": 2,
           "losses": 0,
           "draws": 0
