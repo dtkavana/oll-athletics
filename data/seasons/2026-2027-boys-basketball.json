@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-28T20:49:08.413Z",
+  "scrapedAt": "2026-12-29T22:42:40.258Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1433,6 +1433,13 @@
         },
         {
           "division": "1N",
+          "team": "St. Maria Gor.-Red",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "division": "1N",
           "team": "St. Luke-Yellow",
           "wins": 2,
           "losses": 2,
@@ -1441,13 +1448,6 @@
         {
           "division": "1N",
           "team": "Christ the King-Black",
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1N",
-          "team": "St. Maria Gor.-Red",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -1463,7 +1463,7 @@
           "division": "1N",
           "team": "St. Jude-Gold",
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
           "draws": 0
         },
         {
