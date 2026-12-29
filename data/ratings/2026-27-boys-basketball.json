@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:56:16.980Z",
+  "generatedAt": "2026-12-29T01:07:19.692Z",
   "season": "2026-2027 Boys Basketball",
   "model": {
     "rosterSize": 8,
@@ -21,7 +21,7 @@
     "tournamentGames": 33,
     "skippedGames": 0,
     "standingsMismatches": 2,
-    "scheduleErrors": 2
+    "scheduleErrors": 0
   },
   "bands": [
     {
@@ -4073,10 +4073,7 @@
       }
     ],
     "skippedGames": [],
-    "scheduleErrors": [
-      "St. Louis de Mont.-White / 4th Boys: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500",
-      "St. Mark-Black / 4th Boys: POST https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx -> 500"
-    ]
+    "scheduleErrors": []
   },
   "cadetASchedule": [
     {
