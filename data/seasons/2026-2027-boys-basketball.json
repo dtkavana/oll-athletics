@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-29T22:42:40.258Z",
+  "scrapedAt": "2026-12-30T17:39:38.003Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -938,15 +938,8 @@
         },
         {
           "division": "1A",
-          "team": "St. Charles-Red",
-          "wins": 0,
-          "losses": 1,
-          "draws": 0
-        },
-        {
-          "division": "1A",
           "team": "St. Maria Gor.-Navy",
-          "wins": 0,
+          "wins": 1,
           "losses": 3,
           "draws": 0
         },
@@ -954,7 +947,14 @@
           "division": "1A",
           "team": "St. Matthew-Red",
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "division": "1A",
+          "team": "St. Charles-Red",
+          "wins": 0,
+          "losses": 1,
           "draws": 0
         },
         {

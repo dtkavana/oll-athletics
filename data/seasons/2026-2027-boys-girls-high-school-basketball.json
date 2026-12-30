@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys & Girls High School Basketball",
-  "scrapedAt": "2026-12-22T21:54:29.388Z",
+  "scrapedAt": "2026-12-30T17:39:38.003Z",
   "teams": [
     {
       "id": "2026-2027-boys-girls-high-school-basketball--fr-so-boys-mixed--2--ol-lourdes-blue",
@@ -38,10 +38,10 @@
       "gameIds": [
         "81ad14a35524",
         "51bd23e4f59b",
-        "aa0cc410de99",
-        "3693c8e02468",
         "f44cd115396a",
-        "77d6fcb041df"
+        "12ab92c5c60e",
+        "77d6fcb041df",
+        "64c320b4894b"
       ]
     }
   ],
@@ -162,29 +162,6 @@
       "homeSide": 1
     },
     {
-      "date": "2026-12-15",
-      "startTime": "17:00",
-      "endTime": "18:00",
-      "venue": "CYO Center",
-      "status": "Paired",
-      "league": "Jr. Sr. Boys Mixed",
-      "division": "2",
-      "team1": {
-        "name": "OL Greenwood-Gold",
-        "score": null
-      },
-      "team2": {
-        "name": "OL Lourdes-Gold",
-        "score": null
-      },
-      "id": "aa0cc410de99",
-      "season": "2026-2027 Boys & Girls High School Basketball",
-      "teamIds": [
-        "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
-      ],
-      "homeSide": null
-    },
-    {
       "date": "2026-12-20",
       "startTime": "15:00",
       "endTime": "16:00",
@@ -208,29 +185,6 @@
       "homeSide": 1
     },
     {
-      "date": "2026-12-20",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "venue": "OL Lourdes Gym",
-      "status": "Paired",
-      "league": "Jr. Sr. Boys Mixed",
-      "division": "2",
-      "team1": {
-        "name": "St. Joseph-Blue",
-        "score": null
-      },
-      "team2": {
-        "name": "OL Lourdes-Gold",
-        "score": null
-      },
-      "id": "3693c8e02468",
-      "season": "2026-2027 Boys & Girls High School Basketball",
-      "teamIds": [
-        "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
-      ],
-      "homeSide": 2
-    },
-    {
       "date": "2027-01-03",
       "startTime": "15:00",
       "endTime": "16:00",
@@ -247,6 +201,29 @@
         "score": null
       },
       "id": "f44cd115396a",
+      "season": "2026-2027 Boys & Girls High School Basketball",
+      "teamIds": [
+        "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
+      ],
+      "homeSide": 2
+    },
+    {
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Jr. Sr. Boys Mixed",
+      "division": "2",
+      "team1": {
+        "name": "OL Greenwood-Gold",
+        "score": null
+      },
+      "team2": {
+        "name": "OL Lourdes-Gold",
+        "score": null
+      },
+      "id": "12ab92c5c60e",
       "season": "2026-2027 Boys & Girls High School Basketball",
       "teamIds": [
         "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
@@ -316,6 +293,29 @@
         "score": null
       },
       "id": "77d6fcb041df",
+      "season": "2026-2027 Boys & Girls High School Basketball",
+      "teamIds": [
+        "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
+      ],
+      "homeSide": 2
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "venue": "OL Lourdes Gym",
+      "status": "Paired",
+      "league": "Jr. Sr. Boys Mixed",
+      "division": "2",
+      "team1": {
+        "name": "St. Joseph-Blue",
+        "score": null
+      },
+      "team2": {
+        "name": "OL Lourdes-Gold",
+        "score": null
+      },
+      "id": "64c320b4894b",
       "season": "2026-2027 Boys & Girls High School Basketball",
       "teamIds": [
         "2026-2027-boys-girls-high-school-basketball--jr-sr-boys-mixed--2--ol-lourdes-gold"
