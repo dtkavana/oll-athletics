@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2026-12-30T17:39:38.003Z",
+  "scrapedAt": "2027-01-01T22:41:32.291Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -730,7 +730,7 @@
         {
           "division": "1N",
           "team": "Card. Ritter Jr. H-Black",
-          "wins": 2,
+          "wins": 3,
           "losses": 1,
           "draws": 0
         },
@@ -743,16 +743,9 @@
         },
         {
           "division": "1N",
-          "team": "Ss. Fran. & Clare-Navy",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Susanna-Gold",
-          "wins": 0,
-          "losses": 2,
+          "wins": 1,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -760,6 +753,13 @@
           "team": "St. Roch-Blue",
           "wins": 0,
           "losses": 4,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Ss. Fran. & Clare-Navy",
+          "wins": 0,
+          "losses": 3,
           "draws": 0
         },
         {

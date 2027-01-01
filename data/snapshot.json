@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2027-01-01T18:10:03.625Z",
+  "scrapedAt": "2027-01-01T22:41:32.291Z",
   "source": "https://cyo.orgsonline.com/Athletics_SchedulesStandings.aspx",
   "orgs": [
     {
@@ -1826,7 +1826,7 @@
         {
           "division": "1N",
           "team": "Card. Ritter Jr. H-Black",
-          "wins": 2,
+          "wins": 3,
           "losses": 1,
           "draws": 0
         },
@@ -1839,16 +1839,9 @@
         },
         {
           "division": "1N",
-          "team": "Ss. Fran. & Clare-Navy",
-          "wins": 0,
-          "losses": 2,
-          "draws": 0
-        },
-        {
-          "division": "1N",
           "team": "St. Susanna-Gold",
-          "wins": 0,
-          "losses": 2,
+          "wins": 1,
+          "losses": 3,
           "draws": 0
         },
         {
@@ -1856,6 +1849,13 @@
           "team": "St. Roch-Blue",
           "wins": 0,
           "losses": 4,
+          "draws": 0
+        },
+        {
+          "division": "1N",
+          "team": "Ss. Fran. & Clare-Navy",
+          "wins": 0,
+          "losses": 3,
           "draws": 0
         },
         {
