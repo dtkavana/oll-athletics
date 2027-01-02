@@ -1,6 +1,6 @@
 {
   "season": "2026-2027 Boys Basketball",
-  "scrapedAt": "2027-01-01T22:41:32.291Z",
+  "scrapedAt": "2027-01-02T16:54:48.383Z",
   "teams": [
     {
       "id": "2026-2027-boys-basketball--cadet-a-boys--1n--ol-lourdes-blue",
@@ -1023,7 +1023,7 @@
         {
           "division": "2N",
           "team": "St. Joan of Arc-Gold",
-          "wins": 5,
+          "wins": 6,
           "losses": 0,
           "draws": 0
         },
@@ -1052,7 +1052,7 @@
           "division": "2N",
           "team": "St. Susanna-Gold",
           "wins": 1,
-          "losses": 3,
+          "losses": 4,
           "draws": 0
         },
         {
